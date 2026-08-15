@@ -252,7 +252,7 @@ def collect_entries(app, doctree, docname):
     if not hasattr(env, "_atomfeed_entries"):
         env._atomfeed_entries = []
 
-    for node in doctree.traverse(news_item):
+    for node in doctree.findall(news_item):
         env._atomfeed_entries.append(
             {
                 "docname": docname,
