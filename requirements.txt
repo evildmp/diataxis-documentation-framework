@@ -2,6 +2,7 @@ Sphinx==9.1.0
 docutils==0.22.4
 furo==2025.12.19
 sphinx-autobuild==2025.8.25
+sphinx-cjk-aware==0.1.0
 sphinx-reredirects==1.1.0
 sphinx_design==0.7.0
 sphinx-intl==2.4.0
