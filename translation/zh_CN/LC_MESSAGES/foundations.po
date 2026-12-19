@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -55,7 +55,7 @@ msgid ""
 "foundation."
 msgstr ""
 "然而，仅凭这些，还不足以确立 Diátaxis "
-"作为文档理论的可靠性。作为一种理论，它必须阐明自己为何有效，必须说明为什么文档恰好分为四种，而不是三种或五种 —— "
+"作为文档理论的可靠性。作为一种理论，它必须阐明自己为何有效，以及必须说明为什么文档恰好分为四种，而不是三种或五种 —— "
 "这背后必定有其缘由。它还必须展现缜密的思辨与分析，并表明自己建立在坚实的理论基础之上。"
 
 #: ../../source/foundations.rst:16
@@ -296,8 +296,8 @@ msgid ""
 "that activity is (even though it would be a disappointing pilot, however "
 "experienced, who failed to develop their skills through their flying)."
 msgstr ""
-"例如，一名正在学习飞行的飞行学员，运用自己迄今为止所习得的技能，确实也在实际驾驶飞机。但此时重要的是，我们真正关心的，是他们技能的开发。而当一名飞行员在执行工作任务时，重要的是正确而成功地"
-" *运用* 他的技能。这才是该项活动的意义所在（尽管无论一名飞行员经验多么丰富，若不能通过飞行来开发自己的技能，终究是令人失望的）。"
+"例如，一名正在学习飞行的飞行学员，确实也在运用自己迄今为止所习得的技能，实际驾驶飞机。但重要的是，我们真正关心的是他技能的开发。而当一名飞行员在执行工作任务时，重要的是正确、成功地"
+" *运用* 他的技能。那才是这项活动的意义所在（尽管无论一名飞行员经验多么丰富，若不能通过飞行来开发自己的技能，终会令人失望的）。"
 
 #: ../../source/foundations.rst:84
 msgid ""
@@ -375,7 +375,7 @@ msgid ""
 "If these axes represent a good map of the territory of craft, then what can "
 "we say about the guidance or documentation that is appropriate to what we "
 "find in it?"
-msgstr "倘若这两条轴线能够很好地描绘技艺领域的地图，那么对于我们在其中所看到的，什么样的指导或文档才与之相称？我们对此能说些什么？"
+msgstr "倘若这两条轴线能够很好地描绘技艺领域的地图，那么对于我们在其中所看到的，什么样的指导或文档才与之相称，我们对此能说些什么？"
 
 #: ../../source/foundations.rst:117
 msgid ""
@@ -384,7 +384,7 @@ msgid ""
 "demands guidance that *serves the development of skill*. Which is true, but "
 "it's not exactly informative."
 msgstr ""
-"现实中，我们几乎无法从地图上 *直接* 读出什么。就横轴而言，我们可以说，例如，*技能开发* 需要有 *面向技能开发* "
+"现实中，我们几乎无法从地图上 *直接* 读出什么。就横轴而言，我们可以说，*技能开发* 需要有 *服务于技能开发* "
 "的指导。这话固然不假，但实在谈不上有多少信息量。"
 
 #: ../../source/foundations.rst:121
@@ -400,7 +400,7 @@ msgid ""
 " axes of skill – so that's a little more than we get for the other axis, but"
 " it's still not very much."
 msgstr ""
-"就纵轴而言，我们能稍进一步，并且能够强烈而清晰地感受到，**指导行动** 式的指导适用于 **做**，而 *陈述事实* "
+"就纵轴而言，我们能稍进一步，并且能够强烈而清晰地感受到，**引导行动** 式的指导适用于 **做**，而 *陈述事实* "
 "式的指导，则更适合思考。我们一眼就能看出，它们必须采用怎样的形式，才能服务于技能中相应的轴线。这比另一条轴线给我们的信息稍多一些，但依然很有限。"
 
 #: ../../source/foundations.rst:125
@@ -410,7 +410,7 @@ msgid ""
 "appropriate and effective is work we have to do, based on our understanding "
 "of human beings. We'll never close the book on the subject."
 msgstr ""
-"**我们本就不该期待更多**，地图的用意根本不在这里。要发现什么样的指导或文档形式才恰切而有效，需要我们自己探索和领会，而这种探索必须建立在对人的理解之上。在这个课题上，我们永远无法画上句号。"
+"**我们本就不该有更多的期望**，因为地图的用意根本不在这里。要发现什么样的指导或文档形式才恰切而有效，需要我们自己探索和领会，而这种探索必须建立在对人的理解之上。在这个课题上，我们永远无法画上句号。"
 
 #: ../../source/foundations.rst:127
 msgid ""
@@ -420,7 +420,7 @@ msgid ""
 "they have a structural relationship to each other. This is indeed new, "
 "interesting and informative."
 msgstr ""
-"这张地图真正指出的，是技能实践者如何置身于两条轴线所描述的四个象限中，面对四种根本不同的状态。而且，这四种状态并非只是彼此不同，它们之间还存在结构性的关联。这一点确实新颖、有趣，也颇具启发性。"
+"这张地图真正指出的，是技能实践者如何置身于两条轴线所描述的四个象限中，面对四种根本不同的状态。而且，这些状态并非只是彼此不同，它们之间还存在结构性的关联。这一点确实新颖、有趣，也颇具启发性。"
 
 #: ../../source/foundations.rst:129
 msgid ""
@@ -431,7 +431,7 @@ msgid ""
 " practitioner. And, we can see how the structural relationships that hold "
 "for skill also hold for guidance, and that they map on to each other."
 msgstr ""
-"反过来，虽然我们无法直接、精确地确定合适的指导究竟该做什么，但可以看到每个象限各自所对应的特征组合。我们还可以看到，这四个象限指向四种根本不同的指导类型，分别应对实践者的不同状态。同时也能看到，技能中所具有的结构关系同样存在于指导之中，并且二者彼此对应。"
+"反过来，尽管我们无法直接、精确地确定：合适的指导究竟该做什么，但可以看见每个象限各自所对应的特征组合。我们可以看到，这四个象限指向四种根本不同的指导类型，分别对应实践者的不同状态。还可以看到，技能中所具有的结构关系同样存在于指导之中，并且二者彼此对应。"
 
 #: ../../source/foundations.rst:133
 msgid "Documentation that answers to needs"

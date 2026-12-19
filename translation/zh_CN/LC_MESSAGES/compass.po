@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -85,11 +85,11 @@ msgstr "陈述事实"
 
 #: ../../source/snippets/diagram.rst:24
 msgid "Serves development of skill"
-msgstr "面向技能开发"
+msgstr "服务于技能开发"
 
 #: ../../source/snippets/diagram.rst:25
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/compass.rst:11
 msgid ""
@@ -181,7 +181,7 @@ msgstr "指南针既适用于需要文档的用户场景，也适用于可能需
 msgid ""
 "To use the compass, just two questions need to be asked: *direction or "
 "description?* *development or application of skill?*"
-msgstr "想要使用这个指南针，只需问两个问题：*是指导，还是描述？* *是技能的开发，还是运用？*"
+msgstr "想要使用这个指南针，只需问两个问题：*是指导，还是陈述？* *是技能的开发，还是运用？*"
 
 #: ../../source/compass.rst:35
 msgid "And it yields the answer."
@@ -245,4 +245,4 @@ msgstr "我想达到的是 *x* 的效果，还是 *y* 的效果？"
 msgid ""
 "And try applying them close-up, at the level of sentences and words, or from"
 " a wider perspective, considering an entire document."
-msgstr "尝试将它们应用于句子和单词的细微之处，或者从更广泛的角度审视整篇文档。"
+msgstr "尝试将它们运用在句子和单词的细微之处，或者从更广泛的角度审视整篇文档。"

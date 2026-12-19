@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -53,7 +53,7 @@ msgstr "参考陈述事实，并面向技能的运用，它是以信息为导向
 
 #: ../../source/reference.rst:19
 msgid "Information-oriented"
-msgstr "信息导向"
+msgstr "以信息为导向"
 
 #: ../../source/reference.rst:20
 msgid "Describes what is"
@@ -61,7 +61,7 @@ msgstr "陈述事实"
 
 #: ../../source/reference.rst:21
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/reference.rst:27
 msgid ""
@@ -75,7 +75,7 @@ msgid ""
 "firm platforms on which to stand while they apply their skill. Good "
 "technical reference is essential to provide users with the confidence to do "
 "their work."
-msgstr "你的用户需要参考材料，因为他们需要事实和确定性，需要坚固的立足点来运用技能。好的技术参考，是用户安心工作的信心之源。"
+msgstr "你的用户需要参考材料，因为他们需要事实和确定性，需要坚固的立足点来运用他们的技能。好的技术参考，是用户安心工作的信心之源。"
 
 #: ../../source/reference.rst:36
 msgid "Reference as description"
@@ -106,7 +106,7 @@ msgid ""
 "Although reference should not attempt to show how to perform tasks, it can "
 "and often needs to include a description of how something works or the "
 "correct way to use it."
-msgstr "虽然参考指南不应该用来演示操作步骤，但它能够，也往往需要说明某些东西是如何运转的，以及如何正确使用。"
+msgstr "虽然参考不应该用来演示操作步骤，但它能够，也往往需要说明某些东西是如何运转的，以及如何正确使用它。"
 
 #: ../../source/reference.rst:52
 msgid ""
@@ -119,7 +119,7 @@ msgid ""
 "Some reference material (such as API documentation) can be generated "
 "automatically by the software it describes, which is a powerful way of "
 "ensuring that it remains faithfully accurate to the code."
-msgstr "某些参考材料（例如 API 文档）可以由其所描述的软件自动生成，这是确保其与代码始终精确一致的有效方式。"
+msgstr "某些参考材料（例如 API 文档）可以由其所描述的软件自动生成，这是确保它与代码始终精确一致的有效方式。"
 
 #: ../../source/reference.rst:63
 msgid "Key principles"
@@ -131,7 +131,7 @@ msgstr "描述，且仅作描述"
 
 #: ../../source/reference.rst:68
 msgid "*Neutral description* is the key imperative of technical reference."
-msgstr "*中立描述* 是技术参考的第一要义。"
+msgstr "*中立地描述* 是技术参考的第一要义。"
 
 #: ../../source/reference.rst:70
 msgid "Style and form"
@@ -158,7 +158,7 @@ msgid ""
 "accuracy, precision, completeness and clarity."
 msgstr ""
 "遗憾的是，最难做到的事情之一，就是中立地描述某样东西。这并非一种自然的沟通方式。相反，自然的做法是解释、指导、讨论、发表意见 —— "
-"而所有这些都与技术参考指南的需求背道而驰，技术参考指南要求的是准确、精确、完整与清晰。"
+"而所有这些都与技术参考的需求背道而驰，技术参考要求的是准确、精确、完整与清晰。"
 
 #: ../../source/reference.rst:78
 msgid ""
@@ -167,11 +167,11 @@ msgid ""
 "need these other things. Instead, link to how-to guides, explanation and "
 "introductory tutorials."
 msgstr ""
-"写参考指南的人往往会忍不住想加一些指导或解释，因为单靠描述总觉得不够用，而且我们也确实需要那些内容。但更合适的做法是，放个链接，指向操作指南、解释文档或入门教程。"
+"写参考的人往往会忍不住想加一些指导或解释，因为单靠描述总觉得不够用，而且我们也确实需要那些内容。但更合适的做法是放个链接，指向操作指南、解释或入门教程。"
 
 #: ../../source/reference.rst:82
 msgid "Adopt standard patterns"
-msgstr "遵循标准模式"
+msgstr "采用标准模式"
 
 #: ../../source/reference.rst:84
 msgid ""
@@ -209,7 +209,7 @@ msgid ""
 "It doesn't mean forcing the documentation into an unnatural structure. "
 "What's important is that the logical, conceptual arrangement of and "
 "relations within the code should help make sense of the documentation."
-msgstr "这并非要把文档强行纳入某种不自然的结构。关键在于，代码的逻辑与概念组织，以及各部分的内部关联，应当有助于读者理解文档内容。"
+msgstr "这并非要把文档强行纳入某种不自然的结构。代码在逻辑和概念上的组织方式及其内部关系，应当有助于读者理解文档内容。"
 
 #: ../../source/reference.rst:105
 msgid "Provide examples"
@@ -263,7 +263,7 @@ msgstr "在适当之处提供警告。"
 
 #: ../../source/reference.rst:125
 msgid "Applied to food and cooking"
-msgstr "在美食与烹饪中的应用"
+msgstr "在美食与烹饪中的运用"
 
 #: ../../source/reference.rst:127
 msgid ""
@@ -300,11 +300,11 @@ msgstr "因此你想看到的是这样的例子：*可能含有微量小麦*，�
 msgid ""
 "You will certainly not expect to find for example recipes or marketing "
 "claims mixed up with this information; that could be literally dangerous."
-msgstr "你当然不会希望看到菜谱或营销宣传混在这些信息里，那可能是实实在在的危险。"
+msgstr "你当然不会希望看到菜谱或营销宣传混在这些信息里，那可是实打实的危害。"
 
 #: ../../source/reference.rst:142
 msgid ""
 "The way reference material is presented on food products is so important "
 "that it's usually governed by law, and the same kind of seriousness should "
 "apply to all reference documentation."
-msgstr "食品上的参考信息，其呈现方式重要到通常由法律来规制；所有参考文档都应以同样的严肃态度对待。"
+msgstr "食品包装上参考信息的呈现方式如此重要，以至于通常受法律规范；所有参考文档也都应秉持同样的严肃态度。"

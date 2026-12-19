@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -30,7 +30,7 @@ msgstr "地图"
 msgid ""
 "One reason Diátaxis is effective as a guide to organising documentation is "
 "that it describes a **two-dimensional structure**, rather than a *list*."
-msgstr "Diátaxis 作为组织文档的指南之所以有效，是因为它描述了一个 **二维结构**，而不仅仅是一个 **清单**。"
+msgstr "Diátaxis 作为组织文档的指南之所以有效，是因为它描述了一个 **二维结构**，而不仅仅是一个 *清单*。"
 
 #: ../../source/snippets/diagram.rst:15
 msgid "The Diátaxis map of documentation types"
@@ -47,7 +47,7 @@ msgid ""
 "information-oriented reference. Bottom left: understanding-oriented "
 "explanation."
 msgstr ""
-"这张地图以两条轴线为基准，划分成四个象限。纵向来看，代表了指导行动与陈述事实的文档之间的区别；横向来看，则是面向技能开发和技能运用的文档之间的区别。由此得出四种文档类型：左上为面向学习导向的教程，右上为目标导向的操作指南，右下为信息导向的参考，左下为理解导向的解释。"
+"这张地图由两条轴线定义，划分出四个象限。纵向之分，在于文档是指导行动，还是陈述事实；横向之分，在于文档是服务于技能的开发，还是技能的运用。由此得到四种文档类型：左上为以学习为导向的教程，右上为以目标为导向的操作指南，右下为以信息为导向的参考，左下为以理解为导向的解释。"
 
 #: ../../source/map.rst:138 ../../source/map.rst:178
 #: ../../source/snippets/diagram.rst:15
@@ -62,32 +62,32 @@ msgstr "操作指南"
 #: ../../source/map.rst:140 ../../source/map.rst:180
 #: ../../source/snippets/diagram.rst:17
 msgid "Reference"
-msgstr "参考内容"
+msgstr "参考"
 
 #: ../../source/map.rst:141 ../../source/map.rst:181
 #: ../../source/snippets/diagram.rst:18
 msgid "Explanation"
-msgstr "解释说明"
+msgstr "解释"
 
 #: ../../source/map.rst:143 ../../source/map.rst:183
 #: ../../source/snippets/diagram.rst:20
 msgid "Learning-oriented"
-msgstr "学习导向"
+msgstr "以学习为导向"
 
 #: ../../source/map.rst:144 ../../source/map.rst:184
 #: ../../source/snippets/diagram.rst:21
 msgid "Goal-oriented"
-msgstr "目标导向"
+msgstr "以目标为导向"
 
 #: ../../source/map.rst:145 ../../source/map.rst:185
 #: ../../source/snippets/diagram.rst:22
 msgid "Information-oriented"
-msgstr "信息导向"
+msgstr "以信息为导向"
 
 #: ../../source/map.rst:146 ../../source/map.rst:186
 #: ../../source/snippets/diagram.rst:23
 msgid "Understanding-oriented"
-msgstr "理解导向"
+msgstr "以理解为导向"
 
 #: ../../source/snippets/diagram.rst:25
 msgid "Directs action"
@@ -99,24 +99,24 @@ msgstr "陈述事实"
 
 #: ../../source/snippets/diagram.rst:27
 msgid "Serves development of skill"
-msgstr "面向技能开发"
+msgstr "服务于技能开发"
 
 #: ../../source/snippets/diagram.rst:28
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/map.rst:14
 msgid ""
 "It specifies its types of documentation in such a way that the structure "
 "naturally helps guide and shape the material it contains."
-msgstr "它通过对文档类型的明确界定，使结构本身自然而然地引导和塑造其所包含的内容。"
+msgstr "地图通过对文档类型的明确界定，使结构本身能够自然而然地引导和塑造它所包含的内容。"
 
 #: ../../source/map.rst:17
 msgid ""
 "As a map, it places the different forms of documentation into relationships "
 "with each other. Each one occupies a space in the mental territory it "
 "outlines, and the boundaries between them highlight their distinctions."
-msgstr "作为一张地图，它将不同形式的文档彼此关联起来。每一种文档都在其所描绘的心智领域中占据一席之地，而彼此之间的边界则凸显了各自的差异。"
+msgstr "作为一张地图，它将不同形式的文档彼此关联起来。每一种文档都在它所描绘的心智领域中占据一席之地，而彼此之间的边界则凸显了各自的差异。"
 
 #: ../../source/map.rst:23
 msgid "The problem of structure"
@@ -144,7 +144,7 @@ msgid ""
 "the adoption of a scheme that tries to provide an answer to the question: "
 "how to arrange documentation *in general?*"
 msgstr ""
-"这种做法鲜有成功，即便在单个实例中也是如此。在多个文档实例的组合中，更会带来严重的不一致。更好的做法是采用一种方案，该方案试图回答这样一个问题：*一般而言*，应该如何组织文档？"
+"这种做法鲜有成功，即便在单个实例中也是如此。在多个文档实例的组合中，更会带来一团乱麻似的不一致现象。更好的做法是采用一种方案，该方案试图回答这样一个问题：*一般而言*，应该如何组织文档？"
 
 #: ../../source/map.rst:34
 msgid ""
@@ -162,11 +162,12 @@ msgid ""
 "themselves working with - why this particular list of content types rather "
 "than another? And if another competing list is proposed, which to adopt?"
 msgstr ""
-"然而，作者们常会遇到这样的情况：需要撰写的特定文档内容，难以归入某个方案划定的类别，或者不得不为改写既有材料而费神。他们所使用的结构，往往给人一种草台班子的感觉——为什么偏偏是这些内容类型，而不是别的？若再有另一套不同的内容分类方案，又该如何取舍？"
+"然而，作者们常会遇到这样的情况：需要撰写的特定文档内容，难以归入某个方案划定的类别，或者不得不为改写既有材料而费神。他们所使用的结构，往往透着一种随意的感觉"
+" —— 为什么偏偏是这些内容类型，而不是别的？若再有另一套不同的内容分类方案，又该如何取舍？"
 
 #: ../../source/map.rst:48
 msgid "Expectations and guidance"
-msgstr "预期和引导"
+msgstr "预期和指导"
 
 #: ../../source/map.rst:50
 msgid ""
@@ -175,27 +176,27 @@ msgid ""
 "clear what the purpose of any particular piece of content is, it specifies "
 "how it should be written and it shows where it should be placed."
 msgstr ""
-"以这种方式组织材料的一个明显优势在于，它既设定了清晰的预期（为读者），也提供了明确的指引（向作者）。任何具体内容的用途都一目了然，它规定了该内容的写作方式，也指明了它应该放置的位置。"
+"以这种方式组织材料的一个明显优势在于，它既设定了清晰的预期（为读者），也提供了明确的指导（向作者）。任何具体内容的用途都一目了然，它规定了该内容的写作方式，也指明了它应该放置的位置。"
 
 #: ../../source/map.rst:63
 msgid ":ref:`Tutorials <tutorials>`"
-msgstr ":ref:`Tutorials <tutorials>`"
+msgstr ":ref:`教程 <tutorials>`"
 
 #: ../../source/map.rst:64
 msgid ":ref:`How-to guides <how-to>`"
-msgstr ":ref:`How-to guides <how-to>`"
+msgstr ":ref:`操作指南 <how-to>`"
 
 #: ../../source/map.rst:65
 msgid ":ref:`Reference <reference>`"
-msgstr ":ref:`Reference <reference>`"
+msgstr ":ref:`参考 <reference>`"
 
 #: ../../source/map.rst:66
 msgid ":ref:`Explanation <explanation>`"
-msgstr ":ref:`Explanation <explanation>`"
+msgstr ":ref:`解释 <explanation>`"
 
 #: ../../source/map.rst:67
 msgid "what they do"
-msgstr "他们所做的事情"
+msgstr "它们做些什么"
 
 #: ../../source/map.rst:68
 msgid "introduce, educate, lead"
@@ -207,7 +208,7 @@ msgstr "指导"
 
 #: ../../source/map.rst:70
 msgid "state, describe, inform"
-msgstr "描述、说明、告知"
+msgstr "陈述、描述、告知"
 
 #: ../../source/map.rst:71
 msgid "explain, clarify, discuss"
@@ -267,7 +268,7 @@ msgstr "帮助实现某个特定目标"
 
 #: ../../source/map.rst:85
 msgid "to describe the machinery"
-msgstr "阐释其内部原理"
+msgstr "描述这个系统"
 
 #: ../../source/map.rst:86
 msgid "to illuminate a topic"
@@ -287,7 +288,7 @@ msgstr "一系列步骤"
 
 #: ../../source/map.rst:90
 msgid "dry description"
-msgstr "事实性描述"
+msgstr "干巴巴的描述"
 
 #: ../../source/map.rst:91
 msgid "discursive explanation"
@@ -303,7 +304,7 @@ msgstr "教孩子如何烹饪"
 
 #: ../../source/map.rst:94
 msgid "a recipe in a cookery book"
-msgstr "烹饪书中的食谱"
+msgstr "烹饪书中的菜谱"
 
 #: ../../source/map.rst:95
 msgid "information on the back of a food packet"
@@ -318,7 +319,7 @@ msgid ""
 "Each piece of content is of a kind that not only has one particular job to "
 "do, that job is also clearly distinguished from and contrasted with the "
 "other functions of documentation."
-msgstr "每份内容皆有其归属的类型，而该类型不仅赋予它一项特定的职责，且与文档的其他功能形成明确的区别和对照。"
+msgstr "每一份内容都属于某个类型，这个类型不仅有一项特定的职责，而且这项职责与文档的其他功能区分明确、相互对照。"
 
 #: ../../source/map.rst:103
 msgid "Blur and collapse"
@@ -348,7 +349,7 @@ msgid ""
 " to blur the distinctions (that can be seen repeatedly in examples of "
 "documentation)."
 msgstr ""
-"然而，在地图上每一种类型的文档及其临近类型之间，总有一种天然的亲和性，因而也存在一种模糊彼此边界的自然趋势（这种情形在文档的实例中屡见不鲜）。"
+"然而，在地图上每一种类型的文档及其临近类型之间，总有一种天然的亲和性，因而也存在一种模糊彼此边界的自然趋势（这种情形在文档的实际案例中屡见不鲜）。"
 
 #: ../../source/map.rst:132
 msgid "directs action"
@@ -372,7 +373,7 @@ msgstr "参考"
 
 #: ../../source/map.rst:138
 msgid "describe what is the case"
-msgstr "陈述事实案例"
+msgstr "陈述事实"
 
 #: ../../source/map.rst:140 ../../source/map.rst:143
 msgid "explanation"
@@ -409,7 +410,7 @@ msgstr "最坏的情形是，不同形式彻底混为一体，难解难分，以
 
 #: ../../source/map.rst:169
 msgid "The journey around the map"
-msgstr "周游地图之旅"
+msgstr "环游地图"
 
 #: ../../source/map.rst:171
 msgid ""
@@ -434,8 +435,7 @@ msgid ""
 "However, the idea of a cycle of documentation needs, that proceeds through "
 "different phases, is sound and corresponds to the way that people actually "
 "do become expert in a craft. There is a sense and meaning to this ordering."
-msgstr ""
-"然后，文档需求在不同阶段间往复循环的理念，本身是站得住脚的，它与人们实际精通一门技艺的过程相契合。这一顺序并非率性而为，而是有其内在的意义与合理性。"
+msgstr "然而，文档需求在不同阶段间往复循环的理念，本身是站得住脚的，这个顺序与人们实际精通一门技艺的过程相契合，自有其道理和意义。"
 
 #: ../../source/map.rst:181
 msgid "Moving around the map"
@@ -446,7 +446,7 @@ msgid ""
 "*learning-oriented phase*: We begin by learning, and learning a skill means "
 "diving straight in to do it - under the guidance of a teacher, if we're "
 "lucky."
-msgstr "*以学习为导向的阶段*：一切始于学习。而学习一项技能意味着躬身入局。如果有幸，还能在老师的指导下进行实践。"
+msgstr "*以学习为导向的阶段*：一切始于学习。而学习一项技能，意味着躬身入局。如果有幸，还能有一位老师在旁指导。"
 
 #: ../../source/map.rst:188
 msgid "*goal-oriented phase*: Next we want to put the skill to work."
@@ -457,7 +457,7 @@ msgid ""
 "*information-oriented phase*: As soon as our work calls upon knowledge that "
 "we don't already have in our head, it requires us to consult technical "
 "reference."
-msgstr "*以信息为导向的阶段*：一旦我们的工作涉及尚未掌握的知识时，便需要查阅技术参考文档。"
+msgstr "*以信息为导向的阶段*：一旦我们工作要用到尚未掌握的知识，便需要查阅技术参考。"
 
 #: ../../source/map.rst:191
 msgid ""

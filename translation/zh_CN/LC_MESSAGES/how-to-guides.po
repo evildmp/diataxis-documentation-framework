@@ -4,17 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Yufei Li <yufeiminds@gmail.com>, 2026
 # evildmp <daniele@vurt.org>, 2026
+# Yufei Li <yufeiminds@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
-"Last-Translator: evildmp <daniele@vurt.org>, 2026\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -36,7 +36,7 @@ msgstr "操作指南是一种 **指引**，引导读者解决某个问题或达�
 msgid ""
 "A how-to guide helps the user get something done, correctly and safely; it "
 "guides the user's *action*."
-msgstr "操作指南帮助用户正确且安全地完成某件事；它引导的是用户的 *行动*。"
+msgstr "操作指南帮助用户正确且安全地完成某件事，它引导用户的 *行动*。"
 
 #: ../../source/how-to-guides.rst:12
 msgid ""
@@ -48,11 +48,11 @@ msgstr "它关注的是 *工作* —— 即在真实世界的问题域中，从�
 msgid ""
 "How-to guides direct action, and serve the application of skill. They are "
 "goal-oriented."
-msgstr "操作指南指导行动，面向技能的运用，它是以目标为导向的。"
+msgstr "操作指南指导行动，服务于技能的运用，它是以目标为导向的。"
 
 #: ../../source/how-to-guides.rst:17
 msgid "Goal-oriented"
-msgstr "目标导向"
+msgstr "以目标为导向"
 
 #: ../../source/how-to-guides.rst:18
 msgid "Directs action"
@@ -60,7 +60,7 @@ msgstr "指导行动"
 
 #: ../../source/how-to-guides.rst:19
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/how-to-guides.rst:25
 msgid ""
@@ -79,8 +79,8 @@ msgid ""
 "picture of what your product can actually *do*. A rich list of how-to guides"
 " is an encouraging suggestion of a product's capabilities."
 msgstr ""
-"操作指南之所以重要，不仅仅因为用户需要能够完成任务，还因为你的文档里那份操作指南清单，本身就勾勒出了产品实际能够 *做到* "
-"什么的轮廓。一份丰富的清单，本身就是产品能力的有力佐证。"
+"操作指南之所以重要，不仅因为用户需要借此完成任务，还因为文档中的操作指南列表，本身就有助于勾勒出你的产品实际能 *做到* "
+"什么的轮廓。一份丰富的清单，本身就是对产品能力的有力佐证。"
 
 #: ../../source/how-to-guides.rst:33
 msgid ""
@@ -100,7 +100,7 @@ msgid ""
 " should answer to a human project, in other words. It should show what the "
 "human needs to do, with the tools at hand, to obtain the result they need."
 msgstr ""
-"**操作指南必须从用户视角出发，而非从系统的角度来写**。操作指南代表的是用户需要完成的事。换言之，它是由用户的需求来定义的。每篇操作指南都应该解答一个真实的人类项目。它应该告诉用户，用手头的工具，应该采取哪些行动，才能获得想要的结果。"
+"**操作指南必须从用户视角出发，而非从系统的角度来撰写**。一篇操作指南所呈现的，是用户需要完成的事。换言之，它是由用户的需求来界定的。每篇操作指南都应该回应人的一项实际任务。它应该告诉用户，用手头的工具，应该采取哪些行动，才能获得想要的结果。"
 
 #: ../../source/how-to-guides.rst:42
 msgid ""
@@ -158,7 +158,7 @@ msgstr ""
 msgid ""
 "Secondly, they are disconnected from purpose. What the user needs to know "
 "might be things like:"
-msgstr "其次，它们与实际目标脱节。用户需要知道的内容可能包括："
+msgstr "其次，它们与实际目标相脱节。用户需要了解的内容，可能包括这样一些事情："
 
 #: ../../source/how-to-guides.rst:61
 msgid ""
@@ -185,7 +185,7 @@ msgid ""
 "In either case, it is that project that defines what a how-to guide must "
 "cover."
 msgstr ""
-"在操作指南中，工具只是不起眼的配角，是用户达成目标的手段。当然，有时某个特定目标与某个特定工具或系统组件紧密相关，这时操作指南就会着重介绍这些工具或组件。同样司空见惯的是，操作指南会横跨不同的工具或系统组件，将这些操作整合在一起，而定义这些操作的，则是用户实际需要完成的某件事。不论哪种情况，定义操作指南所涵盖的范围的，都是用户要完成的那个具体的项目。"
+"在操作指南中，工具只是不起眼的配角，是用户达成目标的手段。当然，有时某个特定目标与某个特定工具或系统组件紧密相关，这时你就会发现，操作指南确实会集中围绕该工具或组件展开。同样司空见惯的是，一篇操作指南会横跨不同的工具或系统组件，将他们串联成一系列活动，而这些活动由人需要完成的某项任务来界定。不论哪种情况，决定一篇操作指南必须涵盖哪些内容的，都是那项任务。"
 
 #: ../../source/how-to-guides.rst:74
 msgid "What how-to guides are not"
@@ -211,7 +211,7 @@ msgid ""
 "Often, a how-to guide will need the user to rely on their judgement in "
 "applying the guidance it can provide."
 msgstr ""
-"另一种常见的混淆是，操作指南往往被简单理解为步骤说明。然而，解决问题或者完成任务并不总能归结为一套固定流程。现实中的问题并不总能用线性方案解决。操作指南中的行动序列有时需要分叉、重叠，而且可能有多个切入点和退出点。很多时候，操作指南需要用户结合自身判断来灵活运用其中所提供的指导。"
+"另一种常见的混淆是，人们常常把操作指南仅仅理解为步骤说明。然而，解决问题或者完成任务并不总能归结为一套固定流程，现实中的问题也常常难以用线性方案解决。操作指南中的行动序列有时需要分叉、重叠，而且可能有多个切入点和退出点。很多时候，操作指南还需要用户结合自身判断来灵活运用其中所提供的指导。"
 
 #: ../../source/how-to-guides.rst:84
 msgid "Key principles"
@@ -251,14 +251,14 @@ msgid ""
 " user in their work. They get in the way of the action; if they're "
 "important, link to them."
 msgstr ""
-"任何额外附加的内容都会分散你和用户的注意力，削弱指南的实际效用。常犯的毛病包括忍不住进行解释说明，或者为了求全而堆砌参考。这两者都不属于引导用户完成工作的范畴，反而会阻碍行动；如果确实重要，用链接来引用即可。"
+"任何额外附加的内容都会分散你和用户的注意力，削弱指南的实际效用。常犯的毛病包括忍不住进行解释，或者为了求全而堆砌参考。这两者都不属于引导用户完成工作的范畴，反而会阻碍行动；如果确实重要，用链接来引用即可。"
 
 #: ../../source/how-to-guides.rst:97
 msgid ""
 "A how-to guide serves the work of the already-competent user, whom you can "
 "assume to know what they want to do, and to be able to follow your "
 "instructions correctly."
-msgstr "操作指南面向的是已经上手的用户，可以假定他们目标明确，并且能够准确遵循你的指令。"
+msgstr "操作指南面向的是已经上手的用户，因而可以假定他们目标明确，并且能够准确遵循你的指令。"
 
 #: ../../source/how-to-guides.rst:101
 msgid "Address real-world complexity"
@@ -285,11 +285,11 @@ msgid ""
 " does not. It should start and end in some reasonable, meaningful place, and"
 " require the reader to join it up to their own work."
 msgstr ""
-"在操作指南中，**实用性比完整性更有帮助**。教程需要是完整的、端到端的指南，操作指南则不必。它应当在某个合理且有意义的地方开始和结束，剩下的，由读者把它融入到自己的工作中去。"
+"在操作指南中，**实用性比完整性更有帮助**。教程需要是完整的、端到端的指南，操作指南则不必。它应当在某个合理且有意义的地方开始和结束，剩下的，由读者将它融入到自己的工作中去。"
 
 #: ../../source/how-to-guides.rst:114
 msgid "Provide a set of instructions"
-msgstr "提供指令的集合"
+msgstr "提供指令集合"
 
 #: ../../source/how-to-guides.rst:116
 msgid ""
@@ -334,8 +334,7 @@ msgid ""
 "the user's working environment or even their thinking in a way that benefits"
 " the other, that's a good reason for putting it first."
 msgstr ""
-"有时则没那么明显 —— "
-"两种操作顺序或许可以互换，但若其中一种有助于搭建用户的工作环境，甚至能帮助用户理清思路，从而让另一项操作更顺利，那就有理由把它放在前面。"
+"而有时则没那么明显。两种操作顺序或许可以互换，但若其中一种有助于搭建用户的工作环境，甚至能帮助用户理清思路，从而让另一项操作更顺利，那就有理由把它放在前面。"
 
 #: ../../source/how-to-guides.rst:132
 msgid "Seek flow"
@@ -346,14 +345,14 @@ msgid ""
 "At all times, try to ground your sequences in the patterns of the *user's* "
 "activities and thinking, in such a way that the guide acquires *flow*: "
 "smooth progress."
-msgstr "务求将步骤序列建立于用户的活动和思维的规律之上，使指南具备一种 *流畅感*：即顺利推进的感觉。"
+msgstr "请始终设法将步骤序列建立于用户的活动和思维的规律之上，使指南具备一种 *流畅感*：即顺利推进的感觉。"
 
 #: ../../source/how-to-guides.rst:136
 msgid ""
 "Achieving flow means successfully understanding the user. Paying attention "
 "to sense and meaning in ordering requires paying attention to the way human "
 "beings think and act, and the needs of someone following directions."
-msgstr "要实现这种流畅感意味着你要深入理解用户。若要在安排顺序时关注意义与合理性，就得琢磨人的思考与行动方式，以及跟随你的指令之人的需求。"
+msgstr "如果想要实现这种流畅感，就意味着你要深入理解用户。要在排序时兼顾意义与合理性，就必须关注人的思维与行动方式，以及遵循指示者的需求。"
 
 #: ../../source/how-to-guides.rst:138
 msgid ""
@@ -365,7 +364,7 @@ msgid ""
 "they can be resolved in action? If you require the user to jump back to "
 "earlier concerns, is this necessary or avoidable?"
 msgstr ""
-"同样，这一点有时相当明显：用户若是频繁切换上下文和工具的工作流，显然既笨拙又低效。但你应该向更深一层思考，你要求用户琢磨什么？其思维在工作过程中如何在不同主题间顺畅流转？你要求用户在行动之前，得将多少问题悬于脑海之中？如果你让用户回过头去处理之前的事情，这个回头是必要的，还是能省则省？"
+"同样，这一点有时相当明显：一个让用户反复在上下文和工具之间切换的工作流程，显然笨拙而低效。但你应当看得更深一些。你要求用户思考什么？在工作过程中，其思维如何在不同主题间顺畅流转？你要求用户在行动之前，得将多少问题悬于脑海之中？如果你让用户回过头去处理之前的事情，这个回头是必要的，还是能省则省？"
 
 #: ../../source/how-to-guides.rst:140
 msgid ""
@@ -381,7 +380,7 @@ msgid ""
 "experience of encountering a guide that appears to *anticipate* the user - "
 "the documentation equivalent of a helper who has the tool you were about to "
 "reach for, ready to place it in your hand."
-msgstr "你偶尔会碰到一篇仿佛能 *预判* 你下一步的指南——它就像文档世界里的助手，在你正要伸手时，已经把那件工具递到了你手上。"
+msgstr "你偶尔会碰到一篇仿佛能 *预判* 你下一步的指南 —— 它就像文档世界里的助手，在你正要伸手时，已经把那件工具递到了你手上。"
 
 #: ../../source/how-to-guides.rst:146
 msgid "Pay attention to naming"
@@ -410,7 +409,7 @@ msgstr "极差：*应用性能监控*\\（也许它讲的是 *怎么做*，但�
 #: ../../source/how-to-guides.rst:154
 msgid ""
 "Note that search engines appreciate good titles just as much as humans do."
-msgstr "要知道，搜索引擎与读者一样，对好标题都很买账。"
+msgstr "请注意，搜索引擎和人类一样，都看重好的标题。"
 
 #: ../../source/how-to-guides.rst:159
 msgid "The language of how-to guides"
@@ -446,7 +445,7 @@ msgstr "切勿把所有与 x 相关的可行操作都塞进操作指南。"
 
 #: ../../source/how-to-guides.rst:172
 msgid "Applied to food and cooking"
-msgstr "在美食与烹饪中的应用"
+msgstr "在美食与烹饪中的运用"
 
 #: ../../source/how-to-guides.rst:174
 msgid ""
@@ -454,8 +453,8 @@ msgid ""
 "defines what will be achieved by following it, and **addresses a specific "
 "question** (*How do I make...?* or *What can I make with...?*)."
 msgstr ""
-"不妨以菜谱为例，它是操作指南的绝佳范例。菜谱清晰说明了按步骤执行能达成什么结果，且 **它回答的是一个具体问题**\\ （比如 *我怎么做……？* 或者"
-" *我可以用……做什么？*）。"
+"不妨以菜谱为例，它是操作指南的绝佳范例。菜谱清晰说明了按步骤执行能达成什么结果，而且 **它回答的是一个具体问题**\\ （比如 *我怎么做……？* "
+"或者 *我可以用……做什么？*）。"
 
 #: ../../source/how-to-guides.rst:176
 msgid "A recipe contains a list of ingredients and a list of steps."
@@ -474,7 +473,7 @@ msgid ""
 "Even following a recipe **requires at least basic competence**. Someone who "
 "has never cooked before should not be expected to follow a recipe with "
 "success, so a recipe is not a substitute for a cooking lesson."
-msgstr "即使按菜谱烹饪，**至少也得具备一定的基本功**。一个从未下过厨的人，不能指望他光看菜谱就能成功。所以菜谱也并不能替代烹饪课。"
+msgstr "即使按菜谱烹饪，**至少也得具备一定的基本功**。一个从未下过厨的人，不能指望他光看菜谱就能成功。所以菜谱也并不能取代烹饪课。"
 
 #: ../../source/how-to-guides.rst:183
 msgid ""
@@ -486,4 +485,4 @@ msgid ""
 " excludes both teaching and discussion, and focuses only on **how** to make "
 "the dish concerned."
 msgstr ""
-"想要菜谱的人，你给他一堂烹饪课，他会失望，会恼火。同样，了解某道菜的历史背景固然有趣，但最不想看这些东西的时候，也正是在烹饪之时。好菜谱往往遵循一套成熟的格式，摒弃教学与讨论，只聚焦于如何做这道菜。"
+"想要菜谱的人，你给他一堂烹饪课，他会大失所望，会恼火。同样，了解某道菜的历史背景固然有趣，但最不想看这些东西的时候，也正是在烹饪之时。好菜谱往往遵循一套成熟的格式，摒弃教学与讨论，只聚焦于如何做出这道菜。"

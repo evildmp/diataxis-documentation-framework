@@ -4,7 +4,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Y.D.X., 2026
 # Yufei Li <yufeiminds@gmail.com>, 2026
 # 
 #, fuzzy
@@ -12,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -24,7 +23,7 @@ msgstr ""
 
 #: ../../source/application.rst:2
 msgid "Applying Diátaxis"
-msgstr "应用 Diátaxis"
+msgstr "运用 Diátaxis"
 
 #: ../../source/application.rst:5
 msgid ""
@@ -36,7 +35,7 @@ msgid ""
 "Diátaxis is underpinned by :doc:`systematic theoretical principles "
 "<theory>`, but understanding them is not necessary to make effective use of "
 "the system."
-msgstr "Diátaxis 以 :doc:`系统性的理论原则<theory>` 为基础，但要想有效使用该系统，并不需要先理解它们。"
+msgstr "Diátaxis 以 :doc:`系统性的理论原则<theory>` 为基础，但要想有效运用这套系统，并不需要先理解它们。"
 
 #: ../../source/application.rst:11
 msgid ""
@@ -51,14 +50,16 @@ msgid ""
 "practice. Not only do you not need to understand it all to make use of it, "
 "you will not understand it until you have started using it (this itself is a"
 " Diátaxis principle)."
-msgstr "要运用它，并不需要先彻底理解它；甚至可以说，不付诸实践，就永远不会真正理解它（这本身正是 Diátaxis 的一条原则）。"
+msgstr ""
+"不要等到理解了 Diátaxis，才开始尝试将它付诸实践。你不仅不需要完全理解它就能使用它，而且在开始使用它之前，你也不会真正理解它（这本身就是 "
+"Diátaxis 的一条原则）。"
 
 #: ../../source/application.rst:15
 msgid ""
 "As soon as you feel you have picked up an idea that seems worth applying to "
 "your work, try applying it. Come back here when you need more clarity or "
 "reassurance. Iterate between your work and reflecting on your work."
-msgstr "一旦你觉得某个想法值得应用到工作中，那就去付诸行动。需要更明确的指引或更多把握时，随时回到这里查阅，在实践和反思之间不断迭代。"
+msgstr "如果你觉得某个想法值得运用到自己的工作中，那就去付诸行动。一旦需要更明确的指引或更多把握时，随时回到这里查阅，在实践和反思之间不断迭代。"
 
 #: ../../source/application.rst:20
 msgid "In this section"
@@ -81,11 +82,11 @@ msgstr ":doc:`how-to-guides` —— 以目标为导向的指引"
 
 #: ../../source/application.rst:26
 msgid ":doc:`reference` - information-oriented technical description"
-msgstr ":doc:`reference` ——以信息为导向的技术性描述"
+msgstr ":doc:`reference` —— 以信息为导向的技术性描述"
 
 #: ../../source/application.rst:27
 msgid ":doc:`explanation` - understanding-oriented discussion"
-msgstr ":doc:`explanation` —— 以理解为导向的讨论"
+msgstr ":doc:`explanation` - 以理解为导向的讨论"
 
 #: ../../source/application.rst:29
 msgid ""
@@ -94,12 +95,13 @@ msgid ""
 "execution. Once you've made your first start, the tools and methods outlined"
 " here will help smooth your way."
 msgstr ""
-"Diátaxis 提出了一些指导行动的原则。这些原则会转化为特定的工作方式，并影响文档的流程和执行。一旦你扬帆起航，这里列出的工具和方法将助你一帆风顺。"
+"Diátaxis "
+"规定了指导行动的原则。这些原则会转化为特定的工作方式，并对文档的流程和执行产生影响。一旦你迈出了第一步，这里列出的工具和方法将助你一路畅行无阻。"
 
 #: ../../source/application.rst:31
 msgid ":doc:`compass` - a simple tool for direction-finding"
-msgstr ":doc:`compass` —— 一件辨别方向的简单工具"
+msgstr ":doc:`compass` —— 指引方向的简易工具"
 
 #: ../../source/application.rst:32
 msgid ":doc:`Workflow <how-to-use-diataxis>` in Diátaxis"
-msgstr "Diátaxis 中的 :doc:`工作流程 <how-to-use-diataxis>`"
+msgstr "Diátaxis 中的 :doc:`工作流 <how-to-use-diataxis>`"

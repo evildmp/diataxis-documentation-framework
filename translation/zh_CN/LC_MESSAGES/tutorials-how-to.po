@@ -6,16 +6,15 @@
 # Translators:
 # yms, 2026
 # Yufei Li <yufeiminds@gmail.com>, 2026
-# evildmp <daniele@vurt.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
-"Last-Translator: evildmp <daniele@vurt.org>, 2026\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,7 +24,7 @@ msgstr ""
 
 #: ../../source/tutorials-how-to.rst:4
 msgid "The difference between a tutorial and how-to guide"
-msgstr "教程与操作指南之异同"
+msgstr "教程与操作指南的区别"
 
 #: ../../source/tutorials-how-to.rst:6
 msgid ""
@@ -47,7 +46,7 @@ msgstr "那么，教程与操作指南之间的区别 *究竟是什么*？这个
 msgid ""
 "These are all good questions. Let’s start with the last one. *If the "
 "distinction is really so important, why isn’t it more obvious?*"
-msgstr "这些都是好问题。让我们从最后一个问题开始。*如果这一区分确实如此重要，那为何它不能更加显而易见呢？*"
+msgstr "这些都是好问题。让我们从最后一个问题开始。*如果这一区分真的如此重要，那为什么它并不更显而易见呢？*"
 
 #: ../../source/tutorials-how-to.rst:15
 msgid "Tutorials and how-to guides"
@@ -58,7 +57,7 @@ msgid ""
 "Tutorials and how-to guides both direct action. Tutorials serve the "
 "development of skill, but how-to guides serve the application of skill. They"
 " are learning-oriented and goal-oriented respectively."
-msgstr "教程和操作指南都指引行动。教程面向技能的发展，操作指南面向技能的运用。前者是以学习为导向的，后者是以目标为导向的。"
+msgstr "教程和操作指南都指导行动。教程服务于技能的开发，操作指南服务于技能的运用。前者以学习为导向，后者以目标为导向。"
 
 #: ../../source/tutorials-how-to.rst:15
 msgid "Tutorials"
@@ -70,11 +69,11 @@ msgstr "操作指南"
 
 #: ../../source/tutorials-how-to.rst:18
 msgid "Learning-oriented"
-msgstr "学习导向"
+msgstr "以学习为导向"
 
 #: ../../source/tutorials-how-to.rst:19
 msgid "Goal-oriented"
-msgstr "目标导向"
+msgstr "以目标为导向"
 
 #: ../../source/tutorials-how-to.rst:21
 msgid "Directs action"
@@ -82,11 +81,11 @@ msgstr "指导行动"
 
 #: ../../source/tutorials-how-to.rst:22
 msgid "Serves development of skill"
-msgstr "面向技能开发"
+msgstr "服务于技能开发"
 
 #: ../../source/tutorials-how-to.rst:23
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/tutorials-how-to.rst:31
 msgid "What they have in common"
@@ -111,7 +110,7 @@ msgid ""
 " sequences of actions. You can’t expect success unless you perform the "
 "actions in the right order."
 msgstr ""
-"两者都为用户列出可供遵循的步骤，并且都承诺，如果用户遵循这些步骤，便能达成预期的成功结果。唯有那些已经准备就绪、即将动手操作的用户，才能从中真正获益。它们都刻画了有序的行动序列，若不按正确顺序执行，便难以指望获得成功。"
+"两者都为读者列出要遵循的步骤，并且都承诺：只要读者遵循这些步骤，就能抵达成功的终点。除非用户正亲手操作系统、随时准备动手做事，否则这两类文档都没有多大意义。它们都描述了有序的行动序列；不按正确的顺序执行，就别指望成功。"
 
 #: ../../source/tutorials-how-to.rst:42
 msgid ""
@@ -147,19 +146,19 @@ msgid ""
 "oriented**."
 msgstr ""
 "教程面向学习状态的用户，其职责在于 *提供一次成功的学习体验*。操作指南面向工作状态的用户，其职责在于 "
-"*帮助用户完成一项任务*。这两种需求与职责截然不同——正因如此，教程与操作指南的区分才显得至关重要：教程属于 **学习导向**，而操作指南则属于 "
-"**任务导向**。"
+"*帮助用户完成一项任务*。这两种需求与职责截然不同 —— 正因如此，教程与操作指南的区分才显得至关重要：教程是 **以学习为导向的**，而操作指南是 "
+"**以任务为导向的**。"
 
 #: ../../source/tutorials-how-to.rst:59
 msgid "At study and at work"
-msgstr "在学与用之时"
+msgstr "学习与工作"
 
 #: ../../source/tutorials-how-to.rst:61
 msgid ""
 "We can consider this from the perspective of an actual example. Let’s say "
 "you’re in medicine: a doctor, someone who needs to acquire and apply the "
 "practical, clinical skills of their craft."
-msgstr "我们可以从一个具体的例子出发来思考。假设你身处医学领域：比如你是一名医生，一个需要掌握并运用专业技艺中的实践性临床技能的人。"
+msgstr "我们可以借一个实际例子来思考这一点。假设你身处医学领域：你是一名医生，一个需要习得并运用本专业实用临床技能的人。"
 
 #: ../../source/tutorials-how-to.rst:64
 msgid ""
@@ -168,7 +167,8 @@ msgid ""
 "(all good doctors, even those with long careers behind them, continue to "
 "study to improve their skills)."
 msgstr ""
-"身为医生，你有时处于工作场景之中，*运用自己的技能*；有时则处于学习场景，*开发新的技能*\\（任何优秀的医生，即便已有多年从医经验，也会不断学习以求精进）。"
+"身为医生，你有时处于工作场景之中，*运用自己的技能*；有时则处于学习场景之中，*开发新的技能*\\ "
+"（任何优秀的医生，即便已有多年从医经验，也会不断学习以求精进）。"
 
 #: ../../source/tutorials-how-to.rst:68
 msgid "At study"
@@ -185,7 +185,7 @@ msgid ""
 "gloves, scalpel, needle, thread and so on - and step-by-step you’ll be shown"
 " what to do, and what will happen when you do it."
 msgstr ""
-"在培训的早期阶段，你会学习如何缝合伤口。你将和同学一起从实验室开始，面前的实验台上放着小块的皮肤垫（皮肤垫是由多层合成材料制成的方块，模拟表皮、脂肪及其他组织，其硬度与质地接近人体组织，切割和缝合时的反应亦有一定相似性）。所需工具也一应俱全：手套、手术刀、缝合针、缝线等，并且会一步步地向你演示操作步骤，以及每一步所对应的结果。"
+"在培训初期，你会学习如何缝合伤口。你会在实验室里和同学一起开始，面前的实验台上放着小小的皮肤垫（皮肤垫是多层合成材料块，模拟表皮、脂肪及其他组织，其硬度和质地与人体组织接近，切割和缝合时的反应也大致相仿），所需工具也一应俱全：手套、手术刀、缝合针、缝线等，并且会一步步地看到操作步骤，以及每一步所对应的结果。"
 
 #: ../../source/tutorials-how-to.rst:76
 msgid ""
@@ -196,7 +196,7 @@ msgid ""
 "dismayed at their own attempt, a ragged cut of wildly uneven depths that "
 "looks like something from a knife-fight."
 msgstr ""
-"接着便轮到你了。你拿起手术刀，试探性地在皮肤垫表面划过，只在上层留下一道有气无力的切口（或许会有助教打趣你：这可怜的垫子到底做了什么，竟要受你这么一道难看的划痕）。身旁的同学看着自己的练习成果也面露沮丧，一道深浅不均、粗糙参差的切口，看上去像是浴血奋战留下的痕迹。"
+"接着便轮到你了。你拿起手术刀，试探性地在皮肤垫表面划过，只在上层留下一道有气无力的切口（或许会有助教打趣你：这可怜的垫子到底做了什么，竟要受你这么一道难看的划痕）。身旁的同学看着自己的练习成果也面露沮丧，一道深浅不均、粗糙参差的切口，看上去像是经历了一场刀光剑影。"
 
 #: ../../source/tutorials-how-to.rst:81
 msgid ""
@@ -232,15 +232,13 @@ msgid ""
 "this lesson again and again, and bit by bit your fumbling will turn into "
 "confident practice. You will have acquired basic competence. You will have "
 "**learned by doing**."
-msgstr ""
-"然而，**你已然缝合了第一道伤口**。并且你将会反复重温这一课，一步一步地，当初的笨拙会逐渐转化为自信的实践。你将打下基本功，并将 "
-"**在实践中学习**。"
+msgstr "然而，**你已然缝合了第一道伤口**。你将反复重温这一课，渐渐地，当初的笨拙摸索会逐渐化为自信的操作。你将打下基本功，**在做中学**。"
 
 #: ../../source/tutorials-how-to.rst:101
 msgid ""
 "This is a tutorial. It’s a *lesson*, safely in the hands of an instructor, a"
 " teacher who looks after the interests of a pupil."
-msgstr "这就是教程。他是一堂课，由指导者稳妥地把控，这位教师始终关注着学习者的成长。"
+msgstr "这就是教程。他是一堂课，由指导者稳妥地把控。这位指导者就是一位老师，关心着学生的利益。"
 
 #: ../../source/tutorials-how-to.rst:105
 msgid "At work"
@@ -294,11 +292,11 @@ msgid ""
 " particular task - **they serve your work**."
 msgstr ""
 "即使是常规外科手术，临床手册也包含步骤和检查清单，这些手册正是操作指南。它们的用途不是教你，因为你已然掌握了相应的技能，对这些流程也早已谙熟于心。它们的作用是在临床实践中，引导你安全地完成特定任务"
-" —— **它们为你的工作服务**"
+" —— **它们为你的工作服务**。"
 
 #: ../../source/tutorials-how-to.rst:135
 msgid "Understanding the distinction"
-msgstr "理解这些区别"
+msgstr "理解这一区别"
 
 #: ../../source/tutorials-how-to.rst:137
 msgid ""
@@ -327,15 +325,14 @@ msgstr ""
 
 #: ../../source/tutorials-how-to.rst:163
 msgid "A how-to guide **directs the user’s work**."
-msgstr "操作指南 **为用户的工作引航**."
+msgstr "操作指南 **指导用户的工作**。"
 
 #: ../../source/tutorials-how-to.rst:167
 msgid ""
 "The tutorial follows a **carefully-managed path**, starting at a given point"
 " and working to a conclusion. Along that path, the learner must have the "
 "*encounters* that the lesson requires."
-msgstr ""
-"教程遵循一条 **精心设计** 的路径，从既定起点出发，导向一个结论。在这条路径上，学习者必须 **亲身经历** 课程所设定的那些学习环节。"
+msgstr "教程遵循一条 **精心设计的路径**，从既定起点出发，导向一个结论。在这条路径上，学习者必须获得课程所要求的那些 *学习经历*。"
 
 #: ../../source/tutorials-how-to.rst:173
 msgid ""
@@ -343,8 +340,8 @@ msgid ""
 "the safest, surest way to the goal, but **the path can’t be managed**: it’s "
 "the real world, and anything could appear to disrupt the journey."
 msgstr ""
-"而操作指南旨在达成一个成功的 *结果*，并引导用户沿着最安全可靠的途径抵达目标。但 "
-"**这条路径无法被预先规划**：现实世界变幻莫测，任何意外都可能扰乱这一过程。"
+"而操作指南旨在达成一个成功的 *结果*，引导用户沿着最安全、最可靠的路径抵达目标。但 "
+"**这条路径无法被预先规划**：因为现实世界变幻莫测，任何意外都可能扰乱这一进程。"
 
 #: ../../source/tutorials-how-to.rst:179
 msgid ""
@@ -354,7 +351,7 @@ msgid ""
 "structured, repeatable encounter with them."
 msgstr ""
 "教程的作用在于 "
-"**引导学习者熟悉工作环境**：包括所用工具、术语、流程，以及它们的行为与响应方式等。它旨在通过营造一种结构化的、可复现的接触体验，将这些内容呈现给学习者。"
+"**让学习者熟悉工作**：包括所用工具、术语、流程，以及它们的行为与响应方式等。它的职责是将这些内容引荐给学习者，人为营造一种结构化的、可重复的接触体验。"
 
 #: ../../source/tutorials-how-to.rst:185
 msgid "The how-to guide can and should **assume familiarity** with them all."
@@ -412,7 +409,7 @@ msgstr "操作指南 **无法承诺安全性**；往往只有一次成功完成�
 msgid ""
 "In a tutorial, **responsibility lies with the teacher**. If the learner gets"
 " into trouble, that's the teacher's problem to put right."
-msgstr "在教程中，**责任由教师承担**。一旦学习者遇到问题，那便需要教师加以补救。"
+msgstr "在教程中，**责任在老师的肩上**。学习者一旦遇到问题，那便需要老师来加以补救。"
 
 #: ../../source/tutorials-how-to.rst:232
 msgid ""
@@ -441,7 +438,7 @@ msgid ""
 " for a response."
 msgstr ""
 "教程 **对基础事项做出明确说明** —— "
-"在哪里操作、放在哪里、如何操作对象。它涉及的是切身的操作体验：以我们医学中的例子而言，即按压的力度、器械的握持方式；而在软件教程中，则可能是命令的输入位置，或等待响应的时间长短。"
+"在哪里操作、放在哪里、如何操作对象。它涉及的是身体的体验：以我们的医学例子而言，即按压的力度、器械的握持方式；而在软件教程中，则可能是命令的输入位置，或等待响应的时间长短。"
 
 #: ../../source/tutorials-how-to.rst:251
 msgid ""
@@ -508,7 +505,7 @@ msgid ""
 "paperwork or disposal of particular materials. *How-to guides can, do and "
 "often should cover basic procedures.*"
 msgstr ""
-"然而，情况远不止如此。以一份临床操作手册为例：它可能针对的是一项基础性的常规操作，复杂程度极低；其中的步骤或许只是关于如何正确填写文书，或者处理特定材料之类的日常事务。*操作指南能够、也往往确实需要涵盖基础性的操作流程。*"
+"然而，情况远不止如此。以一份临床操作手册为例：它可能针对的是一项基础性的常规操作，复杂程度极低；其中的步骤或许只是关于如何正确填写文书，或者处理特定材料之类的日常事务。*操作指南可以涵盖、实际也确实涵盖、并且往往应当涵盖基础性的操作*。"
 
 #: ../../source/tutorials-how-to.rst:290
 msgid ""
@@ -527,7 +524,7 @@ msgid ""
 "your skills - just as it was when years earlier, you were learning to suture"
 " your first wound."
 msgstr ""
-"假设你是一位有着多年经验的麻醉师，参加了一门名为“困难新生儿插管”的课程。其中的实操环节本身便是一次学习体验。在指导者的安全指导下，你会进行特定的操作练习来提升技能，正如多年前你学习缝合第一道伤口时所经历的那样。"
+"假设你是一位有着多年经验的麻醉师，参加了一门名为“困难新生儿插管”的课程。其中的实操环节本身便是一次学习体验。在指导者的安全指导下，你会进行特定的操作练习来开发你的技能，正如多年前你学习缝合第一道伤口时所经历的那样。"
 
 #: ../../source/tutorials-how-to.rst:298
 msgid ""
@@ -559,7 +556,7 @@ msgid ""
 "time providing a guide to a real-world procedure would be a literally deadly"
 " document. It would kill people."
 msgstr ""
-"理解这些区分，以及支持这些分类的原因，是写出成功文档的关键所在。一本将教育与实践混为一谈的临床手册，既想传道授业，又想指导现实世界的操作，势必将成为一份名副其实的致命文档，它会害死人的。"
+"理解这些区分，以及坚持这些区分的理由，是写出成功文档的关键所在。一本将教育与实践混为一谈的临床手册，既想传道授业，又想指导现实世界的操作，势必将成为一份名副其实的致命文档，它会害死人的。"
 
 #: ../../source/tutorials-how-to.rst:313
 msgid ""
@@ -571,8 +568,8 @@ msgid ""
 "their study - the development of skills - or in their work - the application"
 " of skills."
 msgstr ""
-"在软件文档这类领域中，我们能够侥幸过关，是因为我们的混淆与失误很少造成致命的后果。然而，我们却会给用户造成大量琐碎的不便与困扰，而且每当我们发布一篇教程或操作指南，而它又未能明确自身的目的是帮助用户学习"
-" —— 即开发技能，还是工作 —— 即运用技能时，这种损害便增加一分。"
+"在软件文档这类领域中，我们能够侥幸过关，是因为我们的混淆与失误很少害死任何人。然而，我们却会给用户造成大量琐碎的不便与困扰，每当我们发布一篇教程或操作指南，而它自己都没弄清自身的目的，究竟是帮助用户学习"
+" —— 即技能的开发，还是工作 —— 即技能的运用之时，这种损害便加深一分。"
 
 #: ../../source/tutorials-how-to.rst:318
 msgid ""

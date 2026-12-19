@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -66,11 +66,11 @@ msgstr "参考和解释"
 msgid ""
 "Diátaxis is a widely-adopted, pragmatic and systematic approach to thinking "
 "about and creating documentation."
-msgstr "Diátaxis 是一种被广泛采用、务实且系统化的方法论，用于指导文档的构思与编写。"
+msgstr "Diátaxis 是一种被广泛采用、务实且系统的方法，用于构思与创建文档。"
 
 #: ../../source/index.rst-1
 msgid "documentation, four, kinds, architecture"
-msgstr "文档，四，分类，架构"
+msgstr "文档，四，类别，架构"
 
 #: ../../source/index.rst:9
 msgid "Diátaxis"
@@ -82,17 +82,17 @@ msgstr "面向技术文档创作的一种系统化方法。"
 
 #: ../../source/index.rst:22
 msgid "Diátaxis is a way of thinking about and doing documentation."
-msgstr "Diátaxis 是一种关于文档编写的思考与实践方式。"
+msgstr "Diátaxis 是一种关于文档创作的思考与实践方式。"
 
 #: ../../source/index.rst:26
 msgid ":doc:`Help translate Diátaxis <translation>` into your language."
-msgstr ":doc:`帮助翻译 Diátaxis <translation>` 到你所使用的语言。"
+msgstr ":doc:`协助翻译 Diátaxis <translation>` 到您的语言。"
 
 #: ../../source/index.rst:28
 msgid ""
 "It prescribes approaches to content, architecture and form that emerge from "
 "a systematic approach to understanding the needs of documentation users."
-msgstr "它从系统化地理解文档用户的需求出发，提出了内容、架构和形式方面的具体方法。"
+msgstr "它规定了内容、架构和形式方面的方法，这些方法源自对文档用户需求的系统化理解。"
 
 #: ../../source/index.rst:31
 msgid ""
@@ -102,8 +102,8 @@ msgid ""
 "that documentation should itself be organised around the structures of those"
 " needs."
 msgstr ""
-"Diátaxis "
-"区分了四种不同的需求，并相应地给出四种文档形式，即：教程、操作指南、参考和解释。它把这四种形式系统化地关联起来，主张文档应该直接围绕用户需求的结构来构建。"
+"Diátaxis 区分了四种不同的需求，并相应地给出四种文档形式，即：*教程*、*操作指南*、*参考* 与 "
+"*解释*。它将这四种形式置于一种系统化的关系之中，并主张文档本身应当围绕这些需求的结构来组织。"
 
 #: ../../source/snippets/diagram.rst:38
 msgid "The Diátaxis map of documentation types"
@@ -124,19 +124,19 @@ msgstr ""
 
 #: ../../source/snippets/diagram.rst:43
 msgid "Learning-oriented"
-msgstr "学习导向"
+msgstr "以学习为导向"
 
 #: ../../source/snippets/diagram.rst:44
 msgid "Goal-oriented"
-msgstr "目标导向"
+msgstr "以目标为导向"
 
 #: ../../source/snippets/diagram.rst:45
 msgid "Information-oriented"
-msgstr "信息导向"
+msgstr "以信息为导向"
 
 #: ../../source/snippets/diagram.rst:46
 msgid "Understanding-oriented"
-msgstr "理解导向"
+msgstr "以理解为导向"
 
 #: ../../source/snippets/diagram.rst:48
 msgid "Directs action"
@@ -148,19 +148,19 @@ msgstr "陈述事实"
 
 #: ../../source/snippets/diagram.rst:50
 msgid "Serves development of skill"
-msgstr "面向技能开发"
+msgstr "服务于技能开发"
 
 #: ../../source/snippets/diagram.rst:51
 msgid "Serves application of skill"
-msgstr "面向技能运用"
+msgstr "服务于技能运用"
 
 #: ../../source/index.rst:39
 msgid ""
 "*Diátaxis*, from the Ancient Greek δῐᾰ́τᾰξῐς: *dia* (\"across\") and *taxis*"
 " (\"arrangement\")."
 msgstr ""
-"*Diátaxis* 一词源自古希腊语 δῐᾰ́τᾰξῐς: 由 *dia* (意为 \"横跨、贯穿\") 和 *taxis* (意为 "
-"\"排列、安排\") 组合而成。"
+"*Diátaxis* 一词源自古希腊语 δῐᾰ́τᾰξῐς：由 *dia*\\（意为“横跨、贯穿”）和 "
+"*taxis*\\（意为“排列、安排”）组合而成。"
 
 #: ../../source/index.rst:41
 msgid ""
@@ -177,7 +177,7 @@ msgid ""
 "maintainers think effectively about their own work."
 msgstr ""
 "Diátaxis "
-"不仅服务文档用户，对文档编写者和维护者也很有帮助。它轻巧、容易上手，用起来也很直接。它不限制具体怎么实现，而是给文档带来一种内在的质量标准，让维护者能更清晰地审视自己的工作。"
+"不仅服务于文档的用户，对文档创建者和维护者也很有价值。它轻量、易于理解，运用起来也直截了当，且不施加任何实现上的约束。它给文档带来一种内在的质量标准，帮助维护者更有效地思考自己的工作。"
 
 #: ../../source/index.rst:48
 msgid "Contents"
@@ -191,25 +191,25 @@ msgstr "上手 Diátaxis 的最佳方式是先阅读一篇简短的入门指南�
 
 #: ../../source/index.rst:72
 msgid "These pages will help make immediate, concrete sense of the approach."
-msgstr "这些页面将帮助您快速、具体地理解这一方法。"
+msgstr "这些页面将帮助您快速而具体地理解这套方法。"
 
 #: ../../source/index.rst:92
 msgid ""
 "This section explores the theory and principles of Diátaxis more deeply, and"
 " sets forth the understanding of needs that underpin it."
-msgstr "本节将更深入地探讨 Diátaxis 的理论与原则，并阐明对需求的理解是如何支撑起它的。”"
+msgstr "本节将更深入地探讨 Diátaxis 的理论与原则，并阐明它对需求的理解，正是这些理解支撑着整个框架。"
 
 #: ../../source/index.rst:111
 msgid ""
 "Diátaxis is proven in practice. Its principles have been adopted "
 "successfully in hundreds of documentation projects."
-msgstr "Diátaxis 历经实战检验，它的原理已在数百个文档项目中成功落地。"
+msgstr "Diátaxis 饱经实战检验，它的原则已在数百个文档项目中成功落地。"
 
 #: ../../source/index.rst:116
 msgid ""
 "Diátaxis has allowed us to build a high-quality set of internal "
 "documentation that our users love, and our contributors love adding to."
-msgstr "Diátaxis 让我们得以建立一套高质量的内部文档，深受用户喜爱，贡献者也乐于为其添砖加瓦。"
+msgstr "Diátaxis 让我们得以建立一套高质量的内部文档，这些文档深受用户喜爱，贡献者也乐于为其添砖加瓦。"
 
 #: ../../source/index.rst:118
 msgid "Greg Frileux, `Vonage <https://vonage.com/>`_"
@@ -225,8 +225,8 @@ msgid ""
 "need when they need them."
 msgstr ""
 "在 Gatsby，我们最近重新组织了开源文档，而 Diátaxis "
-"框架成为了我们的首选参考，贯穿整个项目始终。它的四象限帮助我们理清了每种文档类型中所对应的用户目标。通过围绕 Diátaxis "
-"框架重构文档，我们让用户在需要时，能够更轻松地找到他们所需的资源。"
+"框架成为了我们的首选参考，贯穿整个项目始终。它的四象限帮助我们理清了每种文档类型，以及它们所对应的用户目标。通过围绕 Diátaxis "
+"框架重构文档，我们让用户能够在有需要的时候，更轻松地找到他们所需的资源。"
 
 #: ../../source/index.rst:127
 msgid "`Megan Sullivan <https://hachyderm.io/@meganesulli>`_"
@@ -241,7 +241,7 @@ msgid ""
 "than it's ever been, both for readers and contributors."
 msgstr ""
 "在重新设计 `Cloudflare 开发者文档 <https://developers.cloudflare.com>`_ 的过程中，Diátaxis "
-"成为了我们信息架构的北极星。每当不确定新内容该归入何处时，就会参考这个框架。现在，无论对读者还是贡献者而言，我们的文档都比以往任何时候都更加清晰明了。"
+"成为了我们信息架构的北极星。每当我们不确定新内容该归入何处时，就会参考这个框架。现在，无论对读者还是贡献者而言，我们的文档都比以往任何时候都更加清晰明了。"
 
 #: ../../source/index.rst:134
 msgid "`Adam Schwartz <https://github.com/adamschwartz>`_"

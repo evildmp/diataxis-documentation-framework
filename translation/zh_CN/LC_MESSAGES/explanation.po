@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -60,7 +60,7 @@ msgid ""
 "The concept of *reflection* is important. Reflection occurs *after* "
 "something else, and depends on something else, yet at the same time brings "
 "something new - shines a new light - on the subject matter."
-msgstr "*反思* 这一概念至关重要。反思发生于其他事物之后，并依赖于其他事物，但与此同时又能推陈出新，以新的视角观照主题。"
+msgstr "*反思* 这一概念至关重要。反思发生在其他事物之后，并依赖于此，但与此同时，又能推陈出新，以新的视角观照主题。"
 
 #: ../../source/explanation.rst:26
 msgid ""
@@ -84,7 +84,7 @@ msgid ""
 "It's documentation that it makes sense to read while away from the product "
 "itself (one could say, explanation is the only kind of documentation that it"
 " might make sense to read in the bath)."
-msgstr "它是一种离开产品本身阅读也顺理成章的文档（可以说，解释是唯一一种在浴缸里读也无妨的文档）。"
+msgstr "它是一种离开产品本身来阅读也顺理成章的文档（可以说，解释是唯一一种在浴缸里读也无妨的文档）。"
 
 #: ../../source/explanation.rst:35
 msgid "The value and place of explanation"
@@ -104,7 +104,7 @@ msgid ""
 "can afford to be without an understanding of that craft, and needs the "
 "explanatory material that will help weave it together."
 msgstr ""
-"解释的特点在于它与实践者当下的关切保持距离，对实践者所做的事或工作没有直接影响，因此有时被视为没那么重要，而这显然是一种误解；它或许不如其他三者 "
+"解释的特点在于它与实践者当下的关切保持距离，对他们所做的事或工作没有直接影响，因此有时被视为没那么重要，而这显然是一种误解。它或许不如其他三者 "
 "*紧迫*，但 *重要性* 则毫不逊色。解释并非奢侈品，任何一门技艺的实践者，都不能没有对这门技艺的理解，也都需要解释性材料来帮自己把它编织成形。"
 
 #: ../../source/explanation.rst:43
@@ -149,7 +149,7 @@ msgid ""
 " and makes it safely our own."
 msgstr ""
 "同样地，表示 *理解* 的词语，与意为持有或抓住的词同源（如 "
-"*comprehend*）。能够把握某物或将其纳入掌中，是理解的重要一环。理解将我们掌握一门技艺的其他要素紧密联结，使之真正化为己有。"
+"*comprehend*）。能够把握某物或将其纳入掌中，是“理解”的重要一环。理解将我们掌握一门技艺的其他要素紧密联结，使之真正化为己有。"
 
 #: ../../source/explanation.rst:56
 msgid ""
@@ -172,14 +172,14 @@ msgid ""
 "Instead, explanation tends to be scattered in small parcels in other "
 "sections."
 msgstr ""
-"解释在文档中往往未被明确识别为一种独立的类型；而事物需要被解释这一观念，通常也只是被隐约提及。相反，解释常常零散地分布在其他章节的小片段中。"
+"解释在文档中往往未被明确识别为一种独立的类型；而“事物需要被解释”这一观念，通常也只是被隐约提及。相反，解释往往被拆成小块，零散地分布于其他章节之中。"
 
 #: ../../source/explanation.rst:68
 msgid ""
 "It's not always easy to write good explanatory material. Where does one "
 "start? It's also not clear where to conclude. There is an open-endedness "
 "about it that can give the writer too many possibilities."
-msgstr "撰写优秀的解释性文档并非总是易事。从何入手？又该在何处收笔，难有定数。解释所具有的开放性，会给作者带来过多的可能性。"
+msgstr "撰写优秀的解释性文档并非总是易事。从何入手？又该在何处收笔，难有定数。解释所具有的开放性，往往会给作者带来过多的可能性。"
 
 #: ../../source/explanation.rst:71
 msgid ""
@@ -257,7 +257,7 @@ msgid ""
 "connection policies*."
 msgstr ""
 "解释类文档是 *关于* 某个主题的，也就是说，它们围绕该主题 "
-"*展开*。解释指南的名称也应体现这一点；你应该能在每个标题前加上一个隐含的（甚至明确的）*关于*。例如：*《关于用户认证》* 或 "
+"*展开*。解释指南的名称也应体现这一点；你应该能在每个标题前加上一个隐含的（甚至明确的）\\ *关于*。例如：*《关于用户认证》* 或 "
 "*《关于数据库连接策略》*。"
 
 #: ../../source/explanation.rst:114
@@ -288,7 +288,7 @@ msgid ""
 "In explanation, you're not giving instruction or describing facts - you're "
 "opening up the topic for consideration. It helps to think of explanation as "
 "discussion: discussions can even consider and weigh up contrary *opinions*."
-msgstr "在解释中，你并非发号施令，亦非陈述事实，而是将主题展开，引人思考。将解释视为讨论不无裨益：讨论甚至能够考量并权衡相反的 *观点*。"
+msgstr "在解释中，你并非发号施令，亦非陈述事实，而是将主题展开，引人思考。将解释视为讨论不无裨益，因为讨论甚至能够考量并权衡相反的 *观点*。"
 
 #: ../../source/explanation.rst:124
 msgid "Keep explanation closely bounded"
@@ -302,7 +302,7 @@ msgid ""
 "places for these, and allowing them to creep in interferes with the "
 "explanation itself, and removes them from view in the correct place."
 msgstr ""
-"解释的一个风险是，它往往会将其他内容吸纳进来。作者一心想要全面论述该主题，便容易产生冲动，将相关的操作指令或技术性的描述一并纳入。但文档中自有其他位置安置这些内容；任由它们渗入解释，不仅干扰解释本身，还会让这些内容在正确的位置上隐没不见。"
+"解释的一个风险是，它往往会将其他内容也吸纳进来。如果写作者一心想要覆盖主题，便忍不住把相关的指导或技术描述也纳入其中。但文档中已有其他地方适合安放这些内容。任由它们混入解释，既会干扰解释本身，也会使它们在本该出现的地方缺席。"
 
 #: ../../source/explanation.rst:132
 msgid "The language of explanation"

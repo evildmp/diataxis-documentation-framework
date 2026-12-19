@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
@@ -43,13 +43,13 @@ msgid ""
 "A tutorial serves the user's *development* of skills and knowledge - their "
 "study. Its purpose is not to help the user get something done, but to help "
 "them learn."
-msgstr "教程旨在促进用户对技能和知识的开发，换句话说，其目的并非帮助用户完成某项具体的任务，而是帮助他们学习。"
+msgstr "教程旨在促进用户对技能和知识的开发，也就是说，它的目的并非帮助用户完成某项具体的任务，而是帮助他们学习。"
 
 #: ../../source/tutorials.rst:16
 msgid ""
 "Tutorials direct action, and serve the development of skill. They are "
 "learning-oriented."
-msgstr "教程指导行动，面向技能的开发，它是以学习为导向的。"
+msgstr "教程指导行动，服务于技能的开发，它是以学习为导向的。"
 
 #: ../../source/tutorials.rst:17
 msgid "Learning-oriented"
@@ -61,7 +61,7 @@ msgstr "指导行动"
 
 #: ../../source/tutorials.rst:19
 msgid "Serves development of skill"
-msgstr "面向技能开发"
+msgstr "服务于技能开发"
 
 #: ../../source/tutorials.rst:25
 msgid "A tutorial in other words is a lesson."
@@ -77,7 +77,7 @@ msgid ""
 "of tools, workflows, concepts, commands. And so on."
 msgstr ""
 "要注意的是，学生虽然通过实践来学习，但其 *所做* 并不等同于其 "
-"*所学*。经过动手实践，他们会获得理论知识（即事实）、对事物的认知和熟练度。也会了解事物之间如何关联、如何相互作用，以及如何与之互动。还会学到事物的名称、工具的使用、工作流程、概念、命令等等。"
+"*所学*。经过动手实践，他们会获得理论知识（即事实）、对事物的认知和熟练度，也会了解事物之间如何关联、如何相互作用、如何与之互动，以及事物的名称、工具的使用、工作流程、概念、命令等等。"
 
 #: ../../source/tutorials.rst:34
 msgid "The tutorial as a lesson"
@@ -88,14 +88,14 @@ msgid ""
 "A lesson entails a relationship between a teacher and a pupil. In all "
 "learning of this kind, *learning takes place as the pupil applies themself "
 "to tasks under the instructor's guidance*."
-msgstr "课程意味着师生之间的纽带。在诸如此类的学习过程中，*学习发生在学生在指导者的引导下全心投入任务之时*。"
+msgstr "课程意味着师生之间的一种纽带。在所有这类学习过程中，*每当学生在指导者引导下全心投入任务之时，学习便发生了*。"
 
 #: ../../source/tutorials.rst:38
 msgid ""
 "A lesson is a *learning experience*. In a learning experience, what matters "
 "is what the learner does and what happens. By contrast, the teacher's "
 "explanations and recitations of fact are far less important."
-msgstr "课程是一种 *学习体验*。在学习体验中，重要的是学习者做了什么、发生了什么。相比之下，教师的讲解和事实陈述则远没有那么重要。"
+msgstr "课程是一种 *学习体验*。在这种体验中，重要的是学习者做了什么、发生了什么。相比之下，教师的讲解和对事实的陈述则远没有那么重要。"
 
 #: ../../source/tutorials.rst:40
 msgid ""
@@ -121,7 +121,7 @@ msgid ""
 "follow the teacher's directions as closely as they can. There is no "
 "responsibility on the pupil to learn, understand or remember."
 msgstr ""
-"课程就像是师生之间的一份契约，几乎所有责任都压在老师身上。老师要负责学生学什么、怎么学，还要尽力确保学生学有所成。而在这份契约中，学生唯一的义务就是专心听讲，尽可能严格遵循教师的指导。但他们并没有学会、理解或记住的义务。"
+"课程就像是师生之间的一份契约，几乎所有责任都压在老师身上。老师要负责学生学什么、怎么学，还要尽力确保学生学有所成。而在这份契约中，学生唯一的义务就是专心听讲，尽可能严格遵循教师的指导。但其实他们并没有学会、理解或记住的义务。"
 
 #: ../../source/tutorials.rst:52
 msgid "At the same time, the exercise you put your pupils through must be:"
@@ -157,7 +157,7 @@ msgid ""
 "many products lack good tutorials, or lack tutorials completely; tutorials "
 "are often conflated with how-to guides."
 msgstr ""
-"教程很少能做得好，一方面是因为它们确实很难写好，另一方面是因为人们对它们的理解不够深入。在软件领域，很多产品要么缺少好的教程，要么根本没有教程；教程还常常与操作指南混为一谈。"
+"教程很少能做得好，一方面是因为它们确实很难写好，另一方面是因为人们对它们的理解不够深入。在软件领域，很多产品要么缺少好的教程，要么根本没有教程，而且教程还常常与操作指南混为一谈。"
 
 #: ../../source/tutorials.rst:65
 msgid ""
@@ -170,7 +170,7 @@ msgstr "在一堂理想的课程中，老师在现场与学生互动并答疑解
 msgid ""
 "Writing and maintaining tutorials can consume a remarkable amount of effort "
 "and time."
-msgstr "撰写和维护教程可能需要投入相当可观的时间和精力。"
+msgstr "撰写和维护教程，可能需要投入相当可观的时间和精力。"
 
 #: ../../source/tutorials.rst:71
 msgid ""
@@ -179,7 +179,7 @@ msgid ""
 "rapidly, meaning that all that work needs to be done again to ensure that "
 "the tutorial still performs its required functions."
 msgstr ""
-"打造一个满足上述所有标准的学习体验，已实属不易；而在很多情况下，产品本身迭代很快，这往往意味着所有工作都得从头来过，才能确保教程仍然能发挥它应有的作用。"
+"打造一个满足上述所有标准的学习体验，已实属不易。而在很多情况下，产品本身迭代就很迅猛，这往往意味着所有工作都得从头来过，才能确保教程依然能发挥它应有的作用。"
 
 #: ../../source/tutorials.rst:73
 msgid ""
@@ -287,14 +287,14 @@ msgid ""
 "scalable web application. Along the way we will encounter containerisation "
 "tools and services.*"
 msgstr ""
-"若想在教程中向学习者提供所需的整体图景，最简单的方法就是在开头直接说明： *本教程将创建并部署一个可扩展的 Web "
+"若想在教程中向学习者提供所需的整体图景，最简单的方法就是在开头直接挑明，例如： *本教程将创建并部署一个可扩展的 Web "
 "应用，在此过程中将会涉及容器化工具和服务。*"
 
 #: ../../source/tutorials.rst:108
 msgid ""
 "This is not the same as saying: *In this tutorial you will learn...* - which"
 " is presumptuous and a very poor pattern."
-msgstr "这种说法与：*在此教程中你将学习到……* 的说法截然不同，后者既显得自以为是，同时也是一种极不可取的模式。"
+msgstr "这与：*在此教程中你将学习到……* 的说法截然不同，后者既显得自以为是，同时也是一种极不可取的模式。"
 
 #: ../../source/tutorials.rst:112
 msgid "Deliver visible results early and often"
@@ -308,7 +308,7 @@ msgid ""
 "rapidly and repeatedly. Each one of those results should be something that "
 "the user can see as meaningful."
 msgstr ""
-"你的学习者可能正在折腾一些他们并不完全理解的、新奇且陌生的东西。而理解来自于对因果关系的把握，因此应让他们看到结果，并迅速、反复地建立这种联系。每种结果都应当是用户认为有意义的内容。"
+"你的学习者可能正在折腾一些他们并不完全理解的、新奇且陌生的东西。而理解来自于对因果关系的把握，因此应让他们看到结果，并迅速、反复地建立这种联系。每种结果都应该是用户认为有意义的内容。"
 
 #: ../../source/tutorials.rst:116
 msgid ""
@@ -327,7 +327,7 @@ msgid ""
 "tutorial is to keep providing feedback to the learner that they are indeed "
 "on the right path."
 msgstr ""
-"在教程的每一步，用户都会经历一个焦虑时刻：这个操作会产生正确的结果吗？好的教程要做的事情之一，就在于不断给学习者反馈，让他们知道自己走在正确的路上。"
+"在教程的每一步，用户都会经历一个焦虑时刻：这个操作会产生正确的结果吗？好的教程要做的事情之一，就在于不断给学习者反馈，让他们知道自己走在正确的道路上。"
 
 #: ../../source/tutorials.rst:124
 msgid ""
@@ -391,25 +391,25 @@ msgstr "任何技能或技艺的行家里手，都会有一种“手感”，这
 msgid ""
 "As skill develops, it flows in a confident rhythm and becomes a kind of "
 "pleasure. It's the pleasure of walking, for example."
-msgstr "随着技艺精进，它会以一种笃定的节奏自然流转，渐成一种愉悦。就如徒步的快乐，莫过于此。"
+msgstr "随着技能的开发，它会以一种笃定的节奏自然流转，渐成一种愉悦。就如徒步的快乐一样，莫不如是。"
 
 #: ../../source/tutorials.rst:150
 msgid ""
 "Pay attention to your own *feeling of doing* in your work. What is it like "
 "to perform a particular operation?"
-msgstr "请留意你在工作时的 *手感*。完成一个具体操作时，你有什么样的感受？"
+msgstr "请留意你在工作时的 *手感*。当你在完成一个具体操作时，你有什么样的感受？"
 
 #: ../../source/tutorials.rst:152
 msgid ""
 "Your learner's skill depends upon their discovering this feeling, and its "
 "becoming a pleasure."
-msgstr "你的学习者的技能水平，取决于他们能否发现这种感受，并将它变成一种享受。"
+msgstr "你的学习者所拥有的技能水平，取决于他们能否发现这种感受，并将它变成一种快乐。"
 
 #: ../../source/tutorials.rst:154
 msgid ""
 "Your challenge as the creator of a tutorial is to ensure that its tasks tie "
 "together purpose and action so they become a cradle for this feeling."
-msgstr "作为教程创作者的挑战在于，如何确保教程中的任务能协调目标与行动，成为孕育这种“手感”的摇篮。"
+msgstr "作为教程创作者，你的挑战在于，确保教程中的任务将目标与行动融为一体，成为孕育这种“手感”的摇篮。"
 
 #: ../../source/tutorials.rst:158
 msgid "Encourage and permit repetition"
@@ -420,8 +420,7 @@ msgid ""
 "Learners will return to and repeat an exercise that gives them success, for "
 "the pleasure they find in getting the expected result. Doing so reaffirms to"
 " them that they can do it, and that it works."
-msgstr ""
-"学习者会反复重温那些曾使他们大获成功的练习，因为从预期结果中得到的满足感令他们愉悦。这种重复会再次向他们证明：自己能够做到，且方法行之有效。"
+msgstr "学习者会反复重温那些曾使他们斩获成功的练习，因为获得预期的结果会带来愉悦。这会让他们再次确信：自己能够做到，而且方法行之有效。"
 
 #: ../../source/tutorials.rst:162
 msgid ""
@@ -457,7 +456,7 @@ msgid ""
 " now they are concerned with *doing*. Explanation distracts their attention "
 "from that, and blocks their learning."
 msgstr ""
-"*教程绝非解释的地方*。在教程中，用户专注于在你的指导下拿到预期结果。*此后*，当他们万事俱备之时，自然会去寻求解释，但现在，*动手做* "
+"*教程绝非解释的地方*。在教程中，用户专注于在你的指导下拿到预期结果。*此后*，在他们做好准备之时，自然会去寻求解释，但现在，*动手做* "
 "才是他们关心的事情。解释会分散他们对操作的注意力，反而阻碍学习。"
 
 #: ../../source/tutorials.rst:176
@@ -468,7 +467,7 @@ msgid ""
 "that explanation, so that it's available, but doesn't get in the way."
 msgstr ""
 "比如，只需简单说一句 *我们使用 HTTPS，因为它更安全* 就足够了。至于 HTTPS "
-"的详细讨论和解释，自有其合适的场合，但不是现在。你可以提供链接或引用指向那部分解释，让它触手可及，又不妨碍当前的学习。"
+"的详细讨论和解释，自有其合适的场合，但不是现在。你可以提供链接或引用指向那部分解释，让它触手可及，又不妨碍当下的学习。"
 
 #: ../../source/tutorials.rst:180
 msgid ""
@@ -487,7 +486,7 @@ msgid ""
 "understanding - but these are not what we need in a tutorial, and it's not "
 "how successful learning or teaching works."
 msgstr ""
-"作为一个老师，解释说明是最难抵御的诱惑之一；即使是经验丰富的教师，也很难接受一个事实，学生的学习其实并不依赖解释。这太正常了。一旦我们自己弄懂了什么，就会习惯用抽象的方式去梳理它，并且也希望以此方式传达给他人。理解意味着把握一般性的概念，而抽象则是理解的逻辑形式。但这些在教程里并无用处，也不是成功的教与学应有的样子。"
+"作为一个老师，解释是最难抵御的诱惑之一；即使是经验丰富的老师，也很难接受一个事实，学生的学习其实并不依赖解释。这太正常了，一旦我们自己弄懂了什么，就会习惯性地用抽象的方式去梳理它，并且也希望以此方式传达给他人。理解意味着把握一般性的概念，而抽象则是理解的逻辑形式。但这些在教程里并无用处，也不是成功的教与学应有的样子。"
 
 #: ../../source/tutorials.rst:184
 msgid ""
@@ -505,7 +504,8 @@ msgid ""
 "In a learning situation, your student is in the moment, a moment composed of"
 " concrete things. You are responsible for setting up and maintaining the "
 "student's flow, from one concrete action and result to another."
-msgstr "在学习情境下，学习者处于由具体事物构成的当下之中。你的职责是构建并维持学习者的流畅感，使其从一个具体的行动与结果，过渡到下一个。"
+msgstr ""
+"在学习情境中，学生正身处当下，而这个当下由一件件具体事物构成。你的职责是构建并维持学习者的流畅感，让他们从一个具体的行动与结果，顺利推进到下一个。"
 
 #: ../../source/tutorials.rst:192
 msgid ""
@@ -522,7 +522,8 @@ msgid ""
 "moves in one direction: from the concrete and particular, towards the "
 "general and abstract. The latter *will* emerge from the former."
 msgstr ""
-"你可能会觉得，持续聚焦于具体和个别的事物，会让学生失去看到或把握更宏观模式的机会，但事实恰恰相反。我们的大脑最擅长的一件事，就是从具体的例子中感知到普适的规律。所有的学习都向着同一个方向进发：从具体和个别，走向一般和抽象，而后者会从前者中自然涌现出来。"
+"这似乎会让人觉得：如果你始终把注意力集中在具体而个别的事物上，就等于剥夺了学生看见或把握更大的一般模式的机会，但事实恰恰相反。我们的大脑最为擅长的事，就是从具体的例子中感知到普适的规律。一切学习都朝着一个方向推进：从具体而个别，走向一般而抽象。后者"
+" *必将* 从前者中涌现出来。"
 
 #: ../../source/tutorials.rst:198
 msgid "Ignore options and alternatives"
@@ -537,14 +538,14 @@ msgid ""
 "focused on what's required to reach the conclusion*, and everything else can"
 " be left for another time."
 msgstr ""
-"你的任务是帮助学习者顺利抵达终点。哪怕途中有趣的岔路再多（例如你所用的命令还有别的选项，API "
-"还有别的用法，任务还有别的实现方式）——请一概无视。*你的引导必须始终聚焦于完成目标所需的一切*，余下的留待以后再说。"
+"你的任务是帮助学习者顺利抵达终点。哪怕途中有趣的岔路再多（例如你所用的命令还有别的选项，API 还有别的用法，任务还有别的实现方式）—— "
+"请一概无视。*你的引导必须始终聚焦于完成目标所需的一切*，余下的不妨留待以后再说。"
 
 #: ../../source/tutorials.rst:202
 msgid ""
 "Doing this helps keep your tutorial shorter and crisper, and saves both you "
 "and the reader from having to do extra cognitive work."
-msgstr "这样一来，教程会更加简短精炼，同时避免你和读者付出额外的认知成本。"
+msgstr "这样做有助于保持教程简短精炼，并省去你和读者额外的认知成本。"
 
 #: ../../source/tutorials.rst:206
 msgid "Aspire to perfect reliability"
@@ -608,7 +609,7 @@ msgstr "我们 ……"
 msgid ""
 "The first-person plural affirms the relationship between tutor and learner: "
 "you are not alone; we are in this together."
-msgstr "使用第一人称复数，这阐明了导师与学习者之间的纽带：你并非孤军奋战，我们共同前行。"
+msgstr "使用第一人称复数，这阐明了导师与学习者之间的关系：你并非孤军奋战，我们携手同行。"
 
 #: ../../source/tutorials.rst:230
 msgid "In this tutorial, we will ..."
@@ -654,7 +655,7 @@ msgstr "注意 …… 记住 …… 我们来确认一下 ……"
 msgid ""
 "Give your learner plenty of clues to help confirm they are on the right "
 "track and orient themselves."
-msgstr "给学习者充分的线索，帮助他们确认自己走在正轨，把握方向。"
+msgstr "给学习者提供充足的线索，帮助他们确认自己走在正确的道路上，找准自己所处的方位。"
 
 #: ../../source/tutorials.rst:240
 msgid "You have built a secure, three-layer hylomorphic stasis engine..."
@@ -667,7 +668,7 @@ msgstr "描述（并适度赞赏）学习者已经取得的成果。"
 
 #: ../../source/tutorials.rst:247
 msgid "Applied to food and cooking"
-msgstr "在美食与烹饪中的应用"
+msgstr "在美食与烹饪中的运用"
 
 #: ../../source/tutorials.rst:249
 msgid "A child proudly showing a dish he has helped prepare"
@@ -678,20 +679,20 @@ msgid ""
 "Someone who has had the experience of teaching a child to cook will "
 "understand what matters in a tutorial, and just as importantly, the things "
 "that don't matter at all."
-msgstr "如果你教过孩子烹饪，你就会理解教程里什么重要，什么根本不重要，而后者同样关键。"
+msgstr "如果你教过孩子烹饪，就会明白教程中什么才是重要的，而同样，也会明白哪些事情根本无关紧要。"
 
 #: ../../source/tutorials.rst:254
 msgid ""
 "It really doesn't matter what the child makes, or how correctly they do it. "
 "The value of a lesson lies in what the child gains, not what they produce."
-msgstr "孩子做了什么、做得对不对，其实都不要紧。一堂课的价值在于孩子的收获，而不是做出了什么。"
+msgstr "孩子做了什么、做得对不对，其实都不要紧。一堂课的价值在于孩子收获了什么，而不是做出了什么。"
 
 #: ../../source/tutorials.rst:256
 msgid ""
 "Success in a cooking lesson with a child is not the culinary outcome, or "
 "whether the child can now repeat the processes on their own. Success is when"
 " the child acquires the knowledge and skills you were hoping to impart."
-msgstr "和孩子一起上一堂烹饪课，成功与否不取决于烹饪成果，也不在于孩子能否独立重复烹饪过程，而在于他是否学会了你希望传授的知识与技能。"
+msgstr "和孩子一起上一堂烹饪课，成功与否不取决于烹饪成果，也不在于孩子能否独立重现烹饪过程，而是孩子学会了你希望传授给他的知识与技能。"
 
 #: ../../source/tutorials.rst:258
 msgid ""
@@ -699,7 +700,7 @@ msgid ""
 "experience of being in the kitchen with you, and wants to return to it. "
 "Learning a skill is never a once and for all matter. Repetition is always "
 "required."
-msgstr "关键之处还在于，孩子从和你一起待在厨房的时光里发现了乐趣，并渴望再次参与。学习技能绝非一劳永逸，重复总是必不可少的。"
+msgstr "这件事的一个关键前提是：孩子要能在与你共处厨房的经历中发现乐趣，并愿意再次回到其中。学习一项技能从来不是一劳永逸的事，重复始终不可或缺。"
 
 #: ../../source/tutorials.rst:260
 msgid ""
@@ -716,7 +717,7 @@ msgid ""
 "The child learns all this by working alongside you in the kitchen; in its "
 "own time, at its own pace, **through the activities** you do together, and "
 "not from the things you say or show."
-msgstr "孩子是在厨房里与你并肩劳作的过程中学会这一切的；按照自己的时间和节奏，**通过一起进行的活动**，而非仅仅通过你的言语或示范。"
+msgstr "孩子是在厨房里与你并肩劳作的过程中学会这一切的；按照自己的时间和节奏，**通过一起进行的活动**，绝非仅仅通过你的言语或示范。"
 
 #: ../../source/tutorials.rst:264
 msgid ""
