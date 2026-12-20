@@ -36,6 +36,7 @@ html_theme_options = {
     },
     "dark_css_variables": {
         "color-background-secondary": "#000",
+        "color-foreground-primary": "#eee",
     },
 }
 html_static_path = ["../_static"]
