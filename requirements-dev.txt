@@ -1,2 +1,3 @@
 -r requirements.txt
+-r font-tools/requirements.dev
 pytest>=9.0
