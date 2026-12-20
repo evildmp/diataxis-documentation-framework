@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Giorgio Pasotti, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/danieleprocida/teams/120528/it/)\n"
@@ -454,19 +454,19 @@ msgstr ""
 
 #: ../../source/foundations.rst:157
 msgid "Directs action"
-msgstr "Suggerisce l'azione"
+msgstr "Uso direttivo"
 
 #: ../../source/foundations.rst:158
 msgid "Describes what is"
-msgstr "Descrive cosa è"
+msgstr "Uso descrittivo"
 
 #: ../../source/foundations.rst:159
 msgid "Serves development of skill"
-msgstr "Sviluppa la competenza"
+msgstr "Sviluppo della competenza"
 
 #: ../../source/foundations.rst:160
 msgid "Serves application of skill"
-msgstr "Applica la competenza"
+msgstr "Applicazione della competenza"
 
 #: ../../source/foundations.rst:162
 msgid "Tutorials"
@@ -486,19 +486,19 @@ msgstr "Spiegazione"
 
 #: ../../source/foundations.rst:167
 msgid "Learning-oriented"
-msgstr "Orientato all'apprendimento"
+msgstr "Orientamento all'apprendimento"
 
 #: ../../source/foundations.rst:168
 msgid "Goal-oriented"
-msgstr "Orientato all'obbiettivo"
+msgstr "Orientamento all'obiettivo"
 
 #: ../../source/foundations.rst:169
 msgid "Information-oriented"
-msgstr "Orientato all'informazione"
+msgstr "Orientamento all'informazione"
 
 #: ../../source/foundations.rst:170
 msgid "Understanding-oriented"
-msgstr "Orientato alla comprensione"
+msgstr "Orientamento alla comprensione"
 
 #: ../../source/foundations.rst:178
 msgid "Working with clusters of meaning"

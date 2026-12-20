@@ -88,7 +88,7 @@ msgstr ""
 
 #: ../../source/application.rst:24
 msgid ":doc:`tutorials` - learning-oriented experiences"
-msgstr ":doc:`tutorial` - esperienze orientate all'apprendimento"
+msgstr ":doc:`tutorials` - esperienze orientate all'apprendimento"
 
 #: ../../source/application.rst:25
 msgid ":doc:`how-to-guides` - goal-oriented directions"
@@ -96,11 +96,11 @@ msgstr ":doc:`how-to-guides` - direzzioni orientate a risutati"
 
 #: ../../source/application.rst:26
 msgid ":doc:`reference` - information-oriented technical description"
-msgstr ":doc:`riferimento` - descrizioni tecniche orientate all'informazione"
+msgstr ":doc:`reference` - descrizioni tecniche orientate all'informazione"
 
 #: ../../source/application.rst:27
 msgid ":doc:`explanation` - understanding-oriented discussion"
-msgstr ":doc:`spiegazione` - discussioni orientate alla comprensione"
+msgstr ":doc:`explanation` - discussioni orientate alla comprensione"
 
 #: ../../source/application.rst:29
 msgid ""
@@ -116,7 +116,7 @@ msgstr ""
 
 #: ../../source/application.rst:31
 msgid ":doc:`compass` - a simple tool for direction-finding"
-msgstr ":doc:`bussola` - un semplice strumento per trovare direzioni"
+msgstr ":doc:`compass` - un semplice strumento per trovare direzioni"
 
 #: ../../source/application.rst:32
 msgid ":doc:`Workflow <how-to-use-diataxis>` in Diátaxis"
