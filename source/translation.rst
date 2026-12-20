@@ -1,9 +1,7 @@
 Help translate Diátaxis
 =======================
 
-If you'd like to help translate Diátaxis into your language, that would be very welcome. `Join us on Slack <https://join.slack.com/t/diataxis/shared_invite/zt-4abrs3ykn-ysfaJP2SZhd8Ff5PxGufdg>` if you'd like to contribute.
-
-..  include:: /snippets/translation-status.rst
+If you'd like to help translate Diátaxis into your language, that would be very welcome. `Join us on Slack <https://join.slack.com/t/diataxis/shared_invite/zt-4abrs3ykn-ysfaJP2SZhd8Ff5PxGufdg>`_ if you'd like to contribute.
 
 As soon as a translation is complete, I will publish it on https://diataxis.fr. So far, Diátaxis is available there in English and Polish.
 
@@ -87,6 +85,11 @@ Gender of *Diátaxis*
 
 In European languages, *Diátaxis* is feminine. This follows the pattern for words like *praxis*, *thesis* and so on.
 
+
+Notes for Italian translators
+-----------------------------
+
+The form of address in Diátaxis is *voi*. Page titles and headings may use the infinitive (e.g. "Applicare Diátaxis") where appropriate.
 
 -------
 

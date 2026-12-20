@@ -134,11 +134,11 @@ Diátaxis is proven in practice. Its principles have been adopted successfully i
     -- `Adam Schwartz <https://github.com/adamschwartz>`_
 
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :titlesonly:
+..  toctree::
+    :maxdepth: 1
+    :hidden:
+    :titlesonly:
 
-   colophon
-   translation
-   news
+    translation
+    colophon
+    news
