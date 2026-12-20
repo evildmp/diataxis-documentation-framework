@@ -295,12 +295,24 @@
   writing-mode: vertical-rl;
   transform: translateX(-50%) rotate(180deg);
 }
-/* Stacked: upright glyphs (no rotation; transform-origin irrelevant). */
-.diataxis-diagram .diagram--stacked .slot.axis-label-top > span,
+/* Stacked: upright glyphs with vertical compensation to preserve outward
+   placement without the rotated mode's 180-degree transform. */
+.diataxis-diagram .diagram--stacked .slot.axis-label-top > span {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  transform: translateX(-50%) translateY(-100%);
+}
 .diataxis-diagram .diagram--stacked .slot.axis-label-bottom > span {
   writing-mode: vertical-rl;
   text-orientation: upright;
-  transform: translateX(-50%);
+  transform: translateX(-50%) translateY(100%);
+}
+/* The flipped subset anchors need the opposite vertical compensation. */
+.diataxis-diagram .diagram--stacked.diagram--axis-high .slot.axis-label-bottom > span {
+  transform: translateX(-50%) translateY(-100%);
+}
+.diataxis-diagram .diagram--stacked.diagram--axis-low .slot.axis-label-top > span {
+  transform: translateX(-50%) translateY(100%);
 }
 /* --- Half-annotations (overlays) -------------------------------------- */
 .diataxis-diagram .annotation-block {

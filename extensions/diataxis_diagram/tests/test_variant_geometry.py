@@ -36,6 +36,7 @@ _mod = _il.module_from_spec(_spec)
 _spec.loader.exec_module(_mod)
 _build_html = _mod._build_html
 _diagram_blocks = _mod._diagram_blocks
+shared_css = _mod.shared_css
 TITLE_TEXT = _mod.TITLE_TEXT
 DESC_TEXT = _mod.DESC_TEXT
 
@@ -133,6 +134,58 @@ def test_y_axis_mode_stacked_from_config(tmp_path: Path):
     cls = _inner_div_class(block)
     assert "diagram--stacked" in cls, cls
     assert "diagram--rotated" not in cls, cls
+
+
+def test_stacked_axis_labels_have_vertical_compensation():
+    """Stacked labels must move outward instead of into the centre.
+
+    Rotated mode's 180-degree transform also reverses the label box's
+    direction. Stacked mode needs its own vertical compensation when using
+    the same anchors; checking only the mode class misses this regression.
+    """
+    rules = re.findall(r"([^{}]+)\{([^{}]*)\}", shared_css(), re.DOTALL)
+
+    def bodies(side: str) -> list[str]:
+        return [
+            body
+            for selector, body in rules
+            if ".diagram--stacked" in selector
+            and f".slot.axis-label-{side}" in selector
+            and "axis-high" not in selector
+            and "axis-low" not in selector
+        ]
+
+    top = bodies("top")
+    bottom = bodies("bottom")
+    assert top, "no stacked top-axis-label rule"
+    assert bottom, "no stacked bottom-axis-label rule"
+    assert "translateY(-100%)" in top[-1], top[-1]
+    assert "translateY(100%)" in bottom[-1], bottom[-1]
+
+
+@pytest.mark.parametrize(
+    "flip,side,expected",
+    [
+        ("axis-high", "bottom", "translateY(-100%)"),
+        ("axis-low", "top", "translateY(100%)"),
+    ],
+)
+def test_stacked_flipped_axis_labels_have_vertical_compensation(
+    flip: str, side: str, expected: str
+):
+    selector = (
+        f".diataxis-diagram .diagram--stacked.diagram--{flip} "
+        f".slot.axis-label-{side} > span"
+    )
+    bodies = [
+        body
+        for candidate, body in re.findall(
+            r"([^{}]+)\{([^{}]*)\}", shared_css(), re.DOTALL
+        )
+        if selector in candidate
+    ]
+    assert bodies, f"no stacked {flip} {side}-axis-label rule"
+    assert expected in bodies[-1], bodies[-1]
 
 
 # --- Single-quadrant variants ------------------------------------------
