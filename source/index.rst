@@ -30,9 +30,9 @@ It prescribes approaches to content, architecture and form that emerge from a sy
 
 Diátaxis identifies four distinct needs, and four corresponding forms of documentation - *tutorials*, *how-to guides*, *technical reference* and *explanation*. It places them in a systematic relationship, and proposes that documentation should itself be organised around the structures of those needs.
 
-.. image:: /images/diataxis.png
-   :alt: Diátaxis
-   :class: wider
+.. rst-class:: wider
+
+..  include:: /snippets/diagram.rst
 
 ..  sidebar::
 
@@ -134,15 +134,11 @@ Diátaxis is proven in practice. Its principles have been adopted successfully i
     -- `Adam Schwartz <https://github.com/adamschwartz>`_
 
 
+..  toctree::
+    :maxdepth: 1
+    :hidden:
+    :titlesonly:
 
-
-
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
-   :titlesonly:
-
-   colophon
-   translation
-   news
+    translation
+    colophon
+    news

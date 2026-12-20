@@ -3,13 +3,17 @@
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Yufei Li <yufeiminds@gmail.com>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-09 13:55+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,139 +21,148 @@ msgstr ""
 "Language: zh-Hans\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: 2ad866ad42ed48b1a588e9aa5031ae82
+#: ../../source/quality.rst:2
 msgid "Towards a theory of quality in documentation"
-msgstr ""
+msgstr "探索文档的质量理论"
 
-#: 0f580ac577f24f7b8c9e161fea4fd663
+#: ../../source/quality.rst:4
 msgid "Diátaxis is an approach to *quality* in documentation."
-msgstr ""
+msgstr "Diátaxis 是提高文档质量的一种方法。"
 
-#: 3c19e3296df6438699a62902c97829d3
+#: ../../source/quality.rst:6
 msgid ""
 "\"Quality\" is a word in danger of losing some of its meaning; it's "
 "something we all approve of, but rarely risk trying to describe in any "
 "rigorous way. We want quality in our documentation, but much less often "
 "specify what exactly we mean by that."
 msgstr ""
+"“质量”这个词，正面临词义流失的危险。我们人人都认可它的价值，却很少试图以严谨的方式去描述它。我们希望文档具备质量，却极少明确指出这究竟意味着什么。"
 
-#: 8ddb043a02eb49f79cf90f9bb3605cb4
+#: ../../source/quality.rst:11
 msgid ""
 "All the same, we can generally point to examples of \"high-quality "
 "documentation\" when asked, and can identify lapses in quality when we see "
 "them - and more than that, we often agree when we do. This suggests that we "
 "still have a useful grasp on the notion of quality."
 msgstr ""
+"尽管如此，当被问及时，我们通常仍能指出“高质量文档”的实例，并且能在看到质量缺陷时识别出来 —— "
+"不仅如此，往往对此还能达成共识。这表明我们对质量这一概念仍心中有数。"
 
-#: 683da0e2c4254783afb5add2d8db3f5f
+#: ../../source/quality.rst:16
 msgid ""
 "As we pursue quality in documentation, it helps to make that grasp surer, by"
 " paying some attention to it - here, attempting to refine our grasp by "
 "positing a distinction between **functional quality** and **deep quality**."
 msgstr ""
+"当我们致力于提升文档质量时，对这一概念本身加以审视，将使理解更为确切 —— 本文试图在 **功能性质量** 与 **深层质量** "
+"之间作出区分，以此磨砺我们对质量这一概念的把握。"
 
-#: dbac2c418e254e7cb9a3e0911cca7b3d c1d68613cb424df29367ff155c9b5e79
+#: ../../source/quality.rst:22 ../../source/quality.rst:118
 msgid "Functional quality"
-msgstr ""
+msgstr "功能性质量"
 
-#: 3d995ae40a404575b7fd4daa43cc1c9d
+#: ../../source/quality.rst:24
 msgid ""
 "We need documentation to meet standards of *accuracy*, *completeness*, "
 "*consistency*, *usefulness*, *precision* and so on. We can call these "
 "aspects of its **functional quality**. Documentation that fails to meet any "
 "one of them is failing to perform one of its key functions."
 msgstr ""
+"我们需要文档满足 *准确性*、*完整性*、*一致性*、*实用性*、*精确性* 等标准。我们可以将这些方面称为 "
+"**功能性质量**，但凡文档在任一标准上有所欠缺，都会使某项关键功能难以为继。"
 
-#: dd0d0da980864fedbea6c1178a783f44
+#: ../../source/quality.rst:29
 msgid ""
 "These properties of functional quality are all independent of each other. "
 "Documentation can be accurate without being complete. It can be complete, "
 "but inaccurate and inconsistent. It can be accurate, complete, consistent "
 "and also useless."
-msgstr ""
+msgstr "功能性质量的这些属性是彼此独立的。文档可能准确却不完整；可能完整但准确性欠缺且不一致；也可能准确、完整、一致，却毫无实用价值。"
 
-#: 5b0b1bcd5c724f1385b53e651fd86e5a
+#: ../../source/quality.rst:34
 msgid ""
 "Attaining functional quality means meeting high, objectively-measurable "
 "standards in multiple independent dimensions, consistently. It requires "
 "discipline and attention to detail, and high levels of technical skill."
-msgstr ""
+msgstr "功能性质量的达成，要求文档在多个独立维度上始终符合较高的、可客观衡量的标准。这既需要严谨的作风与对细节的重视，也离不开扎实的技术能力。"
 
-#: 90054138cf3b49e588371596f4789358
+#: ../../source/quality.rst:38
 msgid ""
 "To make it harder for the creator of documentation, any failure to meet all "
 "of these standards is readily apparent to the user."
-msgstr ""
+msgstr "对文档创建者而言，更棘手的是，但凡未能达到上述各项标准之处，用户都能一目了然。"
 
-#: 9fdc040d3c034ae7a9c97d4c322451e0 133bfd904d674c4ebe74bd74b3f1c757
+#: ../../source/quality.rst:45 ../../source/quality.rst:119
 msgid "Deep quality"
-msgstr ""
+msgstr "深层质量"
 
-#: f51eb060284d4c86b247d712fc8b1298
+#: ../../source/quality.rst:46
 msgid "There are other characteristics, that we can call **deep quality**."
-msgstr ""
+msgstr "除此之外还有一些特征，我们称之为 **深层质量**。"
 
-#: 9476891d7efc42e389426ffcdc3b5d45
+#: ../../source/quality.rst:48
 msgid ""
 "Functional quality is not enough, or even satisfactory on its own as an "
 "ambition. True excellence in documentation implies characteristics of "
 "quality that are not included in accuracy, completeness and so on."
-msgstr ""
+msgstr "仅凭功能性质量并不足够，况且，单单以此为目标的话，也难称圆满。文档的真正优秀之处，在于那些超乎准确性、完整性等常规标准之外的质量特征。"
 
-#: 8c9a60b698974f288a0a8d0074fb49ed
+#: ../../source/quality.rst:52
 msgid "Think of characteristics such as:"
-msgstr ""
+msgstr "不妨想想这些特征："
 
-#: 66410eaf04bd40a88d2f405011da6b6c
+#: ../../source/quality.rst:54
 msgid "*feeling good to use*"
-msgstr ""
+msgstr "*良好的使用体验*"
 
-#: 85d514ba43a6479c875eb8f939e1baed
+#: ../../source/quality.rst:55
 msgid "*having flow*"
-msgstr ""
+msgstr "*具有流畅感*"
 
-#: 95f357d684984442a0d67e3952ec19b1
+#: ../../source/quality.rst:56
 msgid "*fitting to human needs*"
-msgstr ""
+msgstr "*符合人的需求*"
 
-#: e64e507cd52c4b30b2075a5128261039
+#: ../../source/quality.rst:57
 msgid "*being beautiful*"
-msgstr ""
+msgstr "*具有美感*"
 
-#: 6514326b270f49fa894160aca9174891
+#: ../../source/quality.rst:58
 msgid "*anticipating the user*"
-msgstr ""
+msgstr "*预见用户*"
 
-#: 5e078d60a20c4615a94251091ec89c53
+#: ../../source/quality.rst:60
 msgid ""
 "Unlike the characteristics of functional quality, they cannot be checked or "
 "measured, but they can still be clearly identified. When we encounter them, "
 "we usually (not always, because we need to be capable of it) recognise them."
 msgstr ""
+"不同于功能性质量的那些属性，深层的质量特征既无法检验，也无法度量，却依然能被明确地辨认。我们在遇到它们时，往往（并非总是如此，因为还需我们具备一定的感知能力）都能察觉出来。"
 
-#: c2f1f0d6d22b42d2be32d3f02c89b0d9
+#: ../../source/quality.rst:65
 msgid "They are characteristics of *deep quality*."
-msgstr ""
+msgstr "它们正是 *深层质量* 的特征。"
 
-#: 70167baad1ca4f498282c4bb880b52a0
+#: ../../source/quality.rst:69
 msgid "What's the difference?"
-msgstr ""
+msgstr "不同之处是什么？"
 
-#: 6e1a35ae33d348b2b54cd952e9f00908
+#: ../../source/quality.rst:71
 msgid ""
 "Aspects of deep quality seem to be genuinely distinct in kind from the "
 "characteristics of functional quality."
-msgstr ""
+msgstr "深层质量在各个方面，似乎确实有别于功能性质量的特征。"
 
-#: f2e89006916e47899a7f79290564bae4
+#: ../../source/quality.rst:74
 msgid ""
 "Documentation can meet all the demands of functional quality, and still fail"
 " to exhibit deep quality. There are many examples of documentation that is "
 "accurate and consistent (and even very useful) but which is also awkward and"
 " unpleasant to use."
 msgstr ""
+"文档即便在功能性质量的各项指标上全部达标，仍可能缺乏深层质量。大量实例表明，有些文档虽然准确、一致（甚至相当实用），但使用起来却依然显得生硬、令人不适。"
 
-#: 73f3d66f4b0d413eb6d92f6252cba30b
+#: ../../source/quality.rst:79
 msgid ""
 "It's also noticeable that while characteristics of functional quality such "
 "as completeness and accuracy are **independent** of each other, those of "
@@ -157,8 +170,10 @@ msgid ""
 "user* are aspects of each other - they are **interdependent**. It's hard to "
 "see how something could feel good to use without fitting to our needs."
 msgstr ""
+"同样值得注意的是，虽然功能性质量的特征，例如完整性和准确性彼此 **独立**，但深层质量的特征却难解难分。*具有流畅感* 与 *预见用户* "
+"本来就是一体两面 —— 它们是 **相互依存** 的。难以想象，一样东西若不符合我们的需求，怎能带来良好的使用感受。"
 
-#: f297b1daa71d4988abe3876c02d52d1c
+#: ../../source/quality.rst:85
 msgid ""
 "Aspects of functional quality can be measured - literally, with numbers, in "
 "some cases (consider completeness). That's clearly not possible with "
@@ -166,8 +181,10 @@ msgid ""
 "enquired into, interrogated. Instead of taking **measurements**, we must "
 "make **judgements**."
 msgstr ""
+"功能性质量的很多方面是可以衡量的，某些情况下（例如完整性方面），甚至可以用数字来度量。但诸如 *流畅感* "
+"之类的品质，显然不在此列，它们只能被探究与辨析。因此，我们所依赖的并非 **度量**，而是 **判断**。"
 
-#: 88abc74fe5b949e6a8184f02ae0f398f
+#: ../../source/quality.rst:91
 msgid ""
 "Functional quality is **objective** - it belongs to the world. Accuracy of "
 "documentation means the extent to which it conforms to the world it’s trying"
@@ -175,8 +192,11 @@ msgid ""
 "the world. It’s **subjective**, which means that we can assess it only in "
 "the light of the needs of the subject of experience, the human."
 msgstr ""
+"功能性质量是 **客观** "
+"的，它存在于客观世界之中。文档的准确性，衡量的正是它与所描述对象之间的一致程度。而深层质量无法通过对照外部现实来加以验证。它是 **主观** "
+"的，也就是说，我们只能从体验者，也就是人的需求出发来评价它。"
 
-#: c6b915cdbfaf434aae028cebcb6eb089
+#: ../../source/quality.rst:97
 msgid ""
 "And, deep quality is **conditional** upon functional quality. Documentation "
 "can be accurate and complete and consistent without being truly excellent - "
@@ -186,8 +206,9 @@ msgid ""
 "inconsistent. The moment we run into such lapses the experience of "
 "documentation is tarnished."
 msgstr ""
+"此外，深层质量以功能性质量为条件。文档可以做到准确、完整且一致，却未必达到真正的卓越；也就是说，如果不具备这些特征，则绝无可能拥有深层质量。不准确的文档，用户不会觉得它美；不一致的文档，用户也不会欣赏其预见能力。一旦出现此类疏漏，整个文档体验便会黯然失色。"
 
-#: ae830c3a6b904b3e92dccf9719013d18
+#: ../../source/quality.rst:105
 msgid ""
 "Finally, all of the characteristics of functional quality appear to us, as "
 "documentation creators, as burdens and **constraints**. Each one of them "
@@ -199,52 +220,56 @@ msgid ""
 "attain functional quality in our work, we must *conform* to constraints; to "
 "attain deep quality we must *invent*."
 msgstr ""
+"最后，作为文档创建者，功能性质量的所有特征在我们看来都是负担和 **约束**。其中每一项都代表着一个我们可能无法通过的测试或挑战。又或者，即使我们 "
+"*当下* "
+"已经满足了某一项，也容不得片刻松懈，因为下一个版本或更新一旦到来，就必须再次对照文档所描述的对象，从头检查我们的工作。另一方面，诸如预见用户、流畅感等特征，则代表着"
+" **解放**，是创造力与品味的施展空间。要在工作中达成功能性质量，我们须 *遵从* 约束；要获得深层质量，我们须主动 *创造*。"
 
-#: 0ca08304ad7a467dbe63a0caadb8755d
+#: ../../source/quality.rst:120
 msgid "independent characteristics"
-msgstr ""
+msgstr "彼此独立的特征"
 
-#: e0b181d950ef466185d044a7999d51f1
+#: ../../source/quality.rst:121
 msgid "interdependent characteristics"
-msgstr ""
+msgstr "相互依存的特征"
 
-#: 27936925e2f6406cb99442b2eb645cb3
+#: ../../source/quality.rst:122
 msgid "objective"
-msgstr ""
+msgstr "客观的"
 
-#: e30707c88c2a4c88a91ab4bb357f6055
+#: ../../source/quality.rst:123
 msgid "subjective"
-msgstr ""
+msgstr "主观的"
 
-#: a6755e1155b14b979719013355756a28
+#: ../../source/quality.rst:124
 msgid "measured against the world"
-msgstr ""
+msgstr "以世界为尺度度量"
 
-#: 8f05a79efc6b44fbb8edbe1722145840
+#: ../../source/quality.rst:125
 msgid "assessed against the human"
-msgstr ""
+msgstr "以人为尺度评判"
 
-#: 43b7261dee6f4b558fc7eecd7639eb4d
+#: ../../source/quality.rst:126
 msgid "a condition of deep quality"
-msgstr ""
+msgstr "深层质量的条件"
 
-#: 4d7e66b1f33c4c32b208a38a57c46eec
+#: ../../source/quality.rst:127
 msgid "conditional upon functional quality"
-msgstr ""
+msgstr "以功能性质量为条件"
 
-#: a65b70f68bae4194aacea98b201e771b
+#: ../../source/quality.rst:128
 msgid "aspects of constraint"
-msgstr ""
+msgstr "约束的体现"
 
-#: df78c73e160f496183eacd33e8f9592f
+#: ../../source/quality.rst:129
 msgid "aspects of liberation"
-msgstr ""
+msgstr "解放的体现"
 
-#: 65d23ac070144b18b18e32b294ff5390
+#: ../../source/quality.rst:133
 msgid "How we recognise deep quality"
-msgstr ""
+msgstr "我们该如何识别深层质量？"
 
-#: a1d6f544b5374a4aa32674bea50458ed
+#: ../../source/quality.rst:135
 msgid ""
 "Consider how we judge the quality of say, clothing. Clothes must have "
 "*functional quality* (they must keep us appropriately warm and dry, stand up"
@@ -252,8 +277,10 @@ msgid ""
 " know much about clothes to assess how well they do those things. If water "
 "gets in, or the clothing falls apart - it lacks quality."
 msgstr ""
+"不妨想一想我们如何评判一件衣物的质量。衣服要有 *功能性质量*\\ "
+"（必须能提供适当的保暖与防潮，且耐穿耐磨）。这些方面是可以客观衡量的，并不需要多少专业知识就能判断它们是否达标。一旦有雨水渗入，或布料破裂——那便是质量不合格。"
 
-#: 67b7bcf667864ab986e8a279ad58da32
+#: ../../source/quality.rst:141
 msgid ""
 "There are other characteristics of quality in clothing that can't simply be "
 "measured objectively, and to recognise those characteristics, we need to "
@@ -263,18 +290,22 @@ msgid ""
 "developing at least a basic eye for those things. And these are its "
 "characteristics of *deep quality*."
 msgstr ""
+"然而，衣物还有其他一些品质特征，无法客观衡量。而要识别这些特征，我们需要对衣物有所了解。材料或做工的好坏，并非总能一目了然。要判断一件衣服是否垂顺、是否活动自如、剪裁是否精到，至少需要培养一点基本的鉴赏眼光。这些，正是其"
+" **深层质量** 的体现。"
 
-#: 087395ab62924c6680bd7afbd6d990dc
+#: ../../source/quality.rst:149
 msgid ""
 "But: even someone who can't recognise, or fails to understand, those "
 "characteristics - who cannot say *what* they are - can still recognise very "
-"well *that* the clothing is excellent, because they find it that **it feels "
+"well *that* the clothing is excellent, because they find that **it feels "
 "good to wear**, because it's such that they want to wear it. No expertise is"
 " required to realise that clothing does or doesn't feel comfortable as you "
 "move in it, that it fits and moves with you well. *Your body knows it*."
 msgstr ""
+"但即便是那些无法辨认、甚至不理解这些特征的人，也就是那些说不出它们 *是什么* 的人，也依然能清楚地感知到衣物 *有多么好*，因为他们觉得 "
+"**穿起来舒服**，因为它让他们心生穿着的意愿。无需专业知识，便能察觉衣物在活动中是否舒适、是否贴身合体。**你的身体知道答案**。"
 
-#: 197a73ffe90f4fa99ce1fdd5e1adb82b
+#: ../../source/quality.rst:156
 msgid ""
 "And it's the same in documentation. Perhaps you need to be a connoisseur to "
 "recognise *what* it is that makes some documentation excellent, but that's "
@@ -282,8 +313,10 @@ msgid ""
 "documentation **feels good**; you feel pleasure and satisfaction when you "
 "use it - it feels like it fits and moves with you."
 msgstr ""
+"文档亦是如此。或许你需要具备行家的眼光，才能辨识出究竟是 *什么* 才能使文档出色。但感知到文档的优秀，却不必如此。好的文档 "
+"**用起来令人愉悦**。使用时，你会感到舒心与满足，如同衣物般贴身合体，随心而动。"
 
-#: b17b4b93b918415a84f0e1c8709922f3
+#: ../../source/quality.rst:162
 msgid ""
 "The users of our documentation may or may not have the understanding to say "
 "why it's good, or where its quality lapses. They might recognise only the "
@@ -291,8 +324,10 @@ msgid ""
 "deeper excellence. That doesn't matter - it will feel good, or not, and "
 "that's what is important."
 msgstr ""
+"文档的使用者或许具备、也或许不具备足够的理解力来说明文档为何优秀，抑或质量在何处有所欠缺。他们也许只能辨识出其中较为显著的功能性质量特征，而将这些误认为是其更深层的卓越所在。这并无大碍"
+" —— 阅读感受的好坏，才是关键。"
 
-#: b99e905b995e45d99e3d9387c95227b5
+#: ../../source/quality.rst:168
 msgid ""
 "But we, as its creators, need a clear and effective understanding of what "
 "makes documentation good. We need to develop our sense of it so that we "
@@ -300,94 +335,102 @@ msgid ""
 " to develop an understanding of how people will *feel* when they're using "
 "it."
 msgstr ""
+"然而，作为文档的创作者，我们需要清晰而有效地理解，究竟是什么造就了优秀的文档。我们需要不断磨炼自身的感知，以便既能辨识出文档 *好在哪里*，也能判定 "
+"*这就是一个好文档*。同时，我们还需要培养一种理解力，去理解人们在使用过程中会产生怎样的 *感受*。"
 
-#: 3559bd16a79948e698a9b90fcf00d127
+#: ../../source/quality.rst:173
 msgid "Producing work of deep quality depends on our ability to do this."
-msgstr ""
+msgstr "能否创造出具有深层质量的作品，就取决于我们能否做到这一点。"
 
-#: 19181d70494e48e684cea347efe60ce4
+#: ../../source/quality.rst:177
 msgid "Diátaxis and quality"
-msgstr ""
+msgstr "Diátaxis 和质量"
 
-#: 6e2d2d51d4f9420fbe7debd2e1e9fc4f
+#: ../../source/quality.rst:179
 msgid ""
 "Functional quality's obligations are met through conscientious observance of"
 " the demands of the craft of documentation. They require solid skill and "
 "knowledge of the technical domain, the ability to gather up a complete "
 "terrain into a single, coherent, consistent map of it."
 msgstr ""
+"想要达成功能性质量，应认真遵循文档编写技艺的各项要求。这需要扎实的技能与对技术领域的深入了解，同时还需具备将整个领域版图整合为一幅完整、连贯且一致的地图的能力。"
 
-#: 3c71391397074d68ac31ac0c99265c7f
+#: ../../source/quality.rst:184
 msgid ""
 "**Diátaxis cannot address functional quality in documentation.** It is "
 "concerned only with certain aspects of deep quality, some more than others -"
 " though if all the aspects of deep quality are tangled up in each other, "
 "then it affects all of them."
 msgstr ""
+"Diátaxis "
+"无法解决文档中的功能性质量问题。它只关注深层质量的某些方面，且对不同方面的侧重有所不同。不过，若深层质量的各个方面本就交织在一起，那么它势必对所有方面都会有所影响。"
 
-#: 10496a5331654090b2c50deb5927c1c5
+#: ../../source/quality.rst:191
 msgid "Exposing lapses in functional quality"
-msgstr ""
+msgstr "暴露功能性质量的缺陷"
 
-#: 018d9a8516ee4916a04f5c3e886da116
+#: ../../source/quality.rst:193
 msgid ""
 "Although Diátaxis cannot address, or *give* us, functional quality, it can "
 "still serve it."
-msgstr ""
+msgstr "虽然 Diátaxis 并不处理，也无法 *直接给予* 我们功能性质量，但它仍然可以为功能性质量服务。"
 
-#: bf25f53cda544ebfbfff7bb7843897a5
+#: ../../source/quality.rst:196
 msgid ""
 "It works very effectively to *expose* lapses in functional quality. It's "
 "often remarked that one effect of applying Diátaxis to existing "
 "documentation is that problems in it suddenly become apparent that were "
 "obscured before."
-msgstr ""
+msgstr "它在 *暴露* 功能性质量缺陷方面殊为有效。人们常常指出，将 Diátaxis 应用于既有文档之后，其中原本被掩盖的问题突然变得清晰可见。"
 
-#: b286332196e04feb8d9144e2926e77c3
+#: ../../source/quality.rst:200
 msgid ""
 "For example: the Diátaxis approach recommends that :ref:`the architecture of"
 " reference documentation should reflect the architecture of the code it "
 "documents <respect-structure>`. This makes gaps in the documentation much "
 "more clearly visible."
 msgstr ""
+"例如，Diátaxis 方法建议，:ref:`参考文档的架构应映照它所描述的代码架构<respect-"
+"structure>`，这将使文档中的缺口更加清晰可鉴。"
 
-#: d03d6491c124497aa681fb09bf6a6107
+#: ../../source/quality.rst:205
 msgid ""
 "Or, moving explanatory verbiage out of a tutorial (in accordance with "
 "Diátaxis demands) often has the effect of highlighting a section where the "
 "reader has been left to work something out for themselves."
-msgstr ""
+msgstr "或者，把连篇累牍的解释性文字从教程中移去（这正是 Diátaxis 的要求），往往会凸显出那些原本丢给读者自行琢磨的段落。"
 
-#: 2440644710b84bffbb9be5e7f5f620dc
+#: ../../source/quality.rst:209
 msgid ""
 "But, as far as functional quality goes, Diátaxis principles can have only an"
 " *analytical* role."
-msgstr ""
+msgstr "然而，就功能性质量这一层面来说，Diátaxis 原则所能扮演的，仅仅是一种 *分析性* 的角色。"
 
-#: 94fc391479eb424aadb673ad7fe8f38a
+#: ../../source/quality.rst:214
 msgid "Creating deep quality"
-msgstr ""
+msgstr "创造深层质量"
 
-#: 915fb35f8547462393a0895428a182bd
+#: ../../source/quality.rst:216
 msgid "In deep quality on the other hand, the Diátaxis approach can do more."
-msgstr ""
+msgstr "就深层质量而言，Diátaxis 的方法可以大展身手。"
 
-#: 21cc529562414af891c1c75885af2162
+#: ../../source/quality.rst:218
 msgid ""
 "For example, it helps documentation *fit user needs* by describing "
 "documentation modes that are based on them; its categories exist as a "
 "response to needs."
-msgstr ""
+msgstr "例如，它通过描述建立在用户需求之上的文档模式，帮助文档 *贴合用户的需求*。而其分类体系的存在，正是对这些需求的一种回应。"
 
-#: 6c10df2c678943f3bae4bcf22737a899
+#: ../../source/quality.rst:222
 msgid ""
 "We must pay attention to the correct organisation of these categories then, "
 "and the arrangement of its material and the relationships within them, the "
 "form and language adopted in different parts of documentation - as a way of "
 "fitting to user needs."
 msgstr ""
+"因此，我们必须关注这些类别的正确组织，关注其材料的安排以及它们内部的关系，也关注文档不同部分所采用的形式和语言 —— 以此作为适应用户需求的一种方式。"
 
-#: a3cb997ea3294ba88b22b3a71eb1ccbc
+#: ../../source/quality.rst:227
 msgid ""
 "Or, in Diátaxis we are directly concerned with *flow*. In flow - whether the"
 " context is documentation or anything else - we experience a movement from "
@@ -395,47 +438,55 @@ msgid ""
 "with both our concerns of the moment, and the way our minds and bodies work "
 "in general."
 msgstr ""
+"此外，在 Diátaxis 中，我们直接关注的是 "
+"*流畅感*。所谓流畅感，不论是在文档场景还是其他情境中，是指我们体验到的一种从一个阶段或状态向下一个阶段或状态的过渡，它显得自然而然、毫无勉强，既贴合我们当下的关切，也契合我们身心运转的自然方式。"
 
-#: f600da63f1114931b68620c0e299931c
+#: ../../source/quality.rst:233
 msgid ""
 "Diátaxis preserves flow by helping prevent the kind of disruption of rhythm "
 "that occurs when something runs across our purpose and steady progress "
 "towards it (for example when a digression into explanation interrupts a how-"
 "to guide)."
 msgstr ""
+"Diátaxis "
+"有助于防止节奏中断，从而保持流畅感。所谓节奏中断，即当某事物阻挡了我们的目标，阻碍我们向目标平稳推进时（例如，在操作指南中插入了离题的解释性内容），便会出现这种中断。"
 
-#: d284a91eef7d428b9fa5f6bd69e7a106
+#: ../../source/quality.rst:238
 msgid "And so on."
-msgstr ""
+msgstr "诸如此类。"
 
-#: 61b8a64e99b7457c9526f02f88f83560
+#: ../../source/quality.rst:242
 msgid "Understanding the limits"
-msgstr ""
+msgstr "理解其局限"
 
-#: 6b4e0db8efc34666ad976099b8a2d16e
+#: ../../source/quality.rst:244
 msgid ""
 "It's important to understand that Diátaxis can never be *all* that is "
 "required in the pursuit of deep quality."
-msgstr ""
+msgstr "必须认识到，在追求深层质量的过程中，Diátaxis 绝不可能涵盖 *一切* 所需。"
 
-#: 2f22c16e83d64d64a4e1bb49d32e4de3
+#: ../../source/quality.rst:247
 msgid ""
 "For example, while it can *help* attain beauty in documentation, at least in"
 " its overall form, it doesn't by itself *make documentation beautiful*."
-msgstr ""
+msgstr "例如，Diátaxis 虽能 *帮助* 文档在整体形态上更具美感，但它本身并不能直接 *让文档变美*。"
 
-#: cdda0c1bb9294824b840f2370fac450b
+#: ../../source/quality.rst:250
 msgid ""
 "Diátaxis offers a set of principles - it doesn't offer a formula. It "
 "certainly cannot offer a short-cut to success, bypassing the skills and "
 "insights of disciplines such as user experience or user interaction design, "
 "or even visual design."
 msgstr ""
+"Diátaxis "
+"所提供的是一套原则，而非某种固定配方。它当然无法提供一条通向成功的捷径，也不可能绕过用户体验设计、交互设计乃至视觉设计等学科所依赖的技能与洞见。"
 
-#: dbc2eea685df414a8489b13398b0b725
+#: ../../source/quality.rst:255
 msgid ""
 "Using Diátaxis does not guarantee deep quality. The characteristics of deep "
 "quality are forever being renegotiated, reinterpreted, rediscovered and "
 "reinvented. But what Diátaxis *can* do is lay down some conditions for the "
 "*possibility* of deep quality in documentation."
 msgstr ""
+"采用 Diátaxis 并不等于拥有了深层质量。深层质量的种种特征，始终处于不断的重新商榷、重新诠释、重新发掘与重新创造之中。但是，Diátaxis "
+"真正 *能* 做的，是为文档中的深层质量创造一些条件和 *可能性*。"

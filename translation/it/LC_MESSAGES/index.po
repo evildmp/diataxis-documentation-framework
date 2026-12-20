@@ -2,16 +2,17 @@
 # Copyright (C) Daniele Procida
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
+# Giorgio Pasotti, 2026
 # evildmp <daniele@vurt.org>, 2026
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-01 12:29+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: evildmp <daniele@vurt.org>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/danieleprocida/teams/120528/it/)\n"
@@ -27,21 +28,21 @@ msgstr "Home"
 
 #: ../../source/index.rst:64
 msgid "Start here"
-msgstr "Inizia qui"
+msgstr "Cominciare da qui"
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:38
 msgid "Tutorials"
 msgstr "Tutorial"
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:39
 msgid "How-to guides"
 msgstr "Guide pratiche"
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:40
 msgid "Reference"
 msgstr "Riferimento"
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:41
 msgid "Explanation"
 msgstr "Spiegazione"
 
@@ -66,14 +67,14 @@ msgid ""
 "Diátaxis is a widely-adopted, pragmatic and systematic approach to thinking "
 "about and creating documentation."
 msgstr ""
-"Diátaxis è un approccio ampiamente adottato, pragmatico e sistematico per "
+"Diátaxis è un approccio pragmatico e sistematico, ampiamente adottato, per "
 "concepire e creare documentazione."
 
 #: ../../source/index.rst-1
 msgid "documentation, four, kinds, architecture"
 msgstr "documentazione, quattro, tipi, architettura"
 
-#: ../../source/index.rst:9 ../../source/index.rst:33
+#: ../../source/index.rst:9
 msgid "Diátaxis"
 msgstr "Diátaxis"
 
@@ -83,20 +84,19 @@ msgstr "Un approccio sistematico alla creazione di documentazione tecnica."
 
 #: ../../source/index.rst:22
 msgid "Diátaxis is a way of thinking about and doing documentation."
-msgstr "Diátaxis è un modo di concepire e praticare la documentazione."
+msgstr "Diátaxis è un modo di pensare e fare documentazione."
 
 #: ../../source/index.rst:26
 msgid ":doc:`Help translate Diátaxis <translation>` into your language."
-msgstr ""
+msgstr ":doc:`Contribuire alla traduzione di Diátaxis <translation>`."
 
 #: ../../source/index.rst:28
 msgid ""
 "It prescribes approaches to content, architecture and form that emerge from "
 "a systematic approach to understanding the needs of documentation users."
 msgstr ""
-"Prescrive approcci al contenuto, all'architettura e alla forma che emergono "
-"da un approccio sistematico alla comprensione delle esigenze degli utenti "
-"della documentazione."
+"Prescrive approcci al contenuto, all'architettura e alla forma che nascono "
+"da una comprensione sistematica delle esigenze di chi usa la documentazione."
 
 #: ../../source/index.rst:31
 msgid ""
@@ -106,11 +106,68 @@ msgid ""
 "that documentation should itself be organised around the structures of those"
 " needs."
 msgstr ""
-"Diátaxis identifica quattro esigenze distinte, e quattro corrispondenti "
-"forme di documentazione - *tutorial*, *guide pratiche*, *riferimento* e "
-"*spiegazione*. Le colloca in una relazione sistematica, e propone che la "
-"documentazione stessa sia organizzata attorno alle strutture di tali "
+"Diátaxis identifica quattro esigenze distinte, a cui corrispondono quattro "
+"forme di documentazione: *tutorial*, *guide pratiche*, *riferimento tecnico*"
+" e *spiegazione*. Le colloca in una relazione sistematica e propone che la "
+"documentazione stessa sia organizzata attorno alle strutture di queste "
 "esigenze."
+
+#: ../../source/snippets/diagram.rst:38
+msgid "The Diátaxis map of documentation types"
+msgstr "La mappa dei tipi di documentazione Diátaxis"
+
+#: ../../source/snippets/diagram.rst:38
+msgid ""
+"The map is defined by two axes that divide it into four quadrants. Above and"
+" below, documentation that directs actions versus documentation that "
+"describes what is the case. Left and right, documentation that serves "
+"development of skill versus documentation that serves application of skill. "
+"This gives us four kinds of documentation. Top left: learning-oriented "
+"tutorials. Top right: goal-oriented how-to guides. Bottom right: "
+"information-oriented reference. Bottom left: understanding-oriented "
+"explanation."
+msgstr ""
+"La mappa è definita da due assi che la dividono in quattro quadranti. Sopra "
+"e sotto: documentazione ad uso direttivo e documentazione ad uso "
+"descrittivo. A sinistra e a destra: documentazione che serve allo sviluppo "
+"della competenza e documentazione che serve all'applicazione della "
+"competenza. Si ottengono così quattro tipi di documentazione. In alto a "
+"sinistra: tutorial orientati all'apprendimento. In alto a destra: guide "
+"pratiche orientate all'obiettivo. In basso a destra: riferimento orientato "
+"all'informazione. In basso a sinistra: spiegazione orientata alla "
+"comprensione."
+
+#: ../../source/snippets/diagram.rst:43
+msgid "Learning-oriented"
+msgstr "Orientamento all'apprendimento"
+
+#: ../../source/snippets/diagram.rst:44
+msgid "Goal-oriented"
+msgstr "Orientamento all'obiettivo"
+
+#: ../../source/snippets/diagram.rst:45
+msgid "Information-oriented"
+msgstr "Orientamento all'informazione"
+
+#: ../../source/snippets/diagram.rst:46
+msgid "Understanding-oriented"
+msgstr "Orientamento alla comprensione"
+
+#: ../../source/snippets/diagram.rst:48
+msgid "Directs action"
+msgstr "Uso direttivo"
+
+#: ../../source/snippets/diagram.rst:49
+msgid "Describes what is"
+msgstr "Uso descrittivo"
+
+#: ../../source/snippets/diagram.rst:50
+msgid "Serves development of skill"
+msgstr "Sviluppo della competenza"
+
+#: ../../source/snippets/diagram.rst:51
+msgid "Serves application of skill"
+msgstr "Applicazione della competenza"
 
 #: ../../source/index.rst:39
 msgid ""
@@ -125,8 +182,8 @@ msgid ""
 "Diátaxis solves problems related to documentation *content* (what to write),"
 " *style* (how to write it) and *architecture* (how to organise it)."
 msgstr ""
-"Diátaxis risolve problemi relativi al *contenuto* della documentazione (cosa"
-" scrivere), allo *stile* (come scriverla) e all'*architettura* (come "
+"Diátaxis risolve problemi della documentazione: nel *contenuto* (cosa "
+"scrivere), nello *stile* (come scriverla) e nell’*architettura* (come "
 "organizzarla)."
 
 #: ../../source/index.rst:43
@@ -137,54 +194,53 @@ msgid ""
 "It brings an active principle of quality to documentation that helps "
 "maintainers think effectively about their own work."
 msgstr ""
-"Oltre a servire gli utenti, Diátaxis ha valore per chi crea e mantiene la "
-"documentazione. È leggero, facile da comprendere e semplice da applicare. "
-"Non impone vincoli di implementazione. Porta nella documentazione un "
-"principio attivo di qualità che aiuta chi la mantiene a riflettere "
-"efficacemente sul proprio lavoro."
+"Oltre a servire agli utenti, Diátaxis ha valore anche per chi crea e "
+"mantiene la documentazione. È leggera, facile da cogliere e semplice da "
+"applicare. Non impone vincoli di implementazione. Porta nella documentazione"
+" un principio attivo di qualità che aiuta chi la mantiene a ragionare con "
+"efficacia sul proprio lavoro."
 
 #: ../../source/index.rst:48
 msgid "Contents"
-msgstr ""
+msgstr "Indice"
 
 #: ../../source/index.rst:58
 msgid ""
 "The best way to get started with Diátaxis is by applying it after reading a "
 "brief primer."
 msgstr ""
-"Per avviarsi con Diátaxis, il modo migliore è applicarlo dopo aver letto una"
-" breve guida introduttiva."
+"Il modo migliore per cominciare con Diátaxis è applicarla dopo aver letto "
+"una breve guida introduttiva."
 
 #: ../../source/index.rst:72
 msgid "These pages will help make immediate, concrete sense of the approach."
 msgstr ""
-"Queste pagine aiuteranno a comprendere l'approccio in modo immediato e "
-"concreto."
+"Queste pagine aiutano a cogliere subito e in concreto il senso "
+"dell’approccio."
 
 #: ../../source/index.rst:92
 msgid ""
 "This section explores the theory and principles of Diátaxis more deeply, and"
 " sets forth the understanding of needs that underpin it."
 msgstr ""
-"Questa sezione esplora più a fondo la teoria e i principi di Diátaxis, ed "
-"espone la comprensione delle esigenze che lo fondano."
+"Questa sezione approfondisce la teoria e i principi di Diátaxis ed espone la"
+" concezione delle esigenze su cui si fonda."
 
 #: ../../source/index.rst:111
 msgid ""
 "Diátaxis is proven in practice. Its principles have been adopted "
 "successfully in hundreds of documentation projects."
 msgstr ""
-"Diátaxis è comprovato nella pratica. I suoi principi sono stati adottati con"
-" successo in centinaia di progetti di documentazione."
+"L’efficacia di Diátaxis è dimostrata nella pratica. I suoi principi sono "
+"stati adottati con successo in centinaia di progetti di documentazione."
 
 #: ../../source/index.rst:116
 msgid ""
 "Diátaxis has allowed us to build a high-quality set of internal "
 "documentation that our users love, and our contributors love adding to."
 msgstr ""
-"Diátaxis ci ha permesso di realizzare un insieme di documentazione interna "
-"di alta qualità che i nostri utenti amano, e a cui i nostri collaboratori "
-"amano contribuire."
+"Diátaxis ci ha permesso di creare una documentazione interna di alta qualità"
+" che i nostri utenti amano e che i nostri collaboratori amano arricchire."
 
 #: ../../source/index.rst:118
 msgid "Greg Frileux, `Vonage <https://vonage.com/>`_"
@@ -199,13 +255,13 @@ msgid ""
 "framework, we made it easier for users to discover the resources that they "
 "need when they need them."
 msgstr ""
-"Presso Gatsby abbiamo recentemente riorganizzato la nostra documentazione "
-"open source, e il framework Diátaxis è stato la nostra risorsa di "
-"riferimento per tutto il progetto. I quattro quadranti ci hanno aiutato a "
-"dare priorità all'obiettivo dell'utente per ciascun tipo di documentazione. "
-"Ristrutturando la nostra documentazione attorno al framework Diátaxis, "
-"abbiamo reso più facile per gli utenti trovare le risorse di cui hanno "
-"bisogno, quando ne hanno bisogno."
+"In Gatsby abbiamo riorganizzato di recente la nostra documentazione open "
+"source e il framework Diátaxis è stato il nostro punto di riferimento per "
+"tutto il progetto. I quattro quadranti ci hanno aiutato a dare priorità "
+"all’obiettivo dell’utente per ciascun tipo di documentazione. Ristrutturando"
+" la documentazione attorno al framework Diátaxis, abbiamo reso più semplice "
+"per gli utenti trovare le risorse di cui hanno bisogno, quando ne hanno "
+"bisogno."
 
 #: ../../source/index.rst:127
 msgid "`Megan Sullivan <https://hachyderm.io/@meganesulli>`_"
@@ -219,11 +275,11 @@ msgid ""
 "should fit in, we'd consult the framework. Our documentation is now clearer "
 "than it's ever been, both for readers and contributors."
 msgstr ""
-"Mentre ridisegnavamo la `documentazione per sviluppatori di Cloudflare "
-"<https://developers.cloudflare.com>`_, Diátaxis è diventato la nostra stella"
-" polare per l'architettura dell'informazione. Quando non eravamo sicuri di "
-"dove dovesse collocarsi un nuovo contenuto, consultavamo il framework. La "
-"nostra documentazione ora è più chiara che mai, sia per i lettori che per i "
+"Mentre riprogettavamo la `documentazione per sviluppatori di Cloudflare "
+"<https://developers.cloudflare.com>`_, Diátaxis è diventata la nostra stella"
+" polare per l’architettura dell’informazione. Quando non eravamo sicuri di "
+"dove collocare un nuovo contenuto, consultavamo il framework. La nostra "
+"documentazione ora è più chiara che mai, sia per i lettori sia per i "
 "collaboratori."
 
 #: ../../source/index.rst:134

@@ -3,13 +3,18 @@
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# yms, 2026
+# Yufei Li <yufeiminds@gmail.com>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-09 13:55+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,63 +22,138 @@ msgstr ""
 "Language: zh-Hans\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: 3a18b540013c4f1ea16ff82a81a45965
+#: ../../source/map.rst:4
 msgid "The map"
-msgstr ""
+msgstr "地图"
 
-#: e68407b893db4bcbae2f833cb586fddd
+#: ../../source/map.rst:7
 msgid ""
 "One reason Diátaxis is effective as a guide to organising documentation is "
 "that it describes a **two-dimensional structure**, rather than a *list*."
-msgstr ""
+msgstr "Diátaxis 作为组织文档的指南之所以有效，是因为它描述了一个 **二维结构**，而不仅仅是一个 *清单*。"
 
-#: a60f20d9a4a64db48ffa5dd0cd1dd237
+#: ../../source/snippets/diagram.rst:15
+msgid "The Diátaxis map of documentation types"
+msgstr "Diátaxis 文档类型地图"
+
+#: ../../source/snippets/diagram.rst:15
+msgid ""
+"The map is defined by two axes that divide it into four quadrants. Above and"
+" below, documentation that directs actions versus documentation that "
+"describes what is the case. Left and right, documentation that serves "
+"development of skill versus documentation that serves application of skill. "
+"This gives us four kinds of documentation. Top left: learning-oriented "
+"tutorials. Top right: goal-oriented how-to guides. Bottom right: "
+"information-oriented reference. Bottom left: understanding-oriented "
+"explanation."
+msgstr ""
+"这张地图由两条轴线定义，划分出四个象限。纵向之分，在于文档是指导行动，还是陈述事实；横向之分，在于文档是服务于技能的开发，还是技能的运用。由此得到四种文档类型：左上为以学习为导向的教程，右上为以目标为导向的操作指南，右下为以信息为导向的参考，左下为以理解为导向的解释。"
+
+#: ../../source/map.rst:138 ../../source/map.rst:178
+#: ../../source/snippets/diagram.rst:15
+msgid "Tutorials"
+msgstr "教程"
+
+#: ../../source/map.rst:139 ../../source/map.rst:179
+#: ../../source/snippets/diagram.rst:16
+msgid "How-to guides"
+msgstr "操作指南"
+
+#: ../../source/map.rst:140 ../../source/map.rst:180
+#: ../../source/snippets/diagram.rst:17
+msgid "Reference"
+msgstr "参考"
+
+#: ../../source/map.rst:141 ../../source/map.rst:181
+#: ../../source/snippets/diagram.rst:18
+msgid "Explanation"
+msgstr "解释"
+
+#: ../../source/map.rst:143 ../../source/map.rst:183
+#: ../../source/snippets/diagram.rst:20
+msgid "Learning-oriented"
+msgstr "以学习为导向"
+
+#: ../../source/map.rst:144 ../../source/map.rst:184
+#: ../../source/snippets/diagram.rst:21
+msgid "Goal-oriented"
+msgstr "以目标为导向"
+
+#: ../../source/map.rst:145 ../../source/map.rst:185
+#: ../../source/snippets/diagram.rst:22
+msgid "Information-oriented"
+msgstr "以信息为导向"
+
+#: ../../source/map.rst:146 ../../source/map.rst:186
+#: ../../source/snippets/diagram.rst:23
+msgid "Understanding-oriented"
+msgstr "以理解为导向"
+
+#: ../../source/snippets/diagram.rst:25
+msgid "Directs action"
+msgstr "指导行动"
+
+#: ../../source/snippets/diagram.rst:26
+msgid "Describes what is"
+msgstr "陈述事实"
+
+#: ../../source/snippets/diagram.rst:27
+msgid "Serves development of skill"
+msgstr "服务于技能开发"
+
+#: ../../source/snippets/diagram.rst:28
+msgid "Serves application of skill"
+msgstr "服务于技能运用"
+
+#: ../../source/map.rst:14
 msgid ""
 "It specifies its types of documentation in such a way that the structure "
 "naturally helps guide and shape the material it contains."
-msgstr ""
+msgstr "地图通过对文档类型的明确界定，使结构本身能够自然而然地引导和塑造它所包含的内容。"
 
-#: ea46c096a2fe441090662418b6e67ef0
+#: ../../source/map.rst:17
 msgid ""
 "As a map, it places the different forms of documentation into relationships "
 "with each other. Each one occupies a space in the mental territory it "
 "outlines, and the boundaries between them highlight their distinctions."
-msgstr ""
+msgstr "作为一张地图，它将不同形式的文档彼此关联起来。每一种文档都在它所描绘的心智领域中占据一席之地，而彼此之间的边界则凸显了各自的差异。"
 
-#: 28b66fe2dfa841edbecde3374c209dcb
+#: ../../source/map.rst:23
 msgid "The problem of structure"
-msgstr ""
+msgstr "结构的问题"
 
-#: 04b0d063499846d9a19510a10b5f1fb2
+#: ../../source/map.rst:25
 msgid ""
 "When documentation fails to attain a good structure, it's rarely just a "
 "problem of structure (though it's bad enough that it makes it harder to use "
 "and maintain). Architectural faults infect and undermine content too."
 msgstr ""
+"若文档未能形成良好的结构，所暴露出的往往不止于结构问题（尽管这已经足够糟糕了，因为它使文档更难以使用和维护）。架构层面的缺陷，同样会殃及并侵蚀内容本身。"
 
-#: f8ba12790b56458380fddbfb4192286d
+#: ../../source/map.rst:27
 msgid ""
 "In the absence of a clear, generalised documentation architecture, "
 "documentation creators will often try to structure their work around "
 "features of a product."
-msgstr ""
+msgstr "在缺乏清晰、通用的文档架构的情况下，文档编写者往往会尝试围绕产品的功能特性，来组织他们的工作。"
 
-#: b6a9a7312d494a6598ca2d67a32a5546
+#: ../../source/map.rst:29
 msgid ""
 "This is rarely successful, even in a single instance. In a portfolio of "
 "documentation instances, the results are wild inconsistency. Much better is "
 "the adoption of a scheme that tries to provide an answer to the question: "
 "how to arrange documentation *in general?*"
 msgstr ""
+"这种做法鲜有成功，即便在单个实例中也是如此。在多个文档实例的组合中，更会带来一团乱麻似的不一致现象。更好的做法是采用一种方案，该方案试图回答这样一个问题：*一般而言*，应该如何组织文档？"
 
-#: 2b0b9e41214d4443ad187573f57175a9
+#: ../../source/map.rst:34
 msgid ""
 "In fact any orderly attempt to organise documentation into clear content "
 "categories will help improve it (for authors as well as users), by providing"
 " lists of content types."
-msgstr ""
+msgstr "实际上，只要有序地将文档归入清晰的内容类别，都会有助于文档的改善（对作者和用户来说都是如此），因为这样可以提供各种内容类型的清单作为指引。"
 
-#: e7c862e3d4c946b1836e41f27df271d4
+#: ../../source/map.rst:38
 msgid ""
 "Even so, authors often find themselves needing to write particular "
 "documentation content that fails to fit well within the categories put "
@@ -82,251 +162,263 @@ msgid ""
 "themselves working with - why this particular list of content types rather "
 "than another? And if another competing list is proposed, which to adopt?"
 msgstr ""
+"然而，作者们常会遇到这样的情况：需要撰写的特定文档内容，难以归入某个方案划定的类别，或者不得不为改写既有材料而费神。他们所使用的结构，往往透着一种随意的感觉"
+" —— 为什么偏偏是这些内容类型，而不是别的？若再有另一套不同的内容分类方案，又该如何取舍？"
 
-#: f5891811e7154cf68715187b669984e1
+#: ../../source/map.rst:48
 msgid "Expectations and guidance"
-msgstr ""
+msgstr "预期和指导"
 
-#: e5e755af73354bb4929eeea4dede69f2
+#: ../../source/map.rst:50
 msgid ""
 "A clear advantage of organising material this way is that it provides both "
 "clear *expectations* (to the reader) and *guidance* (to the author). It's "
 "clear what the purpose of any particular piece of content is, it specifies "
 "how it should be written and it shows where it should be placed."
 msgstr ""
+"以这种方式组织材料的一个明显优势在于，它既设定了清晰的预期（为读者），也提供了明确的指导（向作者）。任何具体内容的用途都一目了然，它规定了该内容的写作方式，也指明了它应该放置的位置。"
 
-#: c738a82259e04f128b20e24fde831b26
-msgid "\\"
-msgstr ""
-
-#: 16814e77378e4022acbd168162336be6
+#: ../../source/map.rst:63
 msgid ":ref:`Tutorials <tutorials>`"
-msgstr ""
+msgstr ":ref:`教程 <tutorials>`"
 
-#: 785f82cd59c048dfb02b7b47e70e09b8
+#: ../../source/map.rst:64
 msgid ":ref:`How-to guides <how-to>`"
-msgstr ""
+msgstr ":ref:`操作指南 <how-to>`"
 
-#: a537a79644fc4a128b1a2741f5880484
+#: ../../source/map.rst:65
 msgid ":ref:`Reference <reference>`"
-msgstr ""
+msgstr ":ref:`参考 <reference>`"
 
-#: 60730f8fbc0b4f4083dfea70dfe287a9
+#: ../../source/map.rst:66
 msgid ":ref:`Explanation <explanation>`"
-msgstr ""
+msgstr ":ref:`解释 <explanation>`"
 
-#: 9b18cf7da81742dbb28377d4e39e569d
+#: ../../source/map.rst:67
 msgid "what they do"
-msgstr ""
+msgstr "它们做些什么"
 
-#: f5827a8912fa4633b9e0d16db8a7b266
+#: ../../source/map.rst:68
 msgid "introduce, educate, lead"
-msgstr ""
+msgstr "介绍、教学、引导"
 
-#: 9c9ecd6927694272a7ddba17c9b997a0
+#: ../../source/map.rst:69
 msgid "guide"
-msgstr ""
+msgstr "指导"
 
-#: c13f65e238564e56ad55cb02ce5390db
+#: ../../source/map.rst:70
 msgid "state, describe, inform"
-msgstr ""
+msgstr "陈述、描述、告知"
 
-#: 8ff67795b38546b29430c6b2e2ffac14
+#: ../../source/map.rst:71
 msgid "explain, clarify, discuss"
-msgstr ""
+msgstr "解释、阐明、讨论"
 
-#: 33395b4e7714488685ea32dee41d363a
+#: ../../source/map.rst:72
 msgid "answers the question"
-msgstr ""
+msgstr "回答了问题"
 
-#: 52ea36d8943b491d8746c88bcf482ece
+#: ../../source/map.rst:73
 msgid "\"Can you teach me to...?\""
-msgstr ""
+msgstr "“你能教我如何 …… 吗？”"
 
-#: 428b401aae3c45d2815666f2451e87bd
+#: ../../source/map.rst:74
 msgid "\"How do I...?\""
-msgstr ""
+msgstr "“我该如何 ……？”"
 
-#: 193a4fa5609c4328bd832bcb56840ed5
+#: ../../source/map.rst:75
 msgid "\"What is...?\""
-msgstr ""
+msgstr "“什么是 ……？”"
 
-#: e9add9b73ca446fb8c9d184db1fb0e98
+#: ../../source/map.rst:76
 msgid "\"Why...?\""
-msgstr ""
+msgstr "“为什么 ……？”"
 
-#: be46d5c5a5634a3b8b38ffd4f7062afd
+#: ../../source/map.rst:77
 msgid "oriented to"
-msgstr ""
+msgstr "面向"
 
-#: 0cdc6255e66b4a7682114b486c218bb8
+#: ../../source/map.rst:78
 msgid "learning"
-msgstr ""
+msgstr "学习"
 
-#: 566f181247624c689a9ddac917c6f54a
+#: ../../source/map.rst:79
 msgid "goals"
-msgstr ""
+msgstr "目标"
 
-#: 6cfface8e2e7469e971b993475ccb224
+#: ../../source/map.rst:80
 msgid "information"
-msgstr ""
+msgstr "信息"
 
-#: 9ad7c501aa1347d3a383cd45e9033b29
+#: ../../source/map.rst:81
 msgid "understanding"
-msgstr ""
+msgstr "理解"
 
-#: 055f65ac349441d489bd8b900859188c
+#: ../../source/map.rst:82
 msgid "purpose"
-msgstr ""
+msgstr "目的"
 
-#: 3eff5eae84554a2c87ffc4cbba78e2e0
+#: ../../source/map.rst:83
 msgid "to provide a learning experience"
-msgstr ""
+msgstr "提供一种学习体验"
 
-#: 8c0b97dbacf4427c99926e35cf602522
+#: ../../source/map.rst:84
 msgid "to help achieve a particular goal"
-msgstr ""
+msgstr "帮助实现某个特定目标"
 
-#: 8f94eaffea9b4cd8bcd850e10863daab
+#: ../../source/map.rst:85
 msgid "to describe the machinery"
-msgstr ""
+msgstr "描述这个系统"
 
-#: 9a847694818843f38f5034867524192a
+#: ../../source/map.rst:86
 msgid "to illuminate a topic"
-msgstr ""
+msgstr "阐明某个主题"
 
-#: de851fe9bbf3410a920018c4b1595438
+#: ../../source/map.rst:87
 msgid "form"
-msgstr ""
+msgstr "形式"
 
-#: 5be8913867464d0bb9157ff8beb7783d
+#: ../../source/map.rst:88
 msgid "a lesson"
-msgstr ""
+msgstr "一堂课"
 
-#: 7bbc62dcc4d74f1fa0f71f342788885e
+#: ../../source/map.rst:89
 msgid "a series of steps"
-msgstr ""
+msgstr "一系列步骤"
 
-#: f0d39408018e489d9c268b1c7e769d63
+#: ../../source/map.rst:90
 msgid "dry description"
-msgstr ""
+msgstr "干巴巴的描述"
 
-#: 059d95e1125e474ab84e9227b9744609
+#: ../../source/map.rst:91
 msgid "discursive explanation"
-msgstr ""
+msgstr "论述性解释"
 
-#: c28a0a00d5cc497c9ebddbbc07f95475
+#: ../../source/map.rst:92
 msgid "analogy"
-msgstr ""
+msgstr "类比"
 
-#: 091db0ed33ab40a58821dc0e2fb4333c
+#: ../../source/map.rst:93
 msgid "teaching a child how to cook"
-msgstr ""
+msgstr "教孩子如何烹饪"
 
-#: a808d2f6def74ed89132fbc445748920
+#: ../../source/map.rst:94
 msgid "a recipe in a cookery book"
-msgstr ""
+msgstr "烹饪书中的菜谱"
 
-#: 9e5a3cba0fbe496e85e9337bd0923967
+#: ../../source/map.rst:95
 msgid "information on the back of a food packet"
-msgstr ""
+msgstr "食品包装袋背面的信息"
 
-#: ffcaa2532d20403b945d2d106852f9ba
+#: ../../source/map.rst:96
 msgid "an article on culinary social history"
-msgstr ""
+msgstr "一篇关于烹饪社会历史的文章"
 
-#: 8b881170cb244b2ca5e1b533369c907b
+#: ../../source/map.rst:98
 msgid ""
 "Each piece of content is of a kind that not only has one particular job to "
 "do, that job is also clearly distinguished from and contrasted with the "
 "other functions of documentation."
-msgstr ""
+msgstr "每一份内容都属于某个类型，这个类型不仅有一项特定的职责，而且这项职责与文档的其他功能区分明确、相互对照。"
 
-#: ee84b0f58fea4579b1ebb64bf12f7e7c
-msgid "Blur"
-msgstr ""
+#: ../../source/map.rst:103
+msgid "Blur and collapse"
+msgstr "模糊和崩塌"
 
-#: 6dd4e2a432eb44edad4774e1ca886695
+#: ../../source/map.rst:104
 msgid ""
 "Most documentation systems and authors recognise at least some of these "
 "distinctions and try to observe them in practice."
-msgstr ""
+msgstr "大多数文档系统和作者至少能识别其中部分区别，并尝试在实践中加以遵守。"
 
-#: 5b872b614aac41b6b3ffd93632dce794
+#: ../../source/map.rst:138
 msgid "Partial collapse of the structure"
-msgstr ""
+msgstr "结构的局部崩塌"
 
-#: ef043829731c4dbfad3b5ac61d71069c
+#: ../../source/map.rst:138
+msgid ""
+"Concepts and intentions from adjacent quadrants blur and overlap with each "
+"other; the documentation's purposes and forms become confused and "
+"indistinct."
+msgstr "来自相邻象限的概念和意图界限模糊且彼此交叠，文档的目的与形式也随之变得含混不清。"
+
+#: ../../source/map.rst:124
 msgid ""
 "However, there is a kind of natural affinity between each of the different "
 "forms of documentation and its neighbours on the map, and a natural tendency"
 " to blur the distinctions (that can be seen repeatedly in examples of "
 "documentation)."
 msgstr ""
+"然而，在地图上每一种类型的文档及其临近类型之间，总有一种天然的亲和性，因而也存在一种模糊彼此边界的自然趋势（这种情形在文档的实际案例中屡见不鲜）。"
 
-#: 717421ee00a7486a9a4145cadfc0a263
-msgid "guide action"
-msgstr ""
+#: ../../source/map.rst:132
+msgid "directs action"
+msgstr "指导行动"
 
-#: c07ad59641e147f897aa1c6ad03fcf35 8b06e11c49274d29926916926fde74aa
+#: ../../source/map.rst:133 ../../source/map.rst:142
 msgid "tutorials"
-msgstr ""
+msgstr "教程"
 
-#: 4ff83d46628c43a594f10e924e33c200 1000489ce90a4ad487b12e4e4e35a68e
+#: ../../source/map.rst:134 ../../source/map.rst:137
 msgid "how-to guides"
-msgstr ""
+msgstr "操作指南"
 
-#: 5c67fa2ff28d484f96f6cc3eaa8e97ac
-msgid "serve the application of skill"
-msgstr ""
+#: ../../source/map.rst:135
+msgid "serve the development of skill"
+msgstr "面向技能开发"
 
-#: d9b691d316d342498b80bbe0eb761423 838d21b8a2134fa693f16ed75925d2d1
+#: ../../source/map.rst:136 ../../source/map.rst:139
 msgid "reference"
-msgstr ""
+msgstr "参考"
 
-#: a69c11a755554b7592cc6db972c448b9
-msgid "contain propositional knowledge"
-msgstr ""
+#: ../../source/map.rst:138
+msgid "describe what is the case"
+msgstr "陈述事实"
 
-#: cbd265062069444ba049053d0c03fe8e 4ccd8a00fc8046d381a57a6257cf322b
+#: ../../source/map.rst:140 ../../source/map.rst:143
 msgid "explanation"
-msgstr ""
+msgstr "解释"
 
-#: a66d21149c764fa4b0c3eac98ba17f60
-msgid "serve the acquisition of skill"
-msgstr ""
+#: ../../source/map.rst:141
+msgid "serves the development of skill"
+msgstr "面向技能开发"
 
-#: 160ab1dbcda3455ea46d144fcdc16085
+#: ../../source/map.rst:145
 msgid ""
 "When these distinctions are allowed to blur, the different kinds of "
 "documentation bleed into each other. Writing style and content make their "
 "way into inappropriate places. It also causes structural problems, which "
 "make it even more difficult to maintain the discipline of appropriate "
 "writing."
-msgstr ""
+msgstr "一旦允许这些边界模糊化，各类文档便会相互杂糅，写作风格和内容彼此错配。这也会诱发结构性的问题，进而使维持恰当的写作规范变得更加困难。"
 
-#: 76c274eca1944c3a9af87cda73b709db
+#: ../../source/map.rst:178
 msgid "Total collapse of the structure"
-msgstr ""
+msgstr "结构的整体崩塌"
 
-#: 12d41fe188bc4849b09fcbb55ca259f3
+#: ../../source/map.rst:178
 msgid ""
-"In the worst case there is a complete or partial collapse of tutorials and "
-"how-to guides into each other, making it impossible to meet the needs served"
-" by either."
-msgstr ""
+"All structure breaks down; even the idea of purpose in writing is lost in "
+"the confusion."
+msgstr "所有结构尽数崩塌；甚至连写作目的这一观念，也在混乱中消失殆尽。"
 
-#: f21285fb505842eca265e95c50d0b959
+#: ../../source/map.rst:163
+msgid ""
+"In the worst case there is a complete collapse of different forms into each "
+"other, making it impossible to meet the needs served by either."
+msgstr "最坏的情形是，不同形式彻底混为一体，难解难分，以致于二者各自所服务的需求都无法得到满足。"
+
+#: ../../source/map.rst:169
 msgid "The journey around the map"
-msgstr ""
+msgstr "环游地图"
 
-#: 47def3815c8c4b8893515dfa9e80a16f
+#: ../../source/map.rst:171
 msgid ""
 "Diátaxis is intended to help documentation better serve users in their "
 "*cycle of interaction* with a product."
-msgstr ""
+msgstr "Diátaxis 的宗旨，在于使文档在用户与产品的 *交互周期* 之中，更有效地满足用户所需。"
 
-#: 02e865b8d403415aba0cb6b304d689fc
+#: ../../source/map.rst:173
 msgid ""
 "This phrase should not be understood too literally. It is not the case that "
 "a user must encounter the different kinds of documentation in the order "
@@ -335,44 +427,46 @@ msgid ""
 "guidance on some particular subject, and what they want to read will change "
 "from moment to moment as they use your documentation."
 msgstr ""
+"这一说法，不应作过于机械的字面解读。用户未必需要按照 *教程* > *操作指南* > *技术参考* > *解释* "
+"的顺序来接触各类文档。实践中，实际用户可能从文档的任意位置切入，以寻求某个特定主题的指导。而随着他们使用你的文档，想要阅读的内容也会随时变化。"
 
-#: f1f3540644fc4fd796eb1cc7d668e0ad
+#: ../../source/map.rst:178
 msgid ""
 "However, the idea of a cycle of documentation needs, that proceeds through "
 "different phases, is sound and corresponds to the way that people actually "
 "do become expert in a craft. There is a sense and meaning to this ordering."
-msgstr ""
+msgstr "然而，文档需求在不同阶段间往复循环的理念，本身是站得住脚的，这个顺序与人们实际精通一门技艺的过程相契合，自有其道理和意义。"
 
-#: 7e2b987545ef4a5495f4c9caf646dd4b
+#: ../../source/map.rst:181
 msgid "Moving around the map"
-msgstr ""
+msgstr "在地图上穿行"
 
-#: 92753d7671e948d99383f15cd28c9ba1
+#: ../../source/map.rst:186
 msgid ""
 "*learning-oriented phase*: We begin by learning, and learning a skill means "
 "diving straight in to do it - under the guidance of a teacher, if we're "
 "lucky."
-msgstr ""
+msgstr "*以学习为导向的阶段*：一切始于学习。而学习一项技能，意味着躬身入局。如果有幸，还能有一位老师在旁指导。"
 
-#: 6a5115944134439b95a70f61363f64d9
+#: ../../source/map.rst:188
 msgid "*goal-oriented phase*: Next we want to put the skill to work."
-msgstr ""
+msgstr "*以目标为导向的阶段*：下一步，我们要把技能加以运用。"
 
-#: 688b2991ec5c41a4a5a4f2e3a4576d60
+#: ../../source/map.rst:189
 msgid ""
 "*information-oriented phase*: As soon as our work calls upon knowledge that "
 "we don't already have in our head, it requires us to consult technical "
 "reference."
-msgstr ""
+msgstr "*以信息为导向的阶段*：一旦我们工作要用到尚未掌握的知识，便需要查阅技术参考。"
 
-#: 1d1c53bd5eca46dda11113bb6bdc5afa
+#: ../../source/map.rst:191
 msgid ""
 "*explanation-oriented phase*: Finally, away from the work, we reflect on our"
 " practice and knowledge to understand the whole."
-msgstr ""
+msgstr "*以解释为导向的阶段*：最后，我们脱离工作语境，对自身的实践与知识进行反思，以求通盘理解。"
 
-#: f9d887a57f3c48b1922a403d28532d06
+#: ../../source/map.rst:194
 msgid ""
 "And then it's back to the beginning, perhaps for a new thing to grasp, or to"
 " penetrate deeper."
-msgstr ""
+msgstr "然后回到起点，也许是为了掌握新的事物，或是为了更深入地探索。"
