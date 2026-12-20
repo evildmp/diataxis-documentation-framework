@@ -15,7 +15,8 @@
   display: grid;
   grid-template-columns: var(--grid-cols);
   grid-template-rows: var(--grid-rows);
-  background: #fff;
+  background: var(--color-background-primary, #fff);
+  color: var(--color-foreground-primary, #000);
   overflow: hidden;
   line-height: 1;
   /* Override Furo's inherited article-wide overflow-wrap: break-word so
@@ -24,7 +25,7 @@
 }
 .diataxis-diagram .axis-line {
   position: absolute;
-  background: #000;
+  background: var(--color-foreground-primary, #000);
   pointer-events: none;
 }
 .diataxis-diagram .axis-line.x-axis {
@@ -98,7 +99,7 @@
   font-variation-settings: "wght" 1.3, "wdth" 1.0;
   font-size: var(--axis-font);
   text-rendering: geometricPrecision;
-  background: #fff;
+  background: var(--color-background-primary, #fff);
   padding: 0.5em;
   white-space: nowrap;
 }
@@ -411,7 +412,7 @@
   width: var(--cue-dot);
   height: var(--cue-dot);
   border-radius: 50%;
-  background: #fff;
+  background: var(--color-background-primary, #fff);
 }
 @keyframes diataxis-diagram-cue-pulse {
   0%   { opacity: 1; }
