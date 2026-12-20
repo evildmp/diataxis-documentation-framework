@@ -6,13 +6,14 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Diátaxis \n"
+"Project-Id-Version:  Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-01 12:29+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
-"Language-Team: ja <LL@li.org>\n"
+"Language-Team: Japanese "
+"(https://app.transifex.com/danieleprocida/teams/120528/ja/)\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -27,19 +28,19 @@ msgstr ""
 msgid "Start here"
 msgstr ""
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:38
 msgid "Tutorials"
 msgstr ""
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:39
 msgid "How-to guides"
 msgstr ""
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:40
 msgid "Reference"
 msgstr ""
 
-#: ../../source/index.rst:78
+#: ../../source/index.rst:78 ../../source/snippets/diagram.rst:41
 msgid "Explanation"
 msgstr ""
 
@@ -69,7 +70,7 @@ msgstr ""
 msgid "documentation, four, kinds, architecture"
 msgstr ""
 
-#: ../../source/index.rst:9 ../../source/index.rst:33
+#: ../../source/index.rst:9
 msgid "Diátaxis"
 msgstr ""
 
@@ -99,6 +100,54 @@ msgid ""
 "*explanation*. It places them in a systematic relationship, and proposes "
 "that documentation should itself be organised around the structures of "
 "those needs."
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:38
+msgid "The Diátaxis map of documentation types"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:38
+msgid ""
+"The map is defined by two axes that divide it into four quadrants. Above "
+"and below, documentation that directs actions versus documentation that "
+"describes what is the case. Left and right, documentation that serves "
+"development of skill versus documentation that serves application of "
+"skill. This gives us four kinds of documentation. Top left: learning-"
+"oriented tutorials. Top right: goal-oriented how-to guides. Bottom right:"
+" information-oriented reference. Bottom left: understanding-oriented "
+"explanation."
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:43
+msgid "Learning-oriented"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:44
+msgid "Goal-oriented"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:45
+msgid "Information-oriented"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:46
+msgid "Understanding-oriented"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:48
+msgid "Directs action"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:49
+msgid "Describes what is"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:50
+msgid "Serves development of skill"
+msgstr ""
+
+#: ../../source/snippets/diagram.rst:51
+msgid "Serves application of skill"
 msgstr ""
 
 #: ../../source/index.rst:39

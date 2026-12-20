@@ -5,15 +5,17 @@
 # 
 # Translators:
 # yms, 2026
+# evildmp <daniele@vurt.org>, 2026
+# Yufei Li <yufeiminds@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-01 12:29+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
-"Last-Translator: yms, 2026\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,17 +27,17 @@ msgstr ""
 msgid ""
 "The best way to get started with Diátaxis is by applying it to documentation"
 " problems."
-msgstr "开始使用 Diátaxis 的最佳方式，就是将其用于文档问题上。"
+msgstr "Diátaxis 最好的入门方法，莫过于把它真正运用在文档问题上。"
 
 #: ../../source/start-here.rst:7
 msgid "Start here - Diátaxis in five minutes"
-msgstr "从此开始 - 五分钟了解 Diátaxis"
+msgstr "从这里起步 —— 五分钟了解 Diátaxis"
 
 #: ../../source/start-here.rst:11
 msgid ""
 "Treat this website as a handbook or a toolbox that you make use of when you "
 "need it."
-msgstr "把本网站当作一份指南或一个工具箱，在你需要时使用。"
+msgstr "不妨将本网站看作一本手册或一个工具箱，在你需要时使用。"
 
 #: ../../source/start-here.rst:13
 msgid ""
@@ -44,8 +46,8 @@ msgid ""
 " best way to get started with Diátaxis is by applying it** - to something, "
 "however small."
 msgstr ""
-"理解或在实践中使用 Diátaxis，不需要读完本网站上的所有内容。实际上，我不推荐你这么做。**入门 Diátaxis "
-"的最好途径是实践它**，在事情中应用它，哪怕是很小的事。"
+"要想理解或在实践中使用 Diátaxis，不需要通读本网站上的所有内容。实际上，我奉劝你不要这样做。**入门 Diátaxis "
+"的最佳方式，莫过于将其付诸实践**，运用于某件事物之上，无论它多么微小。"
 
 #: ../../source/start-here.rst:15
 msgid ""
@@ -53,10 +55,11 @@ msgid ""
 "depth material; refer to that when you need it - when you're actually at "
 "work, or reflecting on the documentation problems you have encountered."
 msgstr ""
+"请先阅读本页以获取简要的入门指南。指南中的每一节都附有指向更深入材料的链接，您可以在需要时参考这些内容，无论是在实际工作当中，还是在反思所遇到的文档问题之时。"
 
 #: ../../source/start-here.rst:20
 msgid "The four kinds of documentation"
-msgstr "四类文档"
+msgstr "文档的四种类型"
 
 #: ../../source/start-here.rst:22
 msgid ""
@@ -65,23 +68,22 @@ msgid ""
 " are: *tutorials*, *how-to guides*, *reference* and *explanation*. Each has "
 "a different purpose, and needs to be written in a different way."
 msgstr ""
-"Diátaxis "
-"的核心思想是：从根本上说，文档有四种泾渭分明的类型，它们分别回应了四种的不同的需求。四种类型是：*教程*，*实践指南*，*参考资料*和*解释说明* "
-"。每一种都有不同的目的，撰写方式也各有不同。"
+"Diátaxis 的核心思想是：从根本上说，文档有四种泾渭分明的类型，分别满足四种不同的需求。这四种类型分别是：*教程*，*操作指南*，*参考* 和 "
+"*解释* 。每一种都有不同的用途，撰写方式也各有差别。"
 
-#: ../../source/start-here.rst:26
+#: ../../source/start-here.rst:26 ../../source/snippets/diagram.rst:109
 msgid "Tutorials"
 msgstr "教程"
 
 #: ../../source/start-here.rst:30
 msgid ":ref:`Tutorials in more detail <tutorials>`"
-msgstr ":ref:`教程的更多详细信息 <tutorials>`"
+msgstr ":ref:`教程的更多细节 <tutorials>`"
 
 #: ../../source/start-here.rst:31
 msgid ""
 ":ref:`Why tutorials are completely different from how-to guides <tutorials-"
 "how-to>`"
-msgstr ""
+msgstr ":ref:`为什么教程与操作指南截然不同 <tutorials-how-to>`"
 
 #: ../../source/start-here.rst:33
 msgid ""
@@ -91,6 +93,8 @@ msgid ""
 "around an encounter that the learner can make sense of, in which the "
 "instructor is responsible for the learner's safety and success."
 msgstr ""
+"**教程是一堂课**，它手把手地引导学习者，完整地走过一次学习之旅。教程永远是 *实践性* 的：用户在指导下，亲自 "
+"*动手实操*。教程围绕着一段学习者能够领会的学习经历而设计，在这段经历中，指导者要对学习者的安全与成功负责。"
 
 #: ../../source/start-here.rst:35
 msgid ""
@@ -98,12 +102,14 @@ msgid ""
 "is to develop skills and confidence in the student, not to get from A to B. "
 "A software example could be: *Let's create a simple game in Python*."
 msgstr ""
+"驾驶课是教程的一个很好的例子。课程的目的在于培养学员的技能和信心，而非单纯地完成从甲地到乙地的行程。在软件领域，例子可以是：*让我们用 Python "
+"来创建一个简单的游戏*。"
 
 #: ../../source/start-here.rst:37
 msgid ""
 "*The user will learn through what they do* - not because someone has tried "
 "to teach them."
-msgstr ""
+msgstr "*用户将通过实践来学习*，而非源于他人的刻意传授。"
 
 #: ../../source/start-here.rst:39
 msgid ""
@@ -111,28 +117,31 @@ msgid ""
 " to be absent, and is not there to monitor the learner and correct their "
 "mistakes. The instructor must somehow find a way to be present through "
 "written instruction alone."
-msgstr ""
+msgstr "在文档写作中，一个独特的难点在于：指导者注定缺席，无法亲临现场监督学习者并纠正错误，因此他必须想方设法，仅凭文字指导来达成“在场”的效果。"
 
-#: ../../source/start-here.rst:43
+#: ../../source/start-here.rst:43 ../../source/snippets/diagram.rst:110
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../source/start-here.rst:47
 msgid ":ref:`How-to guides in more detail <how-to>`"
-msgstr ""
+msgstr ":ref:`操作指南的更多细节 <how-to>`"
 
 #: ../../source/start-here.rst:49
 msgid ""
 "**A how-to guide addresses a real-world goal or problem**, by providing "
 "practical directions to help the user who is in that situation."
-msgstr ""
+msgstr "**操作指南面向现实世界中的目标或问题**，为身处其境的用户提供切实可行的指引。"
 
 #: ../../source/start-here.rst:51
 msgid ""
 "A how-to guide always addresses an already-competent user, who is expected "
 "to be able to use the guide to help them get their work done. In contrast to"
-" a tutorial, a how-to guide is concerned with *work* rather than *study*."
+" a tutorial, a how-to guide is concerned with the application of skill "
+"rather than its development – with *work* rather than *study*."
 msgstr ""
+"操作指南始终面向已经具备一定能力的用户，旨在帮助他们借助该指南完成工作。与教程不同，操作指南关注的是 *工作* 而非 "
+"*学习*，侧重于技能的开发而非运用。"
 
 #: ../../source/start-here.rst:53
 msgid ""
@@ -140,36 +149,41 @@ msgid ""
 "picture photography) or *How to configure frame profiling* (in software). Or"
 " even: *Troubleshooting deployment problems*."
 msgstr ""
+"操作指南可能是：*如何储存硝酸纤维素胶片* \\ （在电影摄影中），或 *如何配置帧性能分析*\\ "
+"（在软件中），甚至还可以是：*针对部署问题的故障排除指南*。"
 
-#: ../../source/start-here.rst:57
+#: ../../source/start-here.rst:57 ../../source/snippets/diagram.rst:111
 msgid "Reference"
-msgstr ""
+msgstr "参考"
 
 #: ../../source/start-here.rst:61
 msgid ":ref:`Reference in more detail <reference>`"
-msgstr ""
+msgstr ":ref:`参考的更多细节 <reference>`"
 
 #: ../../source/start-here.rst:63
 msgid ""
 "**Reference guides contain the technical description** - facts - that a user"
 " needs in order to do things correctly: accurate, complete, reliable "
-"information, free of distraction and interpretation. They contain "
-"*propositional or theoretical knowledge*, not guides to action."
+"information, free of distraction and interpretation. They describe *what is "
+"the case*. They contain propositional or theoretical knowledge, not guides "
+"to action."
 msgstr ""
+"**参考包含技术性描述**，也就是事实性的信息，供用户在执行操作时参考，以保证正确性。这些信息应准确、完整、可靠，不包含干扰性内容，不做主观阐释。它们描述的是"
+" *实际情况*，承载的是命题性或理论性知识，而非对行动的指导。"
 
 #: ../../source/start-here.rst:65
 msgid ""
-"Like a how-to guide, reference documentation serves the user who is at "
-"*work*, and it's up to the user to be sufficiently competent to interpret "
-"and use it correctly."
-msgstr ""
+"Like a how-to guide, reference documentation serves the user who is "
+"*applying skill*, and it's up to the user to be sufficiently competent to "
+"interpret and use it correctly."
+msgstr "与操作指南类似，参考文档面向正在 *运用技能* 的用户，而能否正确解读和使用它，取决于用户自身是否具备足够的能力。"
 
 #: ../../source/start-here.rst:67
 msgid ""
 "*Reference material is neutral.* It is not concerned with what the user is "
 "doing. A marine chart could be used by a ship's navigator to plot a course, "
 "but equally well by an investigating judge."
-msgstr ""
+msgstr "*参考材料秉持中立*。它并不关心用户的具体操作。一张海图既可供船舶导航员规划航线，同样也可供调查法官使用。"
 
 #: ../../source/start-here.rst:69
 msgid ""
@@ -178,20 +192,21 @@ msgid ""
 " does. If a method is part of a class that belongs to a certain module, then"
 " we should expect to see the same relationship in the documentation too."
 msgstr ""
+"只要条件允许，参考文档的架构就应当映照它所描述对象的结构，正如地图映照大地一般。如果一个方法属于某个类、而这个类属于某个模块，那么在文档中也应该看到同样的隶属关系。"
 
-#: ../../source/start-here.rst:73
+#: ../../source/start-here.rst:73 ../../source/snippets/diagram.rst:112
 msgid "Explanation"
-msgstr ""
+msgstr "解释说明"
 
 #: ../../source/start-here.rst:77
 msgid ":ref:`Explanation in more detail <explanation>`"
-msgstr ""
+msgstr ":ref:`解释的细节 <explanation>`"
 
 #: ../../source/start-here.rst:78
 msgid ""
 ":ref:`Understanding the difference between reference and explanation "
 "<reference-explanation>`"
-msgstr ""
+msgstr ":ref:`理解参考与解释之间的差异 <reference-explanation>`"
 
 #: ../../source/start-here.rst:81
 msgid ""
@@ -199,19 +214,22 @@ msgid ""
 "to understand and put things in a bigger picture. Explanation joins things "
 "together, and helps answer the question *why?*"
 msgstr ""
+"**解释性指南提供上下文与背景**，它满足的是理解的需要，也就是把事物放进更广阔的图景中，以看清全貌。解释会将事物串联起来，帮助回答 *为什么？* "
+"这一问题。"
 
 #: ../../source/start-here.rst:83
 msgid ""
 "Explanation often needs to circle around its subject, and approach it from "
 "different directions. It can contain opinions and take perspectives."
-msgstr ""
+msgstr "解释常常需要围绕主题展开，并从不同的方向加以切入。它不仅可以包含主观观点，还能引入多元的视角。"
 
 #: ../../source/start-here.rst:85
 msgid ""
 "Like reference, explanation belongs to the realm of propositional knowledge "
-"rather than action. However its purpose is to serve the user's study - as "
-"tutorials do - and not their work."
+"rather than action. However its purpose is to serve the user's study or "
+"development of skill - as tutorials do - and not their work."
 msgstr ""
+"与参考文档类似，解释同样归属于命题性知识的领域，而不是行动的范畴。不过，解释的目的在于满足用户的学习需要，或促进其技能的开发，而非面向他们的工作，这一点与教程相类似。"
 
 #: ../../source/start-here.rst:87
 msgid ""
@@ -222,196 +240,244 @@ msgid ""
 "link to an in-depth article (*Secure communication using HTTPS encryption*) "
 "for when the user is ready for it."
 msgstr ""
+"常见的情况是，教程作者总担心学生\"该知道的没学到\"，于是在教程中堆砌大量令人分心且无用的解释。更可取的做法是：先给学习者最精简的解释（“这里使用 "
+"HTTPS，因为它更安全”），再链接到一篇深度文章（*使用 HTTPS 加密实现安全通信*），等学习者准备好深入探究时再去阅读。"
 
 #: ../../source/start-here.rst:93
 msgid "The Diátaxis map"
-msgstr ""
+msgstr "Diátaxis 地图"
 
 #: ../../source/start-here.rst:95
 msgid ""
 "The four kinds of documentation and the relationships between them can be "
 "summarised in the Diátaxis map."
-msgstr ""
+msgstr "Diátaxis 地图概括了四种文档类型及其彼此之间的关系。"
 
 #: ../../source/start-here.rst:99
 msgid ":ref:`The map in more detail <map>`"
-msgstr ""
+msgstr ":ref:`地图的更多细节 <map>`"
 
 #: ../../source/start-here.rst:101
 msgid ""
 "Diátaxis is not just a list of four different things, but a conceptual "
 "arrangement of them. It shows how the four kinds of documentation are "
 "related to each other, and distinct from each other."
-msgstr ""
+msgstr "Diátaxis 并非只是四种事物的简单罗列，而是对它们进行概念性的整理。它揭示了四种文档类型之间如何相互关联，又如何彼此区分。"
 
 #: ../../source/start-here.rst:103
 msgid ""
 "Crossing or blurring the boundaries described in the map is at the heart of "
 "a vast number of problems in documentation."
-msgstr ""
+msgstr "文档中不可胜数的问题，其核心就在于跨越或模糊了地图所描述的界限。"
 
-#: ../../source/start-here.rst:105
-msgid "Diátaxis"
-msgstr ""
+#: ../../source/snippets/diagram.rst:109
+msgid "The Diátaxis map of documentation types"
+msgstr "Diátaxis 文档类型地图"
 
-#: ../../source/start-here.rst:112
+#: ../../source/snippets/diagram.rst:109
+msgid ""
+"The map is defined by two axes that divide it into four quadrants. Above and"
+" below, documentation that directs actions versus documentation that "
+"describes what is the case. Left and right, documentation that serves "
+"development of skill versus documentation that serves application of skill. "
+"This gives us four kinds of documentation. Top left: learning-oriented "
+"tutorials. Top right: goal-oriented how-to guides. Bottom right: "
+"information-oriented reference. Bottom left: understanding-oriented "
+"explanation."
+msgstr ""
+"这张地图以两条轴线为基准，划分成四个象限。纵向来看，代表了指导行动与陈述事实的文档之间的区别；横向来看，则是面向技能开发和技能运用的文档之间的区别。由此得出四种文档类型：左上为面向学习导向的教程，右上为目标导向的操作指南，右下为信息导向的参考，左下为理解导向的解释。"
+
+#: ../../source/snippets/diagram.rst:114
+msgid "Learning-oriented"
+msgstr "以学习为导向"
+
+#: ../../source/snippets/diagram.rst:115
+msgid "Goal-oriented"
+msgstr "以目标为导向"
+
+#: ../../source/snippets/diagram.rst:116
+msgid "Information-oriented"
+msgstr "以信息为导向"
+
+#: ../../source/snippets/diagram.rst:117
+msgid "Understanding-oriented"
+msgstr "以理解为导向"
+
+#: ../../source/snippets/diagram.rst:119
+msgid "Directs action"
+msgstr "指导行动"
+
+#: ../../source/snippets/diagram.rst:120
+msgid "Describes what is"
+msgstr "陈述事实"
+
+#: ../../source/snippets/diagram.rst:121
+msgid "Serves development of skill"
+msgstr "服务于技能开发"
+
+#: ../../source/snippets/diagram.rst:122
+msgid "Serves application of skill"
+msgstr "服务于技能运用"
+
+#: ../../source/start-here.rst:111
 msgid "The Diátaxis compass"
-msgstr ""
+msgstr "Diátaxis 指南针"
 
-#: ../../source/start-here.rst:114
+#: ../../source/start-here.rst:113
 msgid "As you can see from the map:"
-msgstr ""
+msgstr "从地图中可以看出："
 
-#: ../../source/start-here.rst:116
+#: ../../source/start-here.rst:115
 msgid ""
 "tutorials and how-to guides are concerned with what the user *does* "
 "(**action**)"
-msgstr ""
+msgstr "教程和操作指南所关注的，是用户做 *什么*\\ （即 **行动**）。"
 
-#: ../../source/start-here.rst:117
+#: ../../source/start-here.rst:116
 msgid ""
-"reference and explanation are about what the user *knows* (**cognition**)"
-msgstr ""
+"reference and explanation are about what the user *knows* (**what is the "
+"case**)"
+msgstr "参考和解释所涉及的，是用户 *知道什么*\\ （即 **实际情况**）。"
 
-#: ../../source/start-here.rst:119
+#: ../../source/start-here.rst:118
 msgid "On the other hand:"
-msgstr ""
+msgstr "换句话说："
+
+#: ../../source/start-here.rst:120
+msgid ""
+"tutorials and explanation serve *study* (the user's **development** of "
+"skill)"
+msgstr "教程和解释面向 *学习* (也就是用户的技能 **开发**)"
 
 #: ../../source/start-here.rst:121
 msgid ""
-"tutorials and explanation serve the *acquisition* of skill (the user's "
-"**study**)"
-msgstr ""
+"how-to guides and reference serve *work* (the user's **application** of "
+"skill)"
+msgstr "操作指南和参考面向 *工作*\\ （也就是用户的技能 **运用**）"
 
-#: ../../source/start-here.rst:122
+#: ../../source/start-here.rst:123
 msgid ""
-"how-to guides and reference serve the *application* of skill (the user's "
-"**work**)"
-msgstr ""
-
-#: ../../source/start-here.rst:124
-msgid ""
-"But a map doesn't tell you what to *do* - it's reference. To guide your "
+"But a map doesn't tell you what to *do* - it's reference. To guide *your* "
 "action you need a different sort of tool, in this case, a kind of Diátaxis "
 "compass."
-msgstr ""
+msgstr "然而，地图并不会告诉你该 *做* 什么，它属于参考。若要指引你如何行动，则需要另一类工具，在这里，便是 Diátaxis 指南针。"
 
-#: ../../source/start-here.rst:128
+#: ../../source/start-here.rst:127
 msgid ":ref:`The compass in more detail <compass>`"
-msgstr ""
+msgstr ":ref:`指南针的更多细节<compass>`"
 
-#: ../../source/start-here.rst:130
+#: ../../source/start-here.rst:129
 msgid "The compass is useful in two different ways."
-msgstr ""
+msgstr "指南针有两种不同的用途。"
 
-#: ../../source/start-here.rst:132
+#: ../../source/start-here.rst:131
 msgid ""
 "When creating documentation, it helps clarify your own intentions, and helps"
 " make sure you're actually doing what you think you're doing."
-msgstr ""
+msgstr "在创建文档时，它有助于厘清你自己的意图，并确保你的实际做法与初衷相符"
 
-#: ../../source/start-here.rst:134
+#: ../../source/start-here.rst:133
 msgid ""
 "When looking at documentation, it helps understand what's going on in it, "
 "and makes problems stand out."
-msgstr ""
+msgstr "而在检视已有文档时，它能帮你看清文档里正在发生什么，让问题无所遁形。"
 
-#: ../../source/start-here.rst:136
+#: ../../source/start-here.rst:135
 msgid ""
 "The compass is not nearly as eye-catching as the map, but when you're at "
 "work puzzling over a documentation problem it's what will help you move "
 "forward."
-msgstr ""
+msgstr "与地图相比，指南针则远没有那么引人注目。然而，当你在工作中为某个文档问题绞尽脑汁时，真正能帮你走出困境、向前推进的，正是它无疑。"
 
-#: ../../source/start-here.rst:144
+#: ../../source/snippets/compass.rst:7
 msgid "If the content..."
-msgstr ""
+msgstr "如果这个内容……"
+
+#: ../../source/snippets/compass.rst:8
+msgid "...and serves the user's..."
+msgstr "……并服务于用户的……"
+
+#: ../../source/snippets/compass.rst:9
+msgid "...then it must belong to..."
+msgstr "那么它一定属于……"
+
+#: ../../source/snippets/compass.rst:10 ../../source/snippets/compass.rst:13
+msgid "directs action"
+msgstr "指导行动"
+
+#: ../../source/snippets/compass.rst:11 ../../source/snippets/compass.rst:20
+msgid "development of skill"
+msgstr "技能开发"
+
+#: ../../source/snippets/compass.rst:12
+msgid "a tutorial"
+msgstr "教程"
+
+#: ../../source/snippets/compass.rst:14 ../../source/snippets/compass.rst:17
+msgid "application of skill"
+msgstr "技能运用"
+
+#: ../../source/snippets/compass.rst:15
+msgid "a how-to guide"
+msgstr "操作指南"
+
+#: ../../source/snippets/compass.rst:16 ../../source/snippets/compass.rst:19
+msgid "describes what is"
+msgstr "陈述事实"
+
+#: ../../source/snippets/compass.rst:18
+msgid "reference"
+msgstr "参考"
+
+#: ../../source/snippets/compass.rst:21
+msgid "explanation"
+msgstr "解释"
+
+#: ../../source/start-here.rst:143
+msgid "Working"
+msgstr "动手实践"
 
 #: ../../source/start-here.rst:145
-msgid "...and serves the user's..."
-msgstr ""
-
-#: ../../source/start-here.rst:146
-msgid "...then it must belong to..."
-msgstr ""
-
-#: ../../source/start-here.rst:147 ../../source/start-here.rst:150
-msgid "informs action"
-msgstr ""
-
-#: ../../source/start-here.rst:148 ../../source/start-here.rst:157
-msgid "acquisition of skill"
-msgstr ""
+msgid "There is a very simple workflow for Diátaxis."
+msgstr "Diátaxis 有一个非常简单的工作流程。"
 
 #: ../../source/start-here.rst:149
-msgid "a tutorial"
-msgstr ""
-
-#: ../../source/start-here.rst:151 ../../source/start-here.rst:154
-msgid "application of skill"
-msgstr ""
-
-#: ../../source/start-here.rst:152
-msgid "a how-to guide"
-msgstr ""
-
-#: ../../source/start-here.rst:153 ../../source/start-here.rst:156
-msgid "informs cognition"
-msgstr ""
-
-#: ../../source/start-here.rst:155
-msgid "reference"
-msgstr ""
-
-#: ../../source/start-here.rst:158
-msgid "explanation"
-msgstr ""
-
-#: ../../source/start-here.rst:165
-msgid "Working"
-msgstr ""
-
-#: ../../source/start-here.rst:167
-msgid "There is a very simple workflow for Diátaxis."
-msgstr ""
-
-#: ../../source/start-here.rst:171
 msgid ":ref:`how-to-use-diataxis`"
-msgstr ""
+msgstr ":ref:`how-to-use-diataxis`"
 
-#: ../../source/start-here.rst:173
+#: ../../source/start-here.rst:151
 msgid ""
 "Consider what you see in the documentation, in front of you right now (which"
 " might be literally nothing, if you haven't started yet)."
-msgstr ""
+msgstr "不妨想一想，你眼前这份文档中呈现的是什么（如果你尚未开始，那里也许空无一字）。"
 
-#: ../../source/start-here.rst:175
+#: ../../source/start-here.rst:153
 msgid "Ask: *is there any way in which it could be improved?*"
-msgstr ""
+msgstr "试问：*它是否还有任何可以改进的余地？*"
 
-#: ../../source/start-here.rst:177
+#: ../../source/start-here.rst:155
 msgid ""
 "Decide on *one* thing you could do to it right now, however small, that "
 "would improve it."
-msgstr ""
+msgstr "现在就选定 *一项* 你能对它采取的行动，只要能带来改进，无论它多么微小。"
 
-#: ../../source/start-here.rst:179
+#: ../../source/start-here.rst:157
 msgid "Do that thing."
-msgstr ""
+msgstr "付诸行动。"
 
-#: ../../source/start-here.rst:181
+#: ../../source/start-here.rst:159
 msgid "And then repeat."
-msgstr ""
+msgstr "然后，再来一遍。"
 
-#: ../../source/start-here.rst:183
+#: ../../source/start-here.rst:161
 msgid "That's it."
-msgstr ""
+msgstr "仅此而已。"
 
-#: ../../source/start-here.rst:189
+#: ../../source/start-here.rst:167
 msgid "Do what you like"
-msgstr ""
+msgstr "随你怎么用"
 
-#: ../../source/start-here.rst:191
+#: ../../source/start-here.rst:169
 msgid ""
 "You can do what you like with Diátaxis. You don't have to believe in it and "
 "there is no exam. It is a wholly pragmatic approach. I think it's *true*, "
@@ -419,35 +485,41 @@ msgid ""
 "documentation. If you find one idea or insight in it that seems to be "
 "worthwhile, help yourself to that."
 msgstr ""
+"你可以按自己的喜好使用 "
+"Diátaxis，不必通盘接受它，也没有任何考试。它完全是一种务实的方法，我认为它所言不虚，但真正重要的是，它确实能帮助人们写出更好的文档。如果你从中发现某个值得借鉴的想法或洞见，尽可取用。"
 
-#: ../../source/start-here.rst:193
+#: ../../source/start-here.rst:171
 msgid ""
 "There is an extensively elaborated theory around Diátaxis, but you don't "
 "need to subscribe to it, or even read about it. Diátaxis doesn't require a "
 "commitment to pursue it to a final end."
-msgstr ""
+msgstr "围绕着 Diátaxis 有一套阐述得极为详尽的理论，但你不必认同它，甚至不必去读它。Diátaxis 从不要求谁承诺一路走到终点。"
 
-#: ../../source/start-here.rst:195
+#: ../../source/start-here.rst:173
 msgid ""
 "You can do just one thing, right now, and even if you do nothing else ever "
 "after, you will at least have made that one improvement. (In practice what "
 "you will find is that each thing you do will give you a clue as to the next "
 "thing to do - you only need to keep doing them.)"
 msgstr ""
+"你现在只需做一件事，哪怕此后不再做任何别的事，你至少已经实现了那一点改进（实际上你会发现，你所做的每一件事都会为下一件事提供线索 —— "
+"你只需持之以恒）。"
 
-#: ../../source/start-here.rst:199
+#: ../../source/start-here.rst:177
 msgid "Get started"
-msgstr ""
+msgstr "起步"
 
-#: ../../source/start-here.rst:201
+#: ../../source/start-here.rst:179
 msgid ""
 "At this point, you have read everything you need to get started with "
 "Diátaxis."
-msgstr ""
+msgstr "读到这里，你已经掌握了开始上手 Diátaxis 所需的一切知识。"
 
-#: ../../source/start-here.rst:203
+#: ../../source/start-here.rst:181
 msgid ""
 "You can read more if you want, and eventually you probably should, but *you "
 "will get the most value from the guidance in this website when you turn to "
 "it with a problem or a question*. That's when it comes alive."
 msgstr ""
+"如果你愿意，可以继续读下去，你多半确实也会如此。但 *只有当你带着一个具体的问题或疑问来查阅本网站时，其中的指引才能发挥最大的价值* —— "
+"也正是在那个时候，这些指引才真正鲜活起来。"

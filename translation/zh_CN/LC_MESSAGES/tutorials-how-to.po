@@ -3,13 +3,18 @@
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# yms, 2026
+# Yufei Li <yufeiminds@gmail.com>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-09 13:55+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,43 +22,86 @@ msgstr ""
 "Language: zh-Hans\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: 7744c1cc53f742de929d1e555c9e2549
+#: ../../source/tutorials-how-to.rst:4
 msgid "The difference between a tutorial and how-to guide"
-msgstr ""
+msgstr "教程与操作指南的区别"
 
-#: d55c47cd75b341c0b0e3e897338fc37c
+#: ../../source/tutorials-how-to.rst:6
 msgid ""
 "In Diátaxis, tutorials and how-to guides are strongly distinguished. It’s a "
 "distinction that’s often not made; in fact the single most common conflation"
 " made in software product documentation is that between the *tutorial* and "
 "the *how-to guide*."
 msgstr ""
+"Diátaxis 对 *教程* 和 *操作指南* "
+"作出了严格的区分。然而，这种区分在实践中往往被忽略；事实上，软件产品文档中最常见的混淆，恰恰发生在这两者之间。"
 
-#: e1d9db4dd6e343d68d301ed4d4a5cadc
+#: ../../source/tutorials-how-to.rst:10
 msgid ""
-"So: what *is* the difference between tutorials and how to-guides? Why does "
+"So: what *is* the difference between tutorials and how-to guides? Why does "
 "it matter? And why do they get confused?"
-msgstr ""
+msgstr "那么，教程与操作指南之间的区别 *究竟是什么*？这个区别为什么重要？它们又为什么会被混为一谈？"
 
-#: 40ddb1f85c5443aa8a5464e06e588aed
+#: ../../source/tutorials-how-to.rst:12
 msgid ""
 "These are all good questions. Let’s start with the last one. *If the "
 "distinction is really so important, why isn’t it more obvious?*"
-msgstr ""
+msgstr "这些都是好问题。让我们从最后一个问题开始。*如果这一区分真的如此重要，那为什么它并不更显而易见呢？*"
 
-#: b02f7e22813349d996e661887324fcf3
+#: ../../source/tutorials-how-to.rst:15
+msgid "Tutorials and how-to guides"
+msgstr "教程和操作指南"
+
+#: ../../source/tutorials-how-to.rst:15
+msgid ""
+"Tutorials and how-to guides both direct action. Tutorials serve the "
+"development of skill, but how-to guides serve the application of skill. They"
+" are learning-oriented and goal-oriented respectively."
+msgstr "教程和操作指南都指导行动。教程服务于技能的开发，操作指南服务于技能的运用。前者以学习为导向，后者以目标为导向。"
+
+#: ../../source/tutorials-how-to.rst:15
+msgid "Tutorials"
+msgstr "教程"
+
+#: ../../source/tutorials-how-to.rst:16
+msgid "How-to guides"
+msgstr "操作指南"
+
+#: ../../source/tutorials-how-to.rst:18
+msgid "Learning-oriented"
+msgstr "以学习为导向"
+
+#: ../../source/tutorials-how-to.rst:19
+msgid "Goal-oriented"
+msgstr "以目标为导向"
+
+#: ../../source/tutorials-how-to.rst:21
+msgid "Directs action"
+msgstr "指导行动"
+
+#: ../../source/tutorials-how-to.rst:22
+msgid "Serves development of skill"
+msgstr "服务于技能开发"
+
+#: ../../source/tutorials-how-to.rst:23
+msgid "Serves application of skill"
+msgstr "服务于技能运用"
+
+#: ../../source/tutorials-how-to.rst:31
 msgid "What they have in common"
-msgstr ""
+msgstr "它们的共同之处"
 
-#: 30fc1738af0f43cb9f2400786a487880
+#: ../../source/tutorials-how-to.rst:33
 msgid ""
 "In important respects, tutorials and how-to guides are indeed similar. They "
 "are both practical guides: they contain directions for the user to follow. "
 "They’re not there to explain or convey information. They exist to guide the "
 "user in what to *do* rather than what there is *to know or understand*."
 msgstr ""
+"从某些重要方面来看，教程与操作指南确实具有相似性。两者都是实践性的指引：包含供用户遵循的操作步骤，目的不在于解释或传达信息，在于引导用户去 "
+"*行动*，而非 *去知晓或理解* 什么。"
 
-#: 29d29825a44f4aac871e827fa0150db3
+#: ../../source/tutorials-how-to.rst:37
 msgid ""
 "They both set out steps for the reader to follow, and they both promise that"
 " if the reader follows those steps, they’ll arrive at a successful "
@@ -62,31 +110,32 @@ msgid ""
 " sequences of actions. You can’t expect success unless you perform the "
 "actions in the right order."
 msgstr ""
+"两者都为读者列出要遵循的步骤，并且都承诺：只要读者遵循这些步骤，就能抵达成功的终点。除非用户正亲手操作系统、随时准备动手做事，否则这两类文档都没有多大意义。它们都描述了有序的行动序列；不按正确的顺序执行，就别指望成功。"
 
-#: 532cf96268be43eb977562dfe0756928
+#: ../../source/tutorials-how-to.rst:42
 msgid ""
 "They are closely related, and like many close relations, can be mistaken for"
 " one another at first glance."
-msgstr ""
+msgstr "它们密切相关，正如许多关系密切的事物一样，乍一看可能会彼此混淆。"
 
-#: dca6ec2ac3264348a32c2a34fc57f72b
+#: ../../source/tutorials-how-to.rst:46
 msgid "What matters is what the user needs"
-msgstr ""
+msgstr "用户的需求才是关键"
 
-#: 699d833c1ecf43709389078384d7ff62
+#: ../../source/tutorials-how-to.rst:48
 msgid ""
 "Diátaxis insists that what matters in documentation is the needs of the "
 "user, and it's by paying attention to this that we can correctly distinguish"
 " between tutorials and how-to guides."
-msgstr ""
+msgstr "Diátaxis 的主张是：文档中用户的需求才是关键。唯有立足于这一关注点，我们才能对教程与操作指南作出准确的区分。"
 
-#: 314bd0875bbe48d6b3dd0569218cc257
+#: ../../source/tutorials-how-to.rst:51
 msgid ""
 "Sometimes the user is **at study**, and sometimes the user is **at work**. "
 "Documentation has to serve both those needs."
-msgstr ""
+msgstr "有时用户处于 **学习** 之中，有时处于 **工作** 之中。文档必须兼顾这两方面的需求。"
 
-#: 2a84edbd89e6460e8e41b3e0b443d9c9
+#: ../../source/tutorials-how-to.rst:53
 msgid ""
 "A tutorial serves the needs of the user who is at study. Its obligation is "
 "*to provide a successful learning experience*. A how-to guide serves the "
@@ -96,31 +145,36 @@ msgid ""
 "matters: tutorials are **learning-oriented**, and how-to guides are **task-"
 "oriented**."
 msgstr ""
+"教程面向学习状态的用户，其职责在于 *提供一次成功的学习体验*。操作指南面向工作状态的用户，其职责在于 "
+"*帮助用户完成一项任务*。这两种需求与职责截然不同 —— 正因如此，教程与操作指南的区分才显得至关重要：教程是 **以学习为导向的**，而操作指南是 "
+"**以任务为导向的**。"
 
-#: 7d8d10eecb17456a9f86d5372223a358
+#: ../../source/tutorials-how-to.rst:59
 msgid "At study and at work"
-msgstr ""
+msgstr "学习与工作"
 
-#: 343aa3371cde4ecc9be42450de1f155e
+#: ../../source/tutorials-how-to.rst:61
 msgid ""
 "We can consider this from the perspective of an actual example. Let’s say "
 "you’re in medicine: a doctor, someone who needs to acquire and apply the "
 "practical, clinical skills of their craft."
-msgstr ""
+msgstr "我们可以借一个实际例子来思考这一点。假设你身处医学领域：你是一名医生，一个需要习得并运用本专业实用临床技能的人。"
 
-#: 0502961d01aa4bf394aa56c8def91758
+#: ../../source/tutorials-how-to.rst:64
 msgid ""
 "As a doctor, sometimes you will be in work situations, *applying your "
-"skills*, and sometimes you will be in study situations, *acquiring skills* "
+"skills*, and sometimes you will be in study situations, *developing skills* "
 "(all good doctors, even those with long careers behind them, continue to "
 "study to improve their skills)."
 msgstr ""
+"身为医生，你有时处于工作场景之中，*运用自己的技能*；有时则处于学习场景之中，*开发新的技能*\\ "
+"（任何优秀的医生，即便已有多年从医经验，也会不断学习以求精进）。"
 
-#: 9689594d8dbe49e69a7ea88b7024019f
+#: ../../source/tutorials-how-to.rst:68
 msgid "At study"
-msgstr ""
+msgstr "在学习中"
 
-#: c8bea69d5d8244e5b10fb8735e0fc487
+#: ../../source/tutorials-how-to.rst:70
 msgid ""
 "Early on in your training, you’ll learn how to suture a wound. You’ll start "
 "in the lab with your fellow students, at benches with small skin pads in "
@@ -131,8 +185,9 @@ msgid ""
 "gloves, scalpel, needle, thread and so on - and step-by-step you’ll be shown"
 " what to do, and what will happen when you do it."
 msgstr ""
+"在培训初期，你会学习如何缝合伤口。你会在实验室里和同学一起开始，面前的实验台上放着小小的皮肤垫（皮肤垫是多层合成材料块，模拟表皮、脂肪及其他组织，其硬度和质地与人体组织接近，切割和缝合时的反应也大致相仿），所需工具也一应俱全：手套、手术刀、缝合针、缝线等，并且会一步步地看到操作步骤，以及每一步所对应的结果。"
 
-#: 65038b7d655444f18346cdf265dd479d
+#: ../../source/tutorials-how-to.rst:76
 msgid ""
 "And then it’s your turn. You will pick up the scalpel and tentatively draw "
 "it across the top of the pad, and make an ineffectual incision into the top "
@@ -141,15 +196,16 @@ msgid ""
 "dismayed at their own attempt, a ragged cut of wildly uneven depths that "
 "looks like something from a knife-fight."
 msgstr ""
+"接着便轮到你了。你拿起手术刀，试探性地在皮肤垫表面划过，只在上层留下一道有气无力的切口（或许会有助教打趣你：这可怜的垫子到底做了什么，竟要受你这么一道难看的划痕）。身旁的同学看着自己的练习成果也面露沮丧，一道深浅不均、粗糙参差的切口，看上去像是经历了一场刀光剑影。"
 
-#: 6687d1988d3f442d969d62264755333a
+#: ../../source/tutorials-how-to.rst:81
 msgid ""
 "After a few attempts, with feedback and correction from the tutor, you’ll "
 "have made a more or less clean cut that mostly goes through the fat layer "
 "without cutting into the muscle beneath. Triumph!"
-msgstr ""
+msgstr "经过若干次尝试，再加上导师的反馈与纠正，你终于能切出一道较为干净的切口。它基本穿过了脂肪层，却未触及下方的肌肉。大功告成！"
 
-#: 5ee932b40d0a44f6b756ac2246f3eadd
+#: ../../source/tutorials-how-to.rst:88
 msgid ""
 "But now you’re being asked to stitch it back up again! You’ll watch the "
 "tutor demonstrate deftly and precisely, closing the wound in the pad with a "
@@ -158,8 +214,9 @@ msgid ""
 "put them down in the wrong places. You will drop the needle. The thread will"
 " fall out. You will be told off for failing to maintain sterility."
 msgstr ""
+"然而，现在却轮到你将它重新缝合起来！你会先观看导师的演示，他的手法精准而熟练，几针整齐均匀的缝线便将皮肤垫上的伤口闭合。而你呢，却手忙脚乱地对付起针线来：拿错手，拿反方向，放在不该放的地方；掉落缝合针，缝线也会滑脱；还会因为未能保持无菌操作而被训斥。"
 
-#: c3d18b1c9c2a4ec9b31ba108289dcb07
+#: ../../source/tutorials-how-to.rst:93
 msgid ""
 "Eventually, you’ll actually get to stitch the wound. You will puncture the "
 "skin in the wrong places and tear the edges of the cut. Your final result "
@@ -167,34 +224,36 @@ msgid ""
 "stitches. The teaching assistants will have some critical things to say even"
 " about parts of it that you thought you’d got right."
 msgstr ""
+"最终，你总算获得了缝合伤口的实践机会。你会在不该进针的地方穿针，把切口边缘撕裂开来。最后的成果可谓惨不忍睹，皮肤拉伸起皱，缝线粗糙而凌乱。就连你自认为做得不错的部分，助教们也能挑出不少毛病。"
 
-#: 52e12c64e479438c97366f4a10077a64
+#: ../../source/tutorials-how-to.rst:97
 msgid ""
 "But, *you will have stitched your first wound*. And you will come back to "
 "this lesson again and again, and bit by bit your fumbling will turn into "
 "confident practice. You will have acquired basic competence. You will have "
 "**learned by doing**."
-msgstr ""
+msgstr "然而，**你已然缝合了第一道伤口**。你将反复重温这一课，渐渐地，当初的笨拙摸索会逐渐化为自信的操作。你将打下基本功，**在做中学**。"
 
-#: b2d45edcf36044219e09f00b3a7c6653
+#: ../../source/tutorials-how-to.rst:101
 msgid ""
 "This is a tutorial. It’s a *lesson*, safely in the hands of an instructor, a"
 " teacher who looks after the interests of a pupil."
-msgstr ""
+msgstr "这就是教程。他是一堂课，由指导者稳妥地把控。这位指导者就是一位老师，关心着学生的利益。"
 
-#: 54a75c8855a0497382c8ff048f72b464
+#: ../../source/tutorials-how-to.rst:105
 msgid "At work"
-msgstr ""
+msgstr "在工作中"
 
-#: 76d49edd8a3e43779307dea7301ee07e
+#: ../../source/tutorials-how-to.rst:107
 msgid ""
 "Now, let’s think about the doctor at work. As a doctor at work, you are "
 "already competent. You have learned and refined clinical skills such as "
 "suturing, as well as many others, and you’re able to put them together on a "
 "daily basis to apply them to medical situations in the real world."
 msgstr ""
+"现在，让我们试想一下工作中的医生。作为一位已然胜任的执业者，你已经掌握并精进了包括缝合在内的诸多临床技能，并且能够每天将它们融会贯通，运用于真实世界中的医疗情境。"
 
-#: 917bf822748d416e808d2cd7bc6a5dc6
+#: ../../source/tutorials-how-to.rst:111
 msgid ""
 "Consider a standard appendectomy. A clinical manual will list the equipment "
 "and personnel required in the theatre. It will show how to station the "
@@ -202,8 +261,9 @@ msgid ""
 "monitors. It will proceed step-by-step through the actions the team will "
 "need to follow, ending with the formal handover to the post-operative team."
 msgstr ""
+"以一个标准的阑尾切除术为例。临床手册将会列出手术室所需的设备与人员，它会说明如何安排团队成员的位置，以及如何布置所需器械、支架和监护仪。随后，它会按照团队需要遵循的操作步骤逐一展开，并以向术后团队正式交接作为结束。"
 
-#: 82fe371b16f743f5993598b8ffb87524
+#: ../../source/tutorials-how-to.rst:120
 msgid ""
 "The manual will show what incisions need to be made where, but they will "
 "depend on whether you’re performing an open or a laparoscopic procedure, "
@@ -212,16 +272,18 @@ msgid ""
 "juvenile patient, or when converting to an open appendectomy mid-procedure. "
 "Many of the steps will be of the form *if this, then that*."
 msgstr ""
+"手册中会说明应在何处切开、采用何种切口，但具体方案取决于手术方式是开放还是腹腔镜，是否有术前影像可供参考，以及其他诸多因素。手册还会列出针对婴幼儿患者的特殊步骤或检查项目，以及术中转为开放阑尾切除术时的对应处理流程。不少步骤都以“如果……那么……”的条件形式出现。"
 
-#: 0bbd58e7136045b7941c71d03ef5ae00
+#: ../../source/tutorials-how-to.rst:125
 msgid ""
 "Having a manual helps ensure that all the steps are done in the right order "
 "and none are omitted. As a team, you’ll check through details of a procedure"
 " to remind yourselves of key steps; sometimes you'll refer to it during the "
 "procedure itself."
 msgstr ""
+"备有一份手册，有助于确保所有步骤依序执行，无一疏漏。作为一个团队，术前将逐一核查手术细节，以提醒自己关键步骤；有时在手术进行中也会即时查阅。"
 
-#: 6209bb1ba6884f01bd94bdc3a400abaa
+#: ../../source/tutorials-how-to.rst:129
 msgid ""
 "Even for routine surgical operations, clinical manuals contain lists of "
 "steps and checks. These manuals are how-to guides. They are not there to "
@@ -229,138 +291,145 @@ msgid ""
 "They are there to guide you safely in your clinical practice to accomplish a"
 " particular task - **they serve your work**."
 msgstr ""
+"即使是常规外科手术，临床手册也包含步骤和检查清单，这些手册正是操作指南。它们的用途不是教你，因为你已然掌握了相应的技能，对这些流程也早已谙熟于心。它们的作用是在临床实践中，引导你安全地完成特定任务"
+" —— **它们为你的工作服务**。"
 
-#: 4989414987cf474ca179439b2f801b48
+#: ../../source/tutorials-how-to.rst:135
 msgid "Understanding the distinction"
-msgstr ""
+msgstr "理解这一区别"
 
-#: 2bebeb351e7e45cf95c53a9125d5aff8
+#: ../../source/tutorials-how-to.rst:137
 msgid ""
 "The distinction between a lesson in medical school and a clinical manual is "
 "the distinction between a tutorial and a how-to guide."
-msgstr ""
+msgstr "医学院的一堂课与一本临床手册之间的区别，正如教程与操作指南之间的区别一样。"
 
-#: 520eb787cbad427fb9c273975bcb350f
+#: ../../source/tutorials-how-to.rst:149
 msgid ""
 "A tutorial’s purpose is **to help the pupil acquire basic competence**."
-msgstr ""
+msgstr "教程的目的是 **帮助学员习得基本能力**。"
 
-#: eba85b4644664c00822d3e29d04009a7
+#: ../../source/tutorials-how-to.rst:153
 msgid ""
 "A how-to guide’s purpose is **to help the already-competent user perform a "
 "particular task correctly**."
-msgstr ""
+msgstr "操作指南的目的是 **帮助已然具备能力的用户，正确完成某一特定任务**。"
 
-#: e21202da2e7749f496ff941703e65399
+#: ../../source/tutorials-how-to.rst:158
 msgid ""
 "A tutorial **provides a learning experience**. People learn skills through "
 "practical, hands-on experience. What matters in a tutorial is what the "
 "learner *does*, and what they experience while doing it."
 msgstr ""
+"教程 **提供一种学习体验**。技能的习得依赖于实践性的亲身操作。在教程中，重要的是学习者 *做* 了什么，以及他们在做的过程中获得了怎样的体验。"
 
-#: 9285e60009814225a24b52d778c6ad9d
+#: ../../source/tutorials-how-to.rst:163
 msgid "A how-to guide **directs the user’s work**."
-msgstr ""
+msgstr "操作指南 **指导用户的工作**。"
 
-#: e561fd9bdca94b0aaa98d5ba8e475b6f
+#: ../../source/tutorials-how-to.rst:167
 msgid ""
 "The tutorial follows a **carefully-managed path**, starting at a given point"
 " and working to a conclusion. Along that path, the learner must have the "
 "*encounters* that the lesson requires."
-msgstr ""
+msgstr "教程遵循一条 **精心设计的路径**，从既定起点出发，导向一个结论。在这条路径上，学习者必须获得课程所要求的那些 *学习经历*。"
 
-#: 21e67af39ebd49e7aa1b24952fdf3384
+#: ../../source/tutorials-how-to.rst:173
 msgid ""
 "The how-to guide aims for a successful *result*, and guides the user along "
 "the safest, surest way to the goal, but **the path can’t be managed**: it’s "
 "the real world, and anything could appear to disrupt the journey."
 msgstr ""
+"而操作指南旨在达成一个成功的 *结果*，引导用户沿着最安全、最可靠的路径抵达目标。但 "
+"**这条路径无法被预先规划**：因为现实世界变幻莫测，任何意外都可能扰乱这一进程。"
 
-#: bca2037e51454292b378521cbb8d2b03
+#: ../../source/tutorials-how-to.rst:179
 msgid ""
 "A tutorial **familiarises the learner** with the work: with the tools, the "
 "language, the processes and the way that what they’re working with behaves "
 "and responds, and so on. Its job is to introduce them, manufacturing a "
 "structured, repeatable encounter with them."
 msgstr ""
+"教程的作用在于 "
+"**让学习者熟悉工作**：包括所用工具、术语、流程，以及它们的行为与响应方式等。它的职责是将这些内容引荐给学习者，人为营造一种结构化的、可重复的接触体验。"
 
-#: 6b824546de064f519ccf96d3b8aa3c07
+#: ../../source/tutorials-how-to.rst:185
 msgid "The how-to guide can and should **assume familiarity** with them all."
-msgstr ""
+msgstr "操作指南可以且应当 **假定用户已熟悉** 所有这些内容。"
 
-#: f860f91320134701b2d84bd238805e34
+#: ../../source/tutorials-how-to.rst:189
 msgid ""
 "The tutorial takes place in a **contrived setting**, a learning environment "
 "where as much as possible is set out in advance to ensure a successful "
 "experience."
-msgstr ""
+msgstr "教程在一个 **人为设定** 的环境中进行 —— 在这个学习环境中，事先已尽可能安排妥当，以确保学习者能够获得成功的体验。"
 
-#: fcbf237f63354a46bd80993dcdf20aff
+#: ../../source/tutorials-how-to.rst:194
 msgid ""
 "A how-to guide applies to the **real world**, where you have to deal with "
 "what it throws at you."
-msgstr ""
+msgstr "操作指南则适用于 **真实世界** —— 在那里，你不得不应对它所抛来的一切。"
 
-#: 071fe1fbfb934c8aa87add6da8fe759d
+#: ../../source/tutorials-how-to.rst:199
 msgid "The tutorial **eliminates the unexpected**."
-msgstr ""
+msgstr "教程 **排除一切意外因素**。"
 
-#: e6b523dc58b647119042293ba1b1cd2a
+#: ../../source/tutorials-how-to.rst:203
 msgid ""
 "The how-to guide must **prepare for the unexpected**, alerting the user to "
 "its possibility and providing guidance on how to deal with it."
-msgstr ""
+msgstr "操作指南必须 **为意外情况做好准备**，既要提醒用户意外可能发生，也要就如何应对提供明确的指引。"
 
-#: ebbf49ace96340faaf6d288db0c1b8d8
+#: ../../source/tutorials-how-to.rst:208
 msgid ""
 "A tutorial’s path follows a single line. **It doesn’t offer choices or "
 "alternatives**."
-msgstr ""
+msgstr "教程沿着一条单一的路径展开，**它既不提供选项，也不提供替代方案**。"
 
-#: 5d6dd5c8492341688cd0defcf4025ee3
+#: ../../source/tutorials-how-to.rst:212
 msgid ""
 "A **how-to guide will typically fork and branch**, describing different "
 "routes to the same destination: *If this, then that. In the case of ..., an "
 "alternative approach is to…*"
-msgstr ""
+msgstr "**操作指南通常会出现分叉和分支**，描述通往同一目标的不同路径：*如果是这种情况，则那样处理；在……的情形下，可采用替代做法 ……*"
 
-#: 9a78f15d26984dd2a0ef0c2bc4a0e70b
+#: ../../source/tutorials-how-to.rst:218
 msgid ""
 "A tutorial **must be safe**. No harm should come to the learner; it must "
 "always be possible to go back to the beginning and start again."
-msgstr ""
+msgstr "教程 **必须确保安全性**。学习者不应受到任何伤害；并且始终能够退回起点，重新来过。"
 
-#: d42df34b4cf84d57bde6b68d12eeef02
+#: ../../source/tutorials-how-to.rst:223
 msgid ""
 "A how-to guide **cannot promise safety**; often there’s only one chance to "
 "get it right."
-msgstr ""
+msgstr "操作指南 **无法承诺安全性**；往往只有一次成功完成操作的机会。"
 
-#: 2e3c3a6df9d44c6693be4a47c6143b5c
+#: ../../source/tutorials-how-to.rst:227
 msgid ""
 "In a tutorial, **responsibility lies with the teacher**. If the learner gets"
 " into trouble, that's the teacher's problem to put right."
-msgstr ""
+msgstr "在教程中，**责任在老师的肩上**。学习者一旦遇到问题，那便需要老师来加以补救。"
 
-#: 311b60eba5f145698c6559e5622570f7
+#: ../../source/tutorials-how-to.rst:232
 msgid ""
 "In a how-to guide, **the user has responsibility** for getting themselves in"
 " and out of trouble."
-msgstr ""
+msgstr "而操作指南中，**责任在于用户自身**，无论是陷入问题还是解决问题，都需自己设法处理。"
 
-#: 6dff502c5d57467c8fde4a4fac17d309
+#: ../../source/tutorials-how-to.rst:236
 msgid ""
 "The learner **may not even have sufficient competence to ask the questions**"
 " that a tutorial answers."
-msgstr ""
+msgstr "学习者 **甚至可能不具备足够的能力**，来提出那些需要教程解答的问题。"
 
-#: f00a80de0f004d978be1a34a474cc101
+#: ../../source/tutorials-how-to.rst:240
 msgid ""
 "A how-to guide can assume that **the user is asking the right questions in "
 "the first place**."
-msgstr ""
+msgstr "操作指南会假设 **用户一开始就提出了正确的问题**。"
 
-#: 606d37f4d507483eafad20696ce2db46
+#: ../../source/tutorials-how-to.rst:245
 msgid ""
 "The tutorial is **explicit about basic things** - where to do things, where "
 "to put them, how to manipulate objects. It addresses the embodied experience"
@@ -368,64 +437,67 @@ msgid ""
 " software tutorial, it could be where to type a command, or how long to wait"
 " for a response."
 msgstr ""
+"教程 **对基础事项做出明确说明** —— "
+"在哪里操作、放在哪里、如何操作对象。它涉及的是身体的体验：以我们的医学例子而言，即按压的力度、器械的握持方式；而在软件教程中，则可能是命令的输入位置，或等待响应的时间长短。"
 
-#: 7cd0ccee075945ee8bd4f556ffb0848c
+#: ../../source/tutorials-how-to.rst:251
 msgid ""
 "A how-to guide relies on this as **implicit knowledge** - even bodily "
 "knowledge."
-msgstr ""
+msgstr "操作指南则将它们视为一种 **隐性知识**，以至于早已化为身体记忆。"
 
-#: adf2221393eb401993cb2098b15fdcc1
+#: ../../source/tutorials-how-to.rst:255
 msgid ""
 "A tutorial is **concrete and particular** in its approach. It refers to the "
 "specific, known, defined tools, materials, processes and conditions that we "
 "have carefully set before the learner."
-msgstr ""
+msgstr "教程的方法讲究 **具体而明确**。它指向的是我们为学习者精心准备的那些具体的、已知的、明确的工具、材料、流程和条件。"
 
-#: 8ba5e8749d8842d69a07c1c1b9b4a774
+#: ../../source/tutorials-how-to.rst:260
 msgid ""
 "The how-to guide has to take a **general** approach: many of these things "
 "will be unknowable in advance, or different in each real-world case."
-msgstr ""
+msgstr "而操作指南则必须采取一种 **通用的** 方法：其中诸多事情事先难以预知，或因真实世界情况的不同而各有差异。"
 
-#: 9e75445613454f69800bdea4a7b42812
+#: ../../source/tutorials-how-to.rst:265
 msgid ""
 "The tutorial **teaches general skills and principles** that later could be "
 "applied to a multitude of cases."
-msgstr ""
+msgstr "教程 **传授的是通用的技能与原理**，日后可运用于多种不同的情形中。"
 
-#: 44ef882ce8514495af00097cb97aeeb6
+#: ../../source/tutorials-how-to.rst:270
 msgid ""
 "The user following a how-to guide is doing so in order to **complete a "
 "particular task**."
-msgstr ""
+msgstr "而用户查阅操作指南，则是为了 **完成某一特定任务**。"
 
-#: 8032250d64c24faf9c06a8cbdbfbdcf7
+#: ../../source/tutorials-how-to.rst:272
 msgid ""
 "None of these distinctions are arbitrary. They all emerge from the "
 "distinction between **study** and **work**, which we understand as a key "
 "distinction in making sense of what the user of documentation needs."
-msgstr ""
+msgstr "这些区分绝非随意而为。它们皆源于 **学习** 与 **工作** 之别，我们正是以此作为理解文档用户需求的关键区别所在。"
 
-#: 7687d053c9cf45b8b705d14440e5d997
+#: ../../source/tutorials-how-to.rst:278
 msgid "The basic and the advanced"
-msgstr ""
+msgstr "基础和进阶"
 
-#: 12c64441622a4073bb4de15c031c3700
+#: ../../source/tutorials-how-to.rst:280
 msgid ""
 "A common but understandable conflation is to see the difference between "
 "tutorials and how-to guides as being the difference between **the basic** "
 "and **the advanced**."
-msgstr ""
+msgstr "有一种混淆颇为常见，却也并非不可理解。那就是：把教程和操作指南之间的区分，视同于基础与进阶之间的区别。"
 
-#: 83d17099886d420484eb0745669aa3ab
+#: ../../source/tutorials-how-to.rst:283
 msgid ""
 "After all, tutorials are for learners, while how-to guides are for already-"
 "skilled practitioners. Tutorials must cover the basics, while how-to guides "
 "have to deal with complexities that learners should not have to face."
 msgstr ""
+"毕竟，教程面向的是学习者，而操作指南则服务于已然具备技能的从业者。教程必须覆盖基础内容，而操作指南则需应对各种复杂情形，那些本就是学习者无需面对的。"
 
-#: 34134457d6844f6998205f20b640e366
+#: ../../source/tutorials-how-to.rst:286
 msgid ""
 "However, there’s more to the story. Consider a clinical procedure manual: it"
 " could be a manual for a basic routine procedure, of very low complexity. It"
@@ -433,15 +505,17 @@ msgid ""
 "paperwork or disposal of particular materials. *How-to guides can, do and "
 "often should cover basic procedures.*"
 msgstr ""
+"然而，情况远不止如此。以一份临床操作手册为例：它可能针对的是一项基础性的常规操作，复杂程度极低；其中的步骤或许只是关于如何正确填写文书，或者处理特定材料之类的日常事务。*操作指南可以涵盖、实际也确实涵盖、并且往往应当涵盖基础性的操作*。"
 
-#: 0f240d515d584f9e9ddeaabd543b7550
+#: ../../source/tutorials-how-to.rst:290
 msgid ""
 "At the same time, even as a qualified doctor, you will find yourself back in"
 " training situations. Some of them may be very advanced and specialised, "
 "requiring a high level of skill and expertise already."
 msgstr ""
+"与此同时，即使你已是一名合格的医生，你依然会发现，自己也会重返培训之中，其中一些培训可能非常高级且专业化，已然要求具备高水平的技能和专业知识。"
 
-#: ce09d890058b46ab914df0971864a5f5
+#: ../../source/tutorials-how-to.rst:293
 msgid ""
 "Let’s say you’re an anaesthetist of many years’ experience, who attends a "
 "course: “Difficult neonatal intubations”. The practical part of the course "
@@ -450,27 +524,31 @@ msgid ""
 "your skills - just as it was when years earlier, you were learning to suture"
 " your first wound."
 msgstr ""
+"假设你是一位有着多年经验的麻醉师，参加了一门名为“困难新生儿插管”的课程。其中的实操环节本身便是一次学习体验。在指导者的安全指导下，你会进行特定的操作练习来开发你的技能，正如多年前你学习缝合第一道伤口时所经历的那样。"
 
-#: 57f960a92a284583b7fc7a6c4c3a4380
+#: ../../source/tutorials-how-to.rst:298
 msgid ""
 "The complexity is wholly different though, and so is the baseline of skills "
 "required even to participate in the learning experience. But, it’s of the "
 "same form, and serves the same kind of need, as that much earlier lesson."
 msgstr ""
+"然而，其中的复杂度已是天壤之别，参与这一学习体验所需的技能基准也截然不同。但就形式而言，它与多年前的那次学习并无二致，所满足的需求也如出一辙。"
 
-#: 8293fd2218ca41f491ee7ff56f21fda6
+#: ../../source/tutorials-how-to.rst:301
 msgid ""
 "It’s the same in software documentation: a tutorial can present something "
 "complex or advanced. And, a how-to guide can cover something that’s basic or"
 " well-known. The difference between the two lies in the need they serve: "
 "**the user’s study**, or **their work**."
 msgstr ""
+"软件文档亦是如此：教程可以呈现复杂或进阶的内容，而操作指南也可以涵盖基础或常规的内容。两者之间的根本区别，在于所服务的用户需求：是 "
+"**用户的学习**，还是 **用户的工作**。"
 
-#: 47cbe4c4663c45fa9474c2c163ebacfd
+#: ../../source/tutorials-how-to.rst:307
 msgid "Safety and success"
-msgstr ""
+msgstr "安全性与成功"
 
-#: e43197a90fd4430f9c11bf027b03c869
+#: ../../source/tutorials-how-to.rst:309
 msgid ""
 "Understanding these distinctions, and the reason for upholding them, is "
 "crucial to creating successful documentation. A clinical manual that "
@@ -478,27 +556,31 @@ msgid ""
 "time providing a guide to a real-world procedure would be a literally deadly"
 " document. It would kill people."
 msgstr ""
+"理解这些区分，以及坚持这些区分的理由，是写出成功文档的关键所在。一本将教育与实践混为一谈的临床手册，既想传道授业，又想指导现实世界的操作，势必将成为一份名副其实的致命文档，它会害死人的。"
 
-#: 75c06287307d4adfbaed6fe238f44843
+#: ../../source/tutorials-how-to.rst:313
 msgid ""
 "In disciplines such as software documentation, we get away with a great "
 "deal, because our conflations and mistakes rarely kill anyone. However, we "
 "can cause a great deal of low-level inconvenience and unhappiness to our "
 "users, and we add to it, every single time we publish a tutorial or how-to "
 "guide that doesn’t understand whether its purpose is to help the user in "
-"their study - the acquisition of skills - or in their work - the application"
+"their study - the development of skills - or in their work - the application"
 " of skills."
 msgstr ""
+"在软件文档这类领域中，我们能够侥幸过关，是因为我们的混淆与失误很少害死任何人。然而，我们却会给用户造成大量琐碎的不便与困扰，每当我们发布一篇教程或操作指南，而它自己都没弄清自身的目的，究竟是帮助用户学习"
+" —— 即技能的开发，还是工作 —— 即技能的运用之时，这种损害便加深一分。"
 
-#: a647a6af47ee4b9481d29c879e5d1711
+#: ../../source/tutorials-how-to.rst:318
 msgid ""
 "What’s more, we hurt ourselves too. Users don’t have to use our product. If "
 "our documentation doesn’t bring them to success - if it doesn’t meet the "
 "needs that they have at a particular stage in their cycle of interaction "
 "with our product - they will find something else that does, if they can."
 msgstr ""
+"更有甚者，我们也在伤害自己。用户并非必须使用我们的产品。如果我们的文档不能帮助他们走向成功，也就是说，如果它不能满足他们在与产品交互周期的特定阶段所具有的需求，他们便会去找其他能做到的产品，只要他们能找到的话。"
 
-#: d7cf2baf2d1f4661a19f7de1739c8b4a
+#: ../../source/tutorials-how-to.rst:322
 msgid ""
 "The conflation of tutorials and how-to guides is by no means the only one "
 "made between different kinds of documentation, but it's one of the easiest "
@@ -507,3 +589,4 @@ msgid ""
 "the sake of those users, and of our own product, getting the distinction "
 "right is a key to success."
 msgstr ""
+"教程和操作指南的混淆，虽不是文档类型间唯一的混淆，但却是最容易发生的一类，其危害尤甚。因为它可能阻碍那些我们希望转化为忠实用户的新手。为了这些用户，也为了我们自身的产品，正确把握这一区分，乃是成功的关键。"

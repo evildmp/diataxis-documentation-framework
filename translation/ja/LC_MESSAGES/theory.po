@@ -3,16 +3,19 @@
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
+# Translators:
+# daisuke osada (daiskeh) <dosada@gmail.com>, 2026
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Diátaxis \n"
+"Project-Id-Version:  Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-01 12:29+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"PO-Revision-Date: 2026-07-06 20:18+0000\n"
+"Last-Translator: daisuke osada (daiskeh) <dosada@gmail.com>, 2026\n"
 "Language: ja\n"
-"Language-Team: ja <LL@li.org>\n"
+"Language-Team: Japanese "
+"(https://app.transifex.com/danieleprocida/teams/120528/ja/)\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -62,33 +65,32 @@ msgstr ""
 
 #: ../../source/theory.rst:23
 msgid "In this section"
-msgstr ""
+msgstr "In this section"
 
 #: ../../source/theory.rst:25
 msgid "These pages dig deeper into the thinking that underpins Diátaxis."
 msgstr ""
 
 #: ../../source/theory.rst:27
-msgid ":doc:`foundations` - *why* Diátaxis works"
-msgstr ""
-
-#: ../../source/theory.rst:28
 msgid ":doc:`map` - documentation in two dimensions"
 msgstr ""
 
-#: ../../source/theory.rst:29
+#: ../../source/theory.rst:28
 msgid ":doc:`quality`"
 msgstr ""
 
-#: ../../source/theory.rst:31
+#: ../../source/theory.rst:30
 msgid "Common problems explored:"
 msgstr ""
 
-#: ../../source/theory.rst:33
+#: ../../source/theory.rst:32
 msgid ":doc:`tutorials-how-to`"
 msgstr ""
 
-#: ../../source/theory.rst:34
+#: ../../source/theory.rst:33
 msgid ":doc:`reference-explanation`"
 msgstr ""
+
+#~ msgid ":doc:`foundations` - *why* Diátaxis works"
+#~ msgstr ""
 

@@ -12,6 +12,8 @@ from urllib.parse import urljoin, urlparse
 from docutils import nodes
 from docutils.parsers.rst import Directive, directives
 
+from sphinx.util.docutils import new_document
+
 __version__ = "0.1.0"
 
 
@@ -188,7 +190,7 @@ class NewsItemDirective(Directive):
             format="html",
         )
         open_aside = nodes.raw(
-            "", '<div class="news-item-aside">', format="html"
+            "", '<div class="sidebar-block">', format="html"
         )
         heading_html = (
             f'<h2>{safe_title}'
@@ -278,16 +280,11 @@ def render_fragment_html(app, body_nodes) -> str:
         return ""
 
     builder = app.builder
-    # Seed a fresh document with the writer's configured settings + reporter
-    # so the HTML translator has everything it expects.
-    src_doc = getattr(builder.docwriter, "document", None)
-    if src_doc is None:
-        # Should not happen for StandaloneHTMLBuilder at build-finished, but
-        # guard anyway: render nothing rather than crash.
-        return ""
-    document = nodes.document(src_doc.settings, src_doc.reporter)
-    document["source"] = src_doc.get("source", "")
-    document["title"] = src_doc.get("title", "")
+    # Seed a fresh document with the builder's configured settings + reporter
+    # so the HTML translator has everything it expects. Sphinx 9 removed
+    # ``builder.docwriter``; ``docsettings`` (created in ``prepare_writing``)
+    # is the settings object the builder itself uses in ``write_doc``.
+    document = new_document("<atom feed fragment>", builder.docsettings)
     # Attach the body nodes as children of the document so that
     # visit_document/depart_document fire and populate the fragment.
     document.extend(body_nodes)
@@ -406,7 +403,11 @@ def on_html_page_context(app, pagename, templatename, context, doctree):
 def on_build_finished(app, exception):
     if exception is not None:
         return
-    if app.builder.format != "html":
+    # The feed is an HTML artifact; only HTML builders expose the
+    # ``docwriter`` we render fragments with. Other builders (notably
+    # ``MessageCatalogBuilder`` from ``make gettext``) don't, and would
+    # raise ``'MessageCatalogBuilder' object has no attribute 'docwriter'``.
+    if getattr(app.builder, "format", None) != "html":
         return
     build_feed(app)
 

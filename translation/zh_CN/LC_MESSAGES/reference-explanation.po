@@ -3,13 +3,17 @@
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Yufei Li <yufeiminds@gmail.com>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-09 13:55+0200\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
+"Last-Translator: Yufei Li <yufeiminds@gmail.com>, 2026\n"
 "Language-Team: Chinese Simplified (https://app.transifex.com/danieleprocida/teams/120528/zh-Hans/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,84 +21,127 @@ msgstr ""
 "Language: zh-Hans\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: fa78790502084fb2883653353d462bdb
+#: ../../source/reference-explanation.rst:4
 msgid "The difference between reference and explanation"
-msgstr ""
+msgstr "参考与解释的区别"
 
-#: 31183f50a39f4b42b58054665d09dd77
+#: ../../source/reference-explanation.rst:6
 msgid ""
 "Explanation and reference both belong to the *theory* half of the Diátaxis "
 "map - they don't contain steps to guide the reader, they contain theoretical"
 " knowledge."
-msgstr ""
+msgstr "解释与参考都属于 Diátaxis 地图中偏 *理论* 的那一侧 —— 二者都不包含指引读者的步骤，而是承载理论知识。"
 
-#: f6149b7797a645b8bd528dee2a88e880
+#: ../../source/reference-explanation.rst:9
 msgid ""
 "The difference between them is - just as in the difference between tutorials"
-" and how-to guides - the difference between the *acquisition* of skill and "
+" and how-to guides - the difference between the *development* of skill and "
 "knowledge, and its *application*. In other words it's the distinction "
 "between *study* and *work*."
 msgstr ""
+"二者的区别，正如教程与操作指南之间的区别一样，亦是技能与知识的 *开发* 与 *运用* 之分。换言之，这便是 *学习* 与 *工作* 之间的区别。"
 
-#: ab0e3bba23d5424eb99e563172726ecd
+#: ../../source/reference-explanation.rst:13
+msgid "Reference and explanation"
+msgstr "参考和解释"
+
+#: ../../source/reference-explanation.rst:13
+msgid ""
+"Reference and explanation both describe what is. Reference serves the "
+"application of skill, but explanation serves the development of skill. They "
+"are information-oriented and understanding-oriented respectively."
+msgstr "参考与解释都陈述事实。参考服务于技能的运用，解释服务于技能的开发。前者以信息为导向，后者以理解为导向。"
+
+#: ../../source/reference-explanation.rst:13
+msgid "Reference"
+msgstr "参考"
+
+#: ../../source/reference-explanation.rst:14
+msgid "Explanation"
+msgstr "解释"
+
+#: ../../source/reference-explanation.rst:15
+msgid "Information-oriented"
+msgstr "以信息为导向"
+
+#: ../../source/reference-explanation.rst:16
+msgid "Understanding-oriented"
+msgstr "以理解为导向"
+
+#: ../../source/reference-explanation.rst:17
+msgid "Describes what is"
+msgstr "陈述事实"
+
+#: ../../source/reference-explanation.rst:18
+msgid "Serves development of skill"
+msgstr "服务于技能开发"
+
+#: ../../source/reference-explanation.rst:19
+msgid "Serves application of skill"
+msgstr "服务于技能运用"
+
+#: ../../source/reference-explanation.rst:27
 msgid "A straightforward distinction, *mostly*"
-msgstr ""
+msgstr "这一区分简单明了 —— *至少在大多数情况下如此*"
 
-#: b67ac36165e94536851a50c34d216918
+#: ../../source/reference-explanation.rst:29
 msgid ""
 "Mostly it's fairly straightforward to recognise whether you're dealing with "
 "one or the other. *Reference*, as a form of writing, is well understood; "
 "it's used in distinctions we make about writing from an early age."
 msgstr ""
+"在多数情形下，要分辨你所面对的是参考还是解释，还是颇为直接了当的。*参考*，作为一种写作形式，其概念早已广为人知。我们从小就在对写作类型的区分中接触到它。"
 
-#: 1da8dfedd1554323bb9c1ad325487930
+#: ../../source/reference-explanation.rst:33
 msgid ""
 "In addition, examples of writing are themselves often clearly one or the "
 "other. A tidal chart, with its tables of figures, is clearly reference "
 "material. An article that explains *why* there are tides and how they behave"
 " is self-evidently explanation."
 msgstr ""
+"此外，文章实例本身也常常明显属于二者之一。带有数据表格的潮汐图表，显然属于参考。而一篇解释潮汐 *为何* 产生及其行为方式的文章，则不言而喻地归于解释。"
 
-#: 8f5b1c49b45b43afa3c6b5ead3b22ac1
+#: ../../source/reference-explanation.rst:37
 msgid "There are good rules of thumb:"
-msgstr ""
+msgstr "以下是一些行之有效的经验法则："
 
-#: 245cd4d193c84bfea7998add3fdffa0c
+#: ../../source/reference-explanation.rst:39
 msgid "**If it's boring and unmemorable** it's probably *reference*."
-msgstr ""
+msgstr "**如果内容枯燥乏味，难于记忆**，则多半属于 *参考*。"
 
-#: 0e4c7ed2db474de0a2f64e20996293ce
+#: ../../source/reference-explanation.rst:41
 msgid ""
 "**Lists of things** (such as classes or methods or attributes), and **tables"
 " of information**, will generally turn out to belong in *reference*."
-msgstr ""
+msgstr "**清单类内容**\\（如类、方法或属性），以及 **信息表格**，通常应归入 *参考*。"
 
-#: 35c17447eae84f419a684397a5af6847
+#: ../../source/reference-explanation.rst:43
 msgid ""
 "On the other hand **if you can imagine reading something in the bath**, "
 "probably, it's *explanation* (even if really there is no accounting for what"
 " people might read in the bath)."
-msgstr ""
+msgstr "反之，**如果某样内容让你觉得可以在泡澡时阅读**，那它多半属于 *解释*\\（尽管人们泡澡时到底会阅读什么，实在没法一概而论）。"
 
-#: 1376214dcdbc4604bd720a94f8ad32de
+#: ../../source/reference-explanation.rst:45
 msgid ""
 "Imagine asking a friend, while out for a walk or over a drink, **Can you "
 "tell me more about <topic>?** - the answer or discussion that follows is "
 "most likely going to be an *explanation* of it."
 msgstr ""
+"试想你在散步或小酌时问朋友， **你能多给我讲讲这个吗？ <topic>** —— 随后获得的回答或随之而展开的讨论，多半便是对它的 *解释*。"
 
-#: 48444b768439439a9d5ad16039630306
+#: ../../source/reference-explanation.rst:51
 msgid "... but intuition isn't reliable enough"
-msgstr ""
+msgstr "…… 然而，直觉并不足够可靠"
 
-#: 2da7b01507794773a648d48894034386
+#: ../../source/reference-explanation.rst:53
 msgid ""
 "Mostly we can rely safely on intuition to manage the distinction between "
-"reference and explanations. But only *mostly* - because it's also quite easy"
-" to slip between one form and the other."
-msgstr ""
+"reference and explanation. But only *mostly* - because it's also quite easy "
+"to slip between one form and the other."
+msgstr "在大多数情况下，我们依赖直觉可以可靠地区分参考和解释。但也仅仅是 *大多数时候* —— 因为很容易从一种形式向另一种形式滑落。"
 
-#: 3b4eeeaa39cc49bb8c231e5271f70601
+#: ../../source/reference-explanation.rst:57
 msgid ""
 "It usually happens while writing reference material that starts to become "
 "expansive. For example, it's perfectly reasonable to include illustrative "
@@ -103,20 +150,23 @@ msgid ""
 " them into explanation (using them to say *why*, or show *what if*, or how "
 "it came to be)."
 msgstr ""
+"这种情况通常发生在撰写参考材料、内容铺陈开来的时候。例如，在参考中纳入说明性示例是完全合理的（正如百科全书可能包含插图一样）—— "
+"但示例是引人入胜的东西，很容易让人忍不住将其发展成解释（用它们来说明 *为什么*，或展示 *会怎样*，以及讲述它是如何形成的）。"
 
-#: 455e4a92633743f39959a0d5ba0f6616
+#: ../../source/reference-explanation.rst:62
 msgid ""
 "As a result one often finds explanatory material sprinkled into reference. "
 "This is bad for the reference, interrupted and obscured by digressions. But "
 "it's bad for the explanation too, because it's not allowed to develop "
 "appropriately and do its own work."
 msgstr ""
+"于是，参考中常常夹杂着零散的解释性文字。这对参考本身是一种损害，它被离题内容打断，意图被模糊。对解释同样不利，因为它无法充分展开，发挥自己应有的作用。"
 
-#: 5a5e54c3da164b68aaa17f274cab9016
+#: ../../source/reference-explanation.rst:68
 msgid "Work and study"
-msgstr ""
+msgstr "工作和学习"
 
-#: 88e1c3b634d54ac2bb26b6850c6ef913
+#: ../../source/reference-explanation.rst:70
 msgid ""
 "The real test, though, if we're in doubt about whether something is supposed"
 " to be reference or explanation is: is this something someone would turn to "
@@ -124,32 +174,33 @@ msgid ""
 "task? Or is it something they'd need once they have stepped away from the "
 "work, and want to think about it?"
 msgstr ""
+"然而，若我们拿不准某些内容应该归入参考还是解释时，真正的检验标准在于：它是不是用户在工作过程中会查阅的内容。也就是说，在真正动手做事、执行任务时会用到的内容？还是说，它是人们放下手头的工作之后、想要回过头来思考时才会需要的内容？"
 
-#: 2bd37322df3640abb2f4349c4ff00f3f
+#: ../../source/reference-explanation.rst:76
 msgid ""
 "These are two very fundamentally different *needs* of the reader, that "
 "reflect how, at that moment, the reader stands in relation to the craft in "
 "question, in a relationship of *work* or *study*."
-msgstr ""
+msgstr "这两种 *需求* 在本质上截然不同，它们反映了读者在那一刻与所涉及的技艺之间的关系，也就是读者处于 *工作* 还是 *学习* 之中。"
 
-#: 448a7d7f54524d49ab14170b93e7b102
+#: ../../source/reference-explanation.rst:81
 msgid "To help avoid being misled by intuition, see :ref:`compass`."
-msgstr ""
+msgstr "为了避免被直觉所误导，可参见 :ref:`compass`。"
 
-#: 5e6826cabe52466aa3634f12899eb3d3
+#: ../../source/reference-explanation.rst:83
 msgid ""
-"**Reference** is what a user needs in order help *apply* knowledge and "
+"**Reference** is what a user needs in order to help *apply* knowledge and "
 "skill, while they are working."
-msgstr ""
+msgstr "**参考** 是用户在工作中 *运用* 知识和技能所需的内容。"
 
-#: 156dd9867291405a83c69277c70ae5c7
+#: ../../source/reference-explanation.rst:86
 msgid ""
-"**Explanation** is what someone will turn to to help them *acquire* "
+"**Explanation** is what someone will turn to to help them *develop* "
 "knowledge and skill - \"study\"."
-msgstr ""
+msgstr "**解释** 则是人们为了 *开发* 知识和技能而查阅的内容，也就是“学习”。"
 
-#: a67dbf385b8e41ceab8d9f5294bb280c
+#: ../../source/reference-explanation.rst:90
 msgid ""
 "Understanding those two relationships and responding to the needs in them is"
 " the key to creating effective reference and explanation."
-msgstr ""
+msgstr "理解这两种关系，并回应其中的需求，是编写有效的参考与解释的关键所在。"
