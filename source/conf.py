@@ -47,16 +47,16 @@ html_context = {
     "language_switcher": [
         ["en", "English"],
         ["pl", "Polski"],
-        ["fr", "Français"],
-        ["it", "Italiano"],
-        ["pt_BR", "Português"],
+        # ["fr", "Français"],
+        # ["it", "Italiano"],
+        # ["pt_BR", "Português"],
         ["zh_CN", "简体中文"],
-        ["ko", "한국어"],
-        ["es", "Español"],
-        ["de", "Deutsche"],
-        ["ja", "日本語"],
-        ["ru", "Русский"],
-        ["uk", "Українська"],
+        # ["ko", "한국어"],
+        # ["es", "Español"],
+        # ["de", "Deutsche"],
+        # ["ja", "日本語"],
+        # ["ru", "Русский"],
+        # ["uk", "Українська"],
     ],
     "default_language": "en",
 }
@@ -122,10 +122,10 @@ diataxis_diagram = {
         "font-sizes": {"type": 104, "purpose": 70, "axis": 80},
         "y-axis-rotation": "stacked"
       },
-    "pt_BR": {
-      "font-sizes": {"type": 105, "purpose": 42, "axis": 42, "annotation": 140, "need": 60},
-
-    },
+    # "pt_BR": {
+    #   "font-sizes": {"type": 105, "purpose": 42, "axis": 42, "annotation": 140, "need": 60},
+    #
+    # },
     # "ko": {"font-sizes": {"type": 104, "purpose": 44, "axis": 80}, "layout": {"y-axis-rotation": "stacked"}},
     # "ja": {"font-sizes": {"type": 104, "purpose": 44, "axis": 80}, "layout": {"y-axis-rotation": "stacked"}},
 
