@@ -210,7 +210,8 @@ article .sidebar p.sidebar-title {
         position: absolute; top: 0; right: 0;
     }
 
-    section h2 + * {margin-top: 2rem;}
+    section h2 + *,
+    section.news-item > .sidebar-block + * {margin-top: 2rem;}
 }
 
 /* --------- even more space at 67em --------- */
