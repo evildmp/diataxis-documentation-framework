@@ -15,7 +15,7 @@ jobs:
           python-version: "3.13"
 
       - name: Install system dependencies for spelling
-        run: sudo apt-get update && sudo apt-get install -y enchant-2
+        run: sudo apt-get update && sudo apt-get install -y enchant-2 hunspell-en-gb
 
       - name: Install Python dependencies
         run: pip install -r requirements-dev.txt sphinxcontrib-spelling
