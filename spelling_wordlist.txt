@@ -6,10 +6,12 @@ cjk
 Dataset
 Diátaxis
 Divio
+Django
 doesn
 endedness
 equilibria
 Ericsson
+etc
 factuality
 Fortran
 frontend
