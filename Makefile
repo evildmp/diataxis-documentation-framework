@@ -71,10 +71,10 @@ html-ru:
 	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/ru
 
 html-uk:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/uk
+	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=uk $(SOURCEDIR) $(HTMLDIR)/uk
 
 html-de:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/de
+	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=de $(SOURCEDIR) $(HTMLDIR)/de
 
 html-all: html html-fr html-it html-pt_BR html-pl html-ja html-zh_CN html-ko html-es html-ru html-uk html-de
 
