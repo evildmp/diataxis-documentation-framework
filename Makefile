@@ -59,22 +59,22 @@ html-ja:
 	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=ja $(SOURCEDIR) $(HTMLDIR)/ja
 
 html-zh_CN:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=zh_CN $(SOURCEDIR) $(HTMLDIR)/zh_CN
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=zh_CN $(SOURCEDIR) $(HTMLDIR)/zh_CN
 
 html-ko:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ko $(SOURCEDIR) $(HTMLDIR)/ko
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=ko $(SOURCEDIR) $(HTMLDIR)/ko
 
 html-es:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=es $(SOURCEDIR) $(HTMLDIR)/es
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=es $(SOURCEDIR) $(HTMLDIR)/es
 
 html-ru:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/ru
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/ru
 
 html-uk:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/uk
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=uk $(SOURCEDIR) $(HTMLDIR)/uk
 
 html-de:
-	. $(VENV); $(SPHINXBUILD) -b dirhtml -D language=ru $(SOURCEDIR) $(HTMLDIR)/de
+	. $(VENV); $(SPHINXBUILD) -W -b dirhtml -D language=de $(SOURCEDIR) $(HTMLDIR)/de
 
 html-all: html html-fr html-it html-pt_BR html-pl html-ja html-zh_CN html-ko html-es html-ru html-uk html-de
 
