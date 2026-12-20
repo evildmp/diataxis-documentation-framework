@@ -10,6 +10,8 @@ author = "Daniele Procida"
 # -- General configuration ---------------------------------------------------
 
 extensions = ["sphinx_design", "sphinx_reredirects", "atomfeed", "diataxis_diagram", "sphinx_cjk_aware"]
+if os.environ.get("SPHINX_SPELLING"):
+    extensions.append("sphinxcontrib.spelling")
 
 templates_path = ["../_templates"]
 

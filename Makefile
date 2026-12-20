@@ -90,7 +90,7 @@ translation-report:
 	. $(VENV); python3 translation-report.py
 
 spelling:
-	. $(VENV); $(SPHINXBUILD) -b spelling $(ALLSPHINXOPTS) $(SOURCEDIR) $(SPELLINGDIR)
+	. $(VENV); SPHINX_SPELLING=1 $(SPHINXBUILD) -W -b spelling $(ALLSPHINXOPTS) $(SOURCEDIR) $(SPELLINGDIR)
 	@echo
 	@echo "Check finished. Wrong words can be found in " \
 		"$(SPELLINGDIR)/output.txt."

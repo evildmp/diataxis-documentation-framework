@@ -1,5 +1,8 @@
+actional
+Applicare
 backend
 Chatbot
+cjk
 Dataset
 Diátaxis
 Divio
@@ -18,8 +21,10 @@ Jupyter
 Laing
 pre
 prioritize
+programmatically
 reorganized
 Transifex
 weren
+whitespace
 Zalando
 δῐᾰ́τᾰξῐς
