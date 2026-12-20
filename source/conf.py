@@ -114,10 +114,13 @@ diataxis_diagram = {
       "guides": {"show": False, "x": 154, "y": 120,}
     },
     "en": {},
-    "pl": {"font-sizes": {"type": 57, "purpose": 44, "axis": 44}},
+    "pl": {"font-sizes": {"type": 57, "purpose": 40, "axis": 37}},
     # "it": {"font-sizes": {"type": 100, "purpose": 44, "axis": 44}},
     # "fr": {"font-sizes": {"type": 100, "purpose": 44, "axis": 44}},
-    # "zh_CN": {"font-sizes": {"type": 104, "purpose": 44, "axis": 80}, "layout": {"y-axis-rotation": "stacked"}},
+    "zh_CN": {
+        "font-sizes": {"type": 104, "purpose": 70, "axis": 80},
+        "y-axis-rotation": "stacked"
+      },
     "pt_BR": {
       "font-sizes": {"type": 105, "purpose": 42, "axis": 42, "annotation": 140, "need": 60},
 
