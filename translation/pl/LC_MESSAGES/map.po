@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-04 21:15+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -32,13 +32,13 @@ msgid ""
 "One reason Diátaxis is effective as a guide to organising documentation is "
 "that it describes a **two-dimensional structure**, rather than a *list*."
 msgstr ""
-"Jednym z powodów, dla których Diátaxis jest skuteczny jako przewodnik do "
-"organizowania dokumentacji, jest to, że opisuje **dwuwymiarową strukturę**, "
-"a nie *listę*."
+"Jednym z powodów, dla których Diátaxis skutecznie pomaga w organizowaniu "
+"dokumentacji, jest to, że przedstawia jej podział jako *strukturę "
+"dwuwymiarową*, a nie zwykłą *listę*."
 
 #: ../../source/snippets/diagram.rst:15
 msgid "The Diátaxis map of documentation types"
-msgstr ""
+msgstr "Mapa typów dokumentacji w Diátaxis"
 
 #: ../../source/snippets/diagram.rst:15
 msgid ""
@@ -51,6 +51,9 @@ msgid ""
 "information-oriented reference. Bottom left: understanding-oriented "
 "explanation."
 msgstr ""
+"Mapa jest podzielona dwiema osiami na cztery ćwiartki. Górna i dolna część odpowiadają kolejno dokumentacji, która wskazuje, jak należy działać, oraz dokumentacji, która opisuje stan rzeczy. Lewa i prawa strona odpowiadają dokumentacji wspierającej zdobywanie umiejętności oraz dokumentacji pomagającej wykorzystać te umiejętności w praktyce.\n"
+"\n"
+"W ten sposób otrzymujemy cztery rodzaje dokumentacji. W lewym górnym rogu znajdują się tutoriale nastawione na naukę. W prawym górnym rogu – przewodniki praktyczne pomagające osiągnąć konkretny cel. W prawym dolnym rogu – dokumentacja referencyjna dostarczająca informacji. W lewym dolnym rogu – wyjaśnienia pomagające zrozumieć dane zagadnienie."
 
 #: ../../source/map.rst:138 ../../source/map.rst:178
 #: ../../source/snippets/diagram.rst:15
@@ -75,26 +78,26 @@ msgstr "Wyjaśnienie"
 #: ../../source/map.rst:143 ../../source/map.rst:183
 #: ../../source/snippets/diagram.rst:20
 msgid "Learning-oriented"
-msgstr ""
+msgstr "Nastawione na naukę"
 
 #: ../../source/map.rst:144 ../../source/map.rst:184
 #: ../../source/snippets/diagram.rst:21
 msgid "Goal-oriented"
-msgstr ""
+msgstr "Nastawione na osiągnięcie celu"
 
 #: ../../source/map.rst:145 ../../source/map.rst:185
 #: ../../source/snippets/diagram.rst:22
 msgid "Information-oriented"
-msgstr ""
+msgstr "Nastawione na dostarczanie informacji"
 
 #: ../../source/map.rst:146 ../../source/map.rst:186
 #: ../../source/snippets/diagram.rst:23
 msgid "Understanding-oriented"
-msgstr ""
+msgstr "Nastawione na zrozumienie"
 
 #: ../../source/snippets/diagram.rst:25
 msgid "Directs action"
-msgstr ""
+msgstr "Wskazuje, jak działać"
 
 #: ../../source/snippets/diagram.rst:26
 msgid "Describes what is"
@@ -106,7 +109,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/snippets/diagram.rst:28
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/map.rst:14
 msgid ""
@@ -122,9 +125,9 @@ msgid ""
 "with each other. Each one occupies a space in the mental territory it "
 "outlines, and the boundaries between them highlight their distinctions."
 msgstr ""
-"Jako mapa, umieszcza różne formy dokumentacji w relacjach między sobą. Każda"
-" z nich zajmuje miejsce na wyznaczonym przez nią terytorium umysłowym, a "
-"granice między nimi podkreślają ich różnice."
+"Mapa przedstawia różne rodzaje dokumentacji i ich wzajemne powiązania. Każdy"
+" z nich zajmuje określone miejsce w wyznaczonej przez nią przestrzeni "
+"pojęciowej, a granice między nimi podkreślają dzielące je różnice."
 
 #: ../../source/map.rst:23
 msgid "The problem of structure"
@@ -136,9 +139,10 @@ msgid ""
 "problem of structure (though it's bad enough that it makes it harder to use "
 "and maintain). Architectural faults infect and undermine content too."
 msgstr ""
-"Gdy dokumentacja nie osiąga dobrej struktury, rzadko jest to tylko problem "
-"struktury (choć to wystarczająco złe, że utrudnia używanie i utrzymanie). "
-"Wady architektoniczne zarażają i osłabiają treść."
+"Gdy dokumentacja nie ma odpowiedniej struktury, problem rzadko ogranicza się"
+" do samej struktury (choć już samo to utrudnia korzystanie z dokumentacji i "
+"jej utrzymanie). Błędy w architekturze dokumentacji przenikają również do "
+"jej treści i obniżają jej jakość."
 
 #: ../../source/map.rst:27
 msgid ""
@@ -146,8 +150,8 @@ msgid ""
 "documentation creators will often try to structure their work around "
 "features of a product."
 msgstr ""
-"W braku jasnej, uogólnionej architektury dokumentacji, twórcy dokumentacji "
-"często próbują strukturyzować swoją pracę wokół cech produktu."
+"W przypadku braku jasnej, uogólnionej architektury dokumentacji, jej autorzy"
+" często próbują organizować swoją pracę wokół funkcji produktu."
 
 #: ../../source/map.rst:29
 msgid ""
@@ -156,10 +160,10 @@ msgid ""
 "the adoption of a scheme that tries to provide an answer to the question: "
 "how to arrange documentation *in general?*"
 msgstr ""
-"To rzadko jest skuteczne, nawet w pojedynczym przypadku. W portfolio "
-"przypadków dokumentacji wyniki są dziką niespójnością. Znacznie lepsze jest "
-"przyjęcie schematu, który próbuje odpowiedzieć na pytanie: jak organizować "
-"dokumentację *w ogóle?*"
+"Takie podejście rzadko jest skuteczne, nawet w pojedynczym przypadku. W "
+"większym portfolio dokumentacji prowadzi do ogromnych niespójności. Znacznie"
+" lepszym rozwiązaniem jest przyjęcie schematu, który próbuje odpowiedzieć na"
+" pytanie: jak organizować dokumentację *w ogóle*?"
 
 #: ../../source/map.rst:34
 msgid ""
@@ -167,9 +171,10 @@ msgid ""
 "categories will help improve it (for authors as well as users), by providing"
 " lists of content types."
 msgstr ""
-"W rzeczywistości każda uporządkowana próba zorganizowania dokumentacji w "
-"wyraźne kategorie treści pomoże ją poprawić (dla autorów, jak i "
-"użytkowników), dostarczając list typów treści."
+"W rzeczywistości każda próba uporządkowania dokumentacji poprzez podział na "
+"jasno określone kategorie treści pomaga poprawić jej jakość, zarówno z "
+"perspektywy autorów, jak i użytkowników, dzięki wyodrębnieniu poszczególnych"
+" rodzajów treści."
 
 #: ../../source/map.rst:38
 msgid ""
@@ -385,7 +390,7 @@ msgstr ""
 
 #: ../../source/map.rst:132
 msgid "directs action"
-msgstr ""
+msgstr "wskazuje, jak działać"
 
 #: ../../source/map.rst:133 ../../source/map.rst:142
 msgid "tutorials"

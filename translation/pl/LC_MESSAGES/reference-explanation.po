@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -66,11 +66,11 @@ msgstr "Wyjaśnienie"
 
 #: ../../source/reference-explanation.rst:15
 msgid "Information-oriented"
-msgstr ""
+msgstr "Nastawione na dostarczanie informacji"
 
 #: ../../source/reference-explanation.rst:16
 msgid "Understanding-oriented"
-msgstr ""
+msgstr "Nastawione na zrozumienie"
 
 #: ../../source/reference-explanation.rst:17
 msgid "Describes what is"
@@ -82,7 +82,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/reference-explanation.rst:19
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/reference-explanation.rst:27
 msgid "A straightforward distinction, *mostly*"

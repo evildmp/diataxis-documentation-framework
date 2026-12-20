@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -73,15 +73,15 @@ msgstr "Przewodniki krok po kroku"
 
 #: ../../source/tutorials-how-to.rst:18
 msgid "Learning-oriented"
-msgstr ""
+msgstr "Nastawione na naukę"
 
 #: ../../source/tutorials-how-to.rst:19
 msgid "Goal-oriented"
-msgstr ""
+msgstr "Nastawione na osiągnięcie celu"
 
 #: ../../source/tutorials-how-to.rst:21
 msgid "Directs action"
-msgstr ""
+msgstr "Wskazuje, jak działać"
 
 #: ../../source/tutorials-how-to.rst:22
 msgid "Serves development of skill"
@@ -89,7 +89,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/tutorials-how-to.rst:23
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/tutorials-how-to.rst:31
 msgid "What they have in common"

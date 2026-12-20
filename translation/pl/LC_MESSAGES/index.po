@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -115,7 +115,7 @@ msgstr ""
 
 #: ../../source/snippets/diagram.rst:38
 msgid "The Diátaxis map of documentation types"
-msgstr ""
+msgstr "Mapa typów dokumentacji w Diátaxis"
 
 #: ../../source/snippets/diagram.rst:38
 msgid ""
@@ -128,26 +128,29 @@ msgid ""
 "information-oriented reference. Bottom left: understanding-oriented "
 "explanation."
 msgstr ""
+"Mapa jest podzielona dwiema osiami na cztery ćwiartki. Górna i dolna część odpowiadają kolejno dokumentacji, która wskazuje, jak należy działać, oraz dokumentacji, która opisuje stan rzeczy. Lewa i prawa strona odpowiadają dokumentacji wspierającej zdobywanie umiejętności oraz dokumentacji pomagającej wykorzystać te umiejętności w praktyce.\n"
+"\n"
+"W ten sposób otrzymujemy cztery rodzaje dokumentacji. W lewym górnym rogu znajdują się tutoriale nastawione na naukę. W prawym górnym rogu – przewodniki praktyczne pomagające osiągnąć konkretny cel. W prawym dolnym rogu – dokumentacja referencyjna dostarczająca informacji. W lewym dolnym rogu – wyjaśnienia pomagające zrozumieć dane zagadnienie."
 
 #: ../../source/snippets/diagram.rst:43
 msgid "Learning-oriented"
-msgstr ""
+msgstr "Nastawione na naukę"
 
 #: ../../source/snippets/diagram.rst:44
 msgid "Goal-oriented"
-msgstr ""
+msgstr "Nastawione na osiągnięcie celu"
 
 #: ../../source/snippets/diagram.rst:45
 msgid "Information-oriented"
-msgstr ""
+msgstr "Nastawione na dostarczanie informacji"
 
 #: ../../source/snippets/diagram.rst:46
 msgid "Understanding-oriented"
-msgstr ""
+msgstr "Nastawione na zrozumienie"
 
 #: ../../source/snippets/diagram.rst:48
 msgid "Directs action"
-msgstr ""
+msgstr "Wskazuje, jak działać"
 
 #: ../../source/snippets/diagram.rst:49
 msgid "Describes what is"
@@ -159,7 +162,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/snippets/diagram.rst:51
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/index.rst:39
 msgid ""

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -31,6 +31,8 @@ msgid ""
 "You don't need to read a single word of this page to use Diátaxis "
 "effectively or even to understand it properly."
 msgstr ""
+"Nie trzeba przeczytać ani jednego słowa z tej strony, aby skutecznie "
+"korzystać z Diátaxis, a nawet dobrze zrozumieć, na czym polega to podejście."
 
 #: ../../source/foundations.rst:10
 msgid ""
@@ -38,12 +40,18 @@ msgid ""
 "the thinking and theorising behind Diátaxis – *why* it works, not how it "
 "works."
 msgstr ""
+"Warto ją przeczytać jedynie po to, by lepiej zrozumieć idee i założenia "
+"teoretyczne stojące za Diátaxis – *dlaczego* to podejście działa, a nie jak "
+"działa."
 
 #: ../../source/foundations.rst:12
 msgid ""
 "Diátaxis is successful because it *works* – it gives both users and creators"
 " a better experience of documentation. It makes sense and it feels right."
 msgstr ""
+"Diátaxis odnosi sukces, ponieważ po prostu *działa* – sprawia, że zarówno "
+"użytkownikom, jak i autorom łatwiej jest korzystać z dokumentacji i nad nią "
+"pracować. To podejście jest logiczne i intuicyjne."
 
 #: ../../source/foundations.rst:14
 msgid ""
@@ -54,15 +62,20 @@ msgid ""
 "rigorous thinking and analysis, and that it stands on a sound theoretical "
 "foundation."
 msgstr ""
+"Jednak to nie wystarczy, aby uznać Diátaxis za wiarygodną teorię "
+"dokumentacji. Jako teoria musi wyjaśniać, dlaczego to podejście działa. Musi"
+" na przykład uzasadniać, dlaczego istnieją dokładnie cztery rodzaje "
+"dokumentacji, a nie trzy czy pięć. Musi też opierać się na rzetelnym "
+"rozumowaniu i analizie oraz solidnych podstawach teoretycznych."
 
 #: ../../source/foundations.rst:16
 msgid ""
 "Otherwise, it will be just another useful heuristic approach, and the "
 "strongest claim we can make for it is that \"it seems to work quite well\"."
 msgstr ""
-"W przeciwnym razie będzie tylko kolejnym użytecznym heurystycznym "
-"podejściem, a najsilniejszym argumentem, jaki możemy wysunąć na jego "
-"korzyść, jest to, że *wydaje się działać całkiem dobrze*."
+"W przeciwnym razie Diátaxis pozostanie jedynie kolejnym użytecznym "
+"podejściem heurystycznym, a najmocniejszym argumentem na jego korzyść będzie"
+" stwierdzenie, że *wydaje się działać całkiem dobrze*."
 
 #: ../../source/foundations.rst:20
 msgid "The underlying principle"
@@ -457,7 +470,7 @@ msgstr ""
 
 #: ../../source/foundations.rst:157
 msgid "Directs action"
-msgstr ""
+msgstr "Wskazuje, jak działać"
 
 #: ../../source/foundations.rst:158
 msgid "Describes what is"
@@ -469,7 +482,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/foundations.rst:160
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/foundations.rst:162
 msgid "Tutorials"
@@ -489,19 +502,19 @@ msgstr "Wyjaśnienie"
 
 #: ../../source/foundations.rst:167
 msgid "Learning-oriented"
-msgstr ""
+msgstr "Nastawione na naukę"
 
 #: ../../source/foundations.rst:168
 msgid "Goal-oriented"
-msgstr ""
+msgstr "Nastawione na osiągnięcie celu"
 
 #: ../../source/foundations.rst:169
 msgid "Information-oriented"
-msgstr ""
+msgstr "Nastawione na dostarczanie informacji"
 
 #: ../../source/foundations.rst:170
 msgid "Understanding-oriented"
-msgstr ""
+msgstr "Nastawione na zrozumienie"
 
 #: ../../source/foundations.rst:178
 msgid "Working with clusters of meaning"

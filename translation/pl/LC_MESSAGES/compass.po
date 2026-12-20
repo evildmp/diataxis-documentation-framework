@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Diátaxis\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 23:10+0100\n"
+"POT-Creation-Date: 2026-10-14 23:51+0100\n"
 "PO-Revision-Date: 2026-07-06 20:18+0000\n"
 "Last-Translator: Aleksandra Pawlik, 2026\n"
 "Language-Team: Polish (https://app.transifex.com/danieleprocida/teams/120528/pl/)\n"
@@ -28,7 +28,7 @@ msgstr "Kompas"
 
 #: ../../source/snippets/diagram.rst:12
 msgid "The Diátaxis map of documentation types"
-msgstr ""
+msgstr "Mapa typów dokumentacji w Diátaxis"
 
 #: ../../source/snippets/diagram.rst:12
 msgid ""
@@ -41,6 +41,9 @@ msgid ""
 "information-oriented reference. Bottom left: understanding-oriented "
 "explanation."
 msgstr ""
+"Mapa jest podzielona dwiema osiami na cztery ćwiartki. Górna i dolna część odpowiadają kolejno dokumentacji, która wskazuje, jak należy działać, oraz dokumentacji, która opisuje stan rzeczy. Lewa i prawa strona odpowiadają dokumentacji wspierającej zdobywanie umiejętności oraz dokumentacji pomagającej wykorzystać te umiejętności w praktyce.\n"
+"\n"
+"W ten sposób otrzymujemy cztery rodzaje dokumentacji. W lewym górnym rogu znajdują się tutoriale nastawione na naukę. W prawym górnym rogu – przewodniki praktyczne pomagające osiągnąć konkretny cel. W prawym dolnym rogu – dokumentacja referencyjna dostarczająca informacji. W lewym dolnym rogu – wyjaśnienie pomagające zrozumieć dane zagadnienie."
 
 #: ../../source/snippets/diagram.rst:12
 msgid "Tutorials"
@@ -60,23 +63,23 @@ msgstr "Wyjaśnienie"
 
 #: ../../source/snippets/diagram.rst:17
 msgid "Learning-oriented"
-msgstr ""
+msgstr "Nastawione na naukę"
 
 #: ../../source/snippets/diagram.rst:18
 msgid "Goal-oriented"
-msgstr ""
+msgstr "Nastawione na osiągnięcie celu"
 
 #: ../../source/snippets/diagram.rst:19
 msgid "Information-oriented"
-msgstr ""
+msgstr "Nastawione na dostarczanie informacji"
 
 #: ../../source/snippets/diagram.rst:20
 msgid "Understanding-oriented"
-msgstr ""
+msgstr "Nastawione na zrozumienie"
 
 #: ../../source/snippets/diagram.rst:22
 msgid "Directs action"
-msgstr ""
+msgstr "Wskazuje, jak działać"
 
 #: ../../source/snippets/diagram.rst:23
 msgid "Describes what is"
@@ -88,7 +91,7 @@ msgstr "Służy rozwijaniu umiejętności"
 
 #: ../../source/snippets/diagram.rst:25
 msgid "Serves application of skill"
-msgstr ""
+msgstr "Wspiera praktyczne wykorzystanie umiejętności"
 
 #: ../../source/compass.rst:11
 msgid ""
@@ -96,6 +99,9 @@ msgid ""
 "kinds of documentation and their relationship, and it accords well with "
 "intuitions about documentation."
 msgstr ""
+":doc:`Mapa Diátaxis <map>` pomaga zapamiętać, jakie są różne rodzaje "
+"dokumentacji oraz ich wzajemne powiązania. Przedstawiony na niej podział "
+"jest też zgodny z tym, jak intuicyjnie rozumiemy dokumentację."
 
 #: ../../source/compass.rst:15
 msgid ""
@@ -104,25 +110,25 @@ msgid ""
 "documentation is this?* or *what form of documentation is needed here?* - "
 "and no obvious, intuitive answer."
 msgstr ""
-"Jednak intuicja nie zawsze jest godna zaufania. Często podczas pracy z "
-"dokumentacją autor staje przed pytaniem: *jaką formę dokumentacji to jest?* "
-"lub *jaką formę dokumentacji potrzebujemy tutaj?* - i nie ma oczywistej, "
-"intuicyjnej odpowiedzi."
+"Jednak nie zawsze można polegać na intuicji. Podczas pracy nad dokumentacją "
+"autor często staje przed pytaniami: *jaki to rodzaj dokumentacji?* lub *jaki"
+" rodzaj dokumentacji jest tutaj potrzebny?* – i nie znajduje na nie "
+"oczywistej, intuicyjnej odpowiedzi."
 
 #: ../../source/compass.rst:20
 msgid ""
 "Worse, sometimes intuition provides an immediate answer that is also wrong."
 msgstr ""
-"Gorzej, czasami intuicja dostarcza natychmiastową odpowiedź, która jest "
-"również błędna."
+"Co gorsza, czasami intuicja podsuwa nam natychmiastową, ale błędną "
+"odpowiedź."
 
 #: ../../source/compass.rst:22
 msgid ""
 "A map is most powerful in unfamiliar territory when we also have a compass "
 "to guide us."
 msgstr ""
-"Mapa jest najpotężniejsza na nieznanym terenie, gdy mamy również kompas, "
-"który nas prowadzi."
+"W nieznanym terenie mapa jest najbardziej przydatna, gdy mamy również "
+"kompas, który wskazuje nam kierunek."
 
 #: ../../source/compass.rst:25
 msgid ""
@@ -131,8 +137,8 @@ msgid ""
 "simpler parts, and provides the author with a course-correction tool."
 msgstr ""
 "Kompas Diátaxis jest czymś w rodzaju tabeli prawdy lub drzewa decyzyjnego "
-"dokumentacji. Redukuje bardziej złożony, dwuwymiarowy problem do jego "
-"prostszych części i dostarcza autorowi narzędzie do korekty kursu."
+"dokumentacji. Pozwala rozłożyć złożony, dwuwymiarowy problem na prostsze "
+"elementy i stanowi dla autora narzędzie do korygowania obranego kierunku."
 
 #: ../../source/snippets/compass.rst:7
 msgid "If the content..."
@@ -140,7 +146,7 @@ msgstr "Jeśli treść..."
 
 #: ../../source/snippets/compass.rst:8
 msgid "...and serves the user's..."
-msgstr "...i służy użytkownikowi..."
+msgstr "...i służy użytkownikowi do..."
 
 #: ../../source/snippets/compass.rst:9
 msgid "...then it must belong to..."
@@ -148,11 +154,11 @@ msgstr "...to musi należeć do..."
 
 #: ../../source/snippets/compass.rst:10 ../../source/snippets/compass.rst:13
 msgid "directs action"
-msgstr ""
+msgstr "wskazuje, jak działać"
 
 #: ../../source/snippets/compass.rst:11 ../../source/snippets/compass.rst:20
 msgid "development of skill"
-msgstr ""
+msgstr "rozwojowi umiejętności"
 
 #: ../../source/snippets/compass.rst:12
 msgid "a tutorial"
@@ -160,23 +166,23 @@ msgstr "tutorial"
 
 #: ../../source/snippets/compass.rst:14 ../../source/snippets/compass.rst:17
 msgid "application of skill"
-msgstr "zastosowanie umiejętności"
+msgstr "wykorzystanie umiejętności w praktyce"
 
 #: ../../source/snippets/compass.rst:15
 msgid "a how-to guide"
-msgstr "przewodnik krok po kroku"
+msgstr "przewodnika praktycznego"
 
 #: ../../source/snippets/compass.rst:16 ../../source/snippets/compass.rst:19
 msgid "describes what is"
-msgstr ""
+msgstr "opisuje czym jest"
 
 #: ../../source/snippets/compass.rst:18
 msgid "reference"
-msgstr "referencja"
+msgstr "dokumentacji referencyjnej"
 
 #: ../../source/snippets/compass.rst:21
 msgid "explanation"
-msgstr "wyjaśnienie"
+msgstr "wyjaśnienia"
 
 #: ../../source/compass.rst:31
 msgid ""
@@ -184,20 +190,23 @@ msgid ""
 "documentation, or to documentation itself that perhaps needs to be moved or "
 "improved. Like many good tools, it's surprisingly banal."
 msgstr ""
-"Kompas może być stosowany równie dobrze do sytuacji użytkowników, które "
-"wymagają dokumentacji, lub do samej dokumentacji, która być może wymaga "
-"przeniesienia lub poprawy. Jak wiele dobrych narzędzi, jest zaskakująco "
-"banalny."
+"Kompas można stosować zarówno do określania sytuacji, w których użytkownikom"
+" potrzebna jest dokumentacja, jak i do oceny samej dokumentacji, która może "
+"wymagać przeniesienia do innej kategorii lub ulepszenia. Jak wiele dobrych "
+"narzędzi, jest zaskakująco prosty."
 
 #: ../../source/compass.rst:33
 msgid ""
 "To use the compass, just two questions need to be asked: *direction or "
 "description?* *development or application of skill?*"
 msgstr ""
+"Aby skorzystać z kompasu, wystarczy zadać dwa pytania: *wskazówki do "
+"działania czy opis stanu rzeczy?* *rozwój czy wykorzystanie umiejętności w "
+"praktyce?*"
 
 #: ../../source/compass.rst:35
 msgid "And it yields the answer."
-msgstr "I daje odpowiedź."
+msgstr "I w ten sposób otrzymujemy odpowiedź."
 
 #: ../../source/compass.rst:39
 msgid "Using the compass"
@@ -210,46 +219,47 @@ msgid ""
 " a sense of doubt, or by some difficulty in the work. The compass forces you"
 " to stop and reconsider."
 msgstr ""
-"Kompas jest szczególnie skuteczny, gdy myślisz, że ty (lub nawet "
-"dokumentacja przed tobą) robisz jedną rzecz - ale masz wątpliwości lub "
-"napotykasz trudności w pracy. Kompas zmusza cię do zatrzymania się i "
-"ponownego rozważenia."
+"Kompas jest szczególnie przydatny, gdy wydaje Ci się, że wiesz, co robisz "
+"(lub jaką funkcję pełni dokumentacja, nad którą pracujesz), ale pojawiają "
+"się wątpliwości lub napotykasz trudności. Kompas skłania wtedy do "
+"zatrzymania się i ponownego przemyślenia obranego kierunku."
 
 #: ../../source/compass.rst:43
 msgid ""
 "Especially when you are trying to find your initial bearings, use the "
 "compass's terms flexibly; don't get fixated on the exact names."
 msgstr ""
-"Szczególnie gdy próbujesz znaleźć swoje początkowe orientacje, używaj "
-"terminów kompasu elastycznie; nie skupiaj się na dokładnych nazwach."
+"Szczególnie na początku, gdy dopiero szukasz właściwego kierunku, podchodź "
+"elastycznie do terminów używanych w kompasie. Nie trzymaj się kurczowo "
+"konkretnych określeń."
 
 #: ../../source/compass.rst:45
 msgid "*directs action*: practical steps, doing"
-msgstr ""
+msgstr "*kierunek działania*: praktyczne kroki, wykonywanie zadań"
 
 #: ../../source/compass.rst:46
 msgid "*describes what is*: theoretical or propositional knowledge, thinking"
-msgstr ""
+msgstr "*poznanie*: wiedza teoretyczna lub propozycyjna, myślenie"
 
 #: ../../source/compass.rst:47
 msgid "*development of skill*: study, acquisition"
-msgstr ""
+msgstr "*nabywanie umiejętności*: nauka"
 
 #: ../../source/compass.rst:48
 msgid "*application of skill*: work"
-msgstr ""
+msgstr "*wykorzystanie umiejętności w praktyce* – praca"
 
 #: ../../source/compass.rst:50
 msgid "And the questions themselves can also be used in different ways:"
-msgstr "I same pytania mogą być również używane na różne sposoby:"
+msgstr "Same pytania można również zadawać na różne sposoby:"
 
 #: ../../source/compass.rst:52
 msgid "Do I think I am writing for purpose *x* or *y*?"
-msgstr ""
+msgstr "Czy uważam, że piszę dokumentację dotyczącą *x* czy *y*?"
 
 #: ../../source/compass.rst:53
 msgid "Is this writing in front of me engaged in *x* or *y*?"
-msgstr "Czy to pisanie przede mną zajmuje się *x* czy *y*?"
+msgstr "Czy treść, nad którą pracuję, dotyczy *x* czy *y*?"
 
 #: ../../source/compass.rst:54
 msgid "Does the user need *x* or *y*?"
@@ -257,12 +267,12 @@ msgstr "Czy użytkownik potrzebuje *x* czy *y*?"
 
 #: ../../source/compass.rst:55
 msgid "Do I want to have the effect *x* or *y*?"
-msgstr ""
+msgstr "Czy chcę osiągnąć \"x\" czy \"y\"?"
 
 #: ../../source/compass.rst:57
 msgid ""
 "And try applying them close-up, at the level of sentences and words, or from"
 " a wider perspective, considering an entire document."
 msgstr ""
-"I spróbuj zastosować je z bliska, na poziomie zdań i słów, lub z szerszej "
-"perspektywy, rozważając cały dokument."
+"Spróbuj też zastosować te pytania zarówno do poszczególnych zdań i słów, jak"
+" i do całego dokumentu, patrząc na niego z szerszej perspektywy."
