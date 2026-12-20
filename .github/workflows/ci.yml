@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [release]
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install system dependencies for spelling
+        run: sudo apt-get update && sudo apt-get install -y enchant-2
+
+      - name: Install Python dependencies
+        run: pip install -r requirements-dev.txt sphinxcontrib-spelling
+
+      - name: Run pytest
+        run: pytest
+
+      - name: Strict Sphinx builds
+        run: |
+          for lang in en pl zh_CN; do
+            sphinx-build -W -b dirhtml -D language="$lang" source "_build/ci/$lang"
+          done
+
+      - name: Check spelling
+        env:
+          SPHINX_SPELLING: "1"
+        run: sphinx-build -W -b spelling source _build/ci/spelling

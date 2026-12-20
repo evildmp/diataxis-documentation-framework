@@ -136,10 +136,6 @@ Notes for Italian translators
 
 The form of address in Diátaxis is *voi*.
 
-..  spelling:word-list::
-
-    Applicare
-
 Page titles and headings may use the infinitive (e.g. "Applicare Diátaxis") where appropriate.
 
 -------

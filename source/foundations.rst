@@ -179,10 +179,6 @@ Working with clusters of meaning
 
 In most languages, words tend to fall quite awkwardly across some of the boundaries we are trying to work with.
 
-..  spelling:word-list::
-
-    actional
-
 For example, Diátaxis refers to "practical expression" as an aspect of skill that's opposed to "conceptual grasp". But theory and concept are *part of* practice, not opposed to it. Their counterpart is *action*, and the truth is that if it were not so hideous, "actional expression" would be more accurate than "practical expression".
 
 But rather than reaching for strained and ugly ways of speaking to avoid natural language's ambiguities and shades of meaning, it's better to allow clusters of meaning and association to do the work.
