@@ -28,7 +28,7 @@ exclude_patterns = [
 
 html_theme = "furo"
 html_theme_options = {
-    "sidebar_hide_name": True,
+    "sidebar_hide_name": False,
     "top_of_page_buttons": [],
     "light_css_variables": {
         "color-background-secondary": "#fff",
@@ -39,7 +39,7 @@ html_theme_options = {
     },
 }
 html_static_path = ["../_static"]
-html_logo = "images/diataxis-white-416.png"
+# html_logo = "images/diataxis-white-416.png"
 html_css_files = ["diataxis.css", "skia-font.css"]
 html_js_files = ["language-switcher.js"]
 html_context = {

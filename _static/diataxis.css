@@ -41,6 +41,13 @@ h3 {
 .sidebar-container, .toc-drawer {
     width: 12em;
 }
+.sidebar-brand {padding-left: .5rem;}
+.sidebar-brand-text {
+    font-family: var(--font-stack--headings);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
 
 div.sidebar-tree .toctree-l1.current-page>.reference {
     color: var(--orange);
@@ -305,6 +312,7 @@ div.lined div.sd-col:nth-child(2n) {border-bottom: 1px solid var(--orange);}
     overflow-x: visible;
 }
 table.docutils {box-shadow: none;}
+table.docutils th {background: transparent;}
 table.docutils th.head {padding: .5rem 0;}
 table.docutils td, table.docutils th {border-right: 1px solid var(--orange);}
 table.docutils th.stub {text-align: right;}
