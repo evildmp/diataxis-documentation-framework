@@ -2,11 +2,11 @@
 # Copyright (C) Daniele Procida
 # This file is distributed under the same license as the Diátaxis package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
 # Giorgio Pasotti, 2026
 # evildmp <daniele@vurt.org>, 2026
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
@@ -177,7 +177,7 @@ msgid ""
 " even: *Troubleshooting deployment problems*."
 msgstr ""
 "Una guida pratica potrebbe essere: *Come conservare la pellicola al nitrato "
-"di cellulosa* (in fotografia cinematografica) o *Come configurare il "
+"di cellulosa* (nella fotografia cinematografica) o *Come configurare il "
 "profiling dei frame* (nel campo informatico). O anche: *Risoluzione dei "
 "problemi di deployment*."
 
@@ -197,11 +197,11 @@ msgid ""
 "the case*. They contain propositional or theoretical knowledge, not guides "
 "to action."
 msgstr ""
-"**Le guide di riferimento contengono delle descrizioni tecniche** - i fatti "
-"- che un utente necessita per operare correttamente: informazioni "
+"**Le guide di riferimento contengono la descrizione tecnica** (i fatti) "
+"che serve all'utente nell'operare correttamente: informazioni "
 "accurate, complete, affidabili, senza distrazioni e interpretazioni. "
-"Descrivono *quale è il caso*. Contengono informazioni propositive o "
-"teoriche, non guide passo a passo."
+"Descrivono *lo stato delle cose*. Contengono conoscenza proposizionale o "
+"teorica, non guide all'azione."
 
 #: ../../source/start-here.rst:65
 msgid ""
@@ -209,9 +209,9 @@ msgid ""
 "*applying skill*, and it's up to the user to be sufficiently competent to "
 "interpret and use it correctly."
 msgstr ""
-"Come una guida pratica, la documentazione di riferimento serve "
-"all'utente che stà \"applicado le competenze\", il quale deve essere "
-"abbastanza competente da interpretarla e utilizzarla correttamente."
+"Come le guide pratiche, la documentazione di riferimento serve a chi "
+"*applica la propria competenza*: spetta all’utente padroneggiare l’argomento "
+"quanto basta per interpretarla e usarla correttamente."
 
 #: ../../source/start-here.rst:67
 msgid ""
@@ -219,9 +219,9 @@ msgid ""
 "doing. A marine chart could be used by a ship's navigator to plot a course, "
 "but equally well by an investigating judge."
 msgstr ""
-"*Il materiale di riferimento è neutrale.* Non riguarda i fini dell'utente. "
+"*Il materiale di riferimento è neutrale.* Non si occupa dei fini dell'utente. "
 "Una carta nautica può servire tanto al navigatore per tracciare la rotta, "
-"quanto al giudice inquirente."
+"quanto al magistrato inquirente."
 
 #: ../../source/start-here.rst:69
 msgid ""
@@ -230,10 +230,10 @@ msgid ""
 " does. If a method is part of a class that belongs to a certain module, then"
 " we should expect to see the same relationship in the documentation too."
 msgstr ""
-"Ove possibile, l'architettura della documentazione di riferimento dovrebbe "
+"Ove possibile, l'architettura della documentazione di riferimento deve "
 "riflettere la struttura o l'architettura di ciò che descrive - come una "
 "mappa col proprio territorio. Se un metodo fa parte di una classe che "
-"appartiene a un certo modulo, richiediamo la stessa struttura anche nella "
+"appartiene a un certo modulo, ci aspettiamo le stesse relazioni anche nella "
 "documentazione."
 
 #: ../../source/start-here.rst:73 ../../source/snippets/diagram.rst:112
@@ -258,8 +258,8 @@ msgid ""
 "to understand and put things in a bigger picture. Explanation joins things "
 "together, and helps answer the question *why?*"
 msgstr ""
-"**Le guide esplicative offrono contesto.** Rispondono all'esigenza di capire"
-" e collocare le questioni in un quadro più ampio. La spiegazione lega idee e"
+"**Le guide esplicative offrono contesto e premesse.** Rispondono all'esigenza di capire"
+" e collocare gli argomenti in un quadro più ampio. La spiegazione lega idee e"
 " temi, e aiuta a rispondere alla domanda *perché?*"
 
 #: ../../source/start-here.rst:83
@@ -268,7 +268,7 @@ msgid ""
 "different directions. It can contain opinions and take perspectives."
 msgstr ""
 "La spiegazione spesso deve esplorare il proprio argomento gettandovi luce da"
-" angolazioni diverse. Può contenere opinioni e perspettive diverse."
+" angolazioni diverse. Può contenere opinioni e adottare prospettive particolari."
 
 #: ../../source/start-here.rst:85
 msgid ""
@@ -277,9 +277,9 @@ msgid ""
 "development of skill - as tutorials do - and not their work."
 msgstr ""
 "Come il riferimento, la spiegazione appartiene all'ambito della conoscenza "
-"proposizionale piuttosto che all'azione. Comunque l'obiettivo è essere "
-"utile allo studio o sviluppo della competenza dell'utente, come i "
-"tutorial, e non al suo lavoro."
+"proposizionale piuttosto che a quello dell'azione. Tuttavia, lo scopo è "
+"servire allo studio o allo sviluppo della competenza dell'utente - come fanno i "
+"tutorial - e non al suo lavoro."
 
 #: ../../source/start-here.rst:87
 msgid ""
@@ -290,9 +290,8 @@ msgid ""
 "link to an in-depth article (*Secure communication using HTTPS encryption*) "
 "for when the user is ready for it."
 msgstr ""
-"Succede spesso che l'autore di un tutorial voglia che i suoi studenti per "
-"forza *sappiano*: appesantisce il testo con la spiegazione, distraente e di "
-"poco valore. Meglio limitarsi a un accenno (\"Qui usiamo HTTPS perché è più "
+"Succede spesso l'autore di un tutorial, preoccupato che gli studenti *sappiano*, appesantisce il testo con spiegazione distraente e di scarso valore. "
+"Meglio limitarsi a un accenno (\"Qui usiamo HTTPS perché è più "
 "sicuro\") e rimandare a un articolo di approfondimento (*Comunicazione "
 "sicura con cifratura HTTPS*) per quando servirà."
 
@@ -318,7 +317,7 @@ msgid ""
 "arrangement of them. It shows how the four kinds of documentation are "
 "related to each other, and distinct from each other."
 msgstr ""
-"Diátaxis non è un semplice elenco, ma una disposizione concettuale: mostra "
+"Diátaxis non è un semplice elenco di quattro elementi, ma una disposizione concettuale: mostra "
 "come i quattro tipi di documentazione si leghino e si distinguano tra loro."
 
 #: ../../source/start-here.rst:103
@@ -326,8 +325,8 @@ msgid ""
 "Crossing or blurring the boundaries described in the map is at the heart of "
 "a vast number of problems in documentation."
 msgstr ""
-"Un gran numero di problemi nella documentazione deriva dall'attraversare o "
-"dal confondere i confini descritti dalla mappa."
+"Un gran numero di problemi della documentazione deriva dal valicare o "
+"dal sfocare i confini descritti dalla mappa."
 
 #: ../../source/snippets/diagram.rst:109
 msgid "The Diátaxis map of documentation types"
@@ -399,7 +398,7 @@ msgid ""
 "tutorials and how-to guides are concerned with what the user *does* "
 "(**action**)"
 msgstr ""
-"i tutorial e le guide pratiche riguardano ciò che l'utente *fa* (**azione**)"
+"i tutorial e le guide pratiche riguardano ciò che l'utente *fa* (**dirigono l'azione**)"
 
 #: ../../source/start-here.rst:116
 msgid ""
@@ -407,11 +406,11 @@ msgid ""
 "case**)"
 msgstr ""
 "il riferimento e la spiegazione riguardano ciò che l'utente *sa* "
-"(**cognizione**)"
+"(**descrivono lo stato delle cose**)"
 
 #: ../../source/start-here.rst:118
 msgid "On the other hand:"
-msgstr "D'altra parte:"
+msgstr "D'altro canto:"
 
 #: ../../source/start-here.rst:120
 msgid ""
@@ -419,7 +418,7 @@ msgid ""
 "skill)"
 msgstr ""
 "i tutorial e la spiegazione servono allo *studio* (**sviluppo** della "
-"competenza)"
+"competenza dell’utente)"
 
 #: ../../source/start-here.rst:121
 msgid ""
@@ -427,7 +426,7 @@ msgid ""
 "skill)"
 msgstr ""
 "le guide pratiche e il riferimento servono al *lavoro* (**applicazione**"
-" della competenza)"
+" della competenza dell’utente)"
 
 #: ../../source/start-here.rst:123
 msgid ""
@@ -435,8 +434,8 @@ msgid ""
 "action you need a different sort of tool, in this case, a kind of Diátaxis "
 "compass."
 msgstr ""
-"Una mappa, però, non vi dice cosa fare: è documentazione di riferimento. Per"
-" guidare le azioni vi serve uno strumento diverso, in questo caso, una sorta"
+"Una mappa, però, non commanda cosa fare: è documentazione di riferimento. Per"
+" guidare l'azione dell’*autore* serve uno strumento diverso, in questo caso, una sorta"
 " di bussola di Diátaxis."
 
 #: ../../source/start-here.rst:127
@@ -460,7 +459,7 @@ msgid ""
 "When looking at documentation, it helps understand what's going on in it, "
 "and makes problems stand out."
 msgstr ""
-"Quando si esamina la documentazione, aiuta a capire cosa vi avviene e fa "
+"Quando si esamina la documentazione, aiuta a capire cosa avviene li dentro e fa "
 "risaltare i problemi."
 
 #: ../../source/start-here.rst:135
@@ -469,8 +468,8 @@ msgid ""
 "work puzzling over a documentation problem it's what will help you move "
 "forward."
 msgstr ""
-"La bussola non è accattivante quanto la mappa, ma quando ci si arrovella su "
-"un problema di documentazione, è ciò che aiuta a ritrovare la strada."
+"La bussola è molto meno accattivante della mappa, ma quando ci si arrovella su "
+"un problema di documentazione è ciò che aiuta a ritrovare la strada."
 
 #: ../../source/snippets/compass.rst:7
 msgid "If the content..."
@@ -533,13 +532,12 @@ msgid ""
 "Consider what you see in the documentation, in front of you right now (which"
 " might be literally nothing, if you haven't started yet)."
 msgstr ""
-"Considerate quello che si trova - adesso, davanti a voi - nella "
-"documentazione (e potrebbe essere proprio nulla, se ancora non avete "
+"Considerate la documentazione che avete davanti in questo momento (e potrebbe essere proprio nulla, se non avete ancora "
 "incominciato)."
 
 #: ../../source/start-here.rst:153
 msgid "Ask: *is there any way in which it could be improved?*"
-msgstr "Chiedetevi: *c'è un modo per migliorarla?*"
+msgstr "Chiedetevi: *si può migliorare in qualche modo*"
 
 #: ../../source/start-here.rst:155
 msgid ""
@@ -573,7 +571,7 @@ msgid ""
 "documentation. If you find one idea or insight in it that seems to be "
 "worthwhile, help yourself to that."
 msgstr ""
-"Di Diátaxis potete fare ciò che volete. Non dovete per forza crederci e non "
+"Con Diátaxis potete fare ciò che volete. Non dovete per forza crederci e non "
 "c'è nessun esame. È un approccio del tutto pragmatico. Io credo che "
 "Diátaxis sia *vera*, ma ciò che conta è che aiuti davvero le persone a "
 "creare documentazione migliore. Se ci trovate un'idea o un'intuizione che "
@@ -585,9 +583,9 @@ msgid ""
 "need to subscribe to it, or even read about it. Diátaxis doesn't require a "
 "commitment to pursue it to a final end."
 msgstr ""
-"Attorno a Diátaxis c'è una teoria ampiamente elaborata, ma non è necessario "
-"aderirvi, né tanto meno leggerla. Diátaxis non richiede l'impegno di "
-"portarla fino in fondo."
+"Attorno a Diátaxis c'è una teoria ben articolata, ma non è necessario "
+"aderirvi, e nemmeno leggere al riguardo. Diátaxis non richiede l'impegno di "
+"seguirla fino in fondo."
 
 #: ../../source/start-here.rst:173
 msgid ""
@@ -596,10 +594,7 @@ msgid ""
 "you will find is that each thing you do will give you a clue as to the next "
 "thing to do - you only need to keep doing them.)"
 msgstr ""
-"Potreste fare anche una sola cosa, subito, e anche se poi non fate mai più "
-"niente, sareste riusciti ad apportare quel singolo miglioramento. (In pratica"
-" scoprireste che ogni cosa fatta darà un indizio sulla prossima da fare: "
-"basta continuare.)"
+"Potete fare anche una sola cosa, subito, e anche se poi non farete mai più nient'altro, avrete almeno apportato quel singolo miglioramento. (In pratica scoprirete che ogni cosa che fate vi darà un indizio sulla prossima da fare: basta continuare.)"
 
 #: ../../source/start-here.rst:177
 msgid "Get started"
@@ -620,5 +615,5 @@ msgid ""
 "it with a problem or a question*. That's when it comes alive."
 msgstr ""
 "Potete leggere di più se volete, e prima o poi probabilmente dovreste, ma "
-"*ricaverete il massimo valore dalle indicazioni di questo sito quando vi ci "
+"*ricaverete il massimo dalle indicazioni di questo sito quando vi ci "
 "rivolgerete con un problema o una domanda*. È allora che prende vita."
