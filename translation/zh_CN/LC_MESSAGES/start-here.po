@@ -141,7 +141,7 @@ msgid ""
 "rather than its development – with *work* rather than *study*."
 msgstr ""
 "操作指南始终面向已经具备一定能力的用户，旨在帮助他们借助该指南完成工作。与教程不同，操作指南关注的是 *工作* 而非 "
-"*学习*，侧重于技能的开发而非运用。"
+"*学习*，侧重于技能的运用而非开发。"
 
 #: ../../source/start-here.rst:53
 msgid ""
